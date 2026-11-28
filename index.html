@@ -120,6 +120,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .rhist .wkcol:hover .guide,.rhist .wkcol.on .guide{opacity:.7}
 #chartTip{position:fixed;z-index:60;pointer-events:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;color:var(--ink);box-shadow:0 6px 18px rgba(0,0,0,.35);min-width:120px}
 #chartTip div{display:flex;align-items:center;gap:6px;margin-top:3px;white-space:nowrap} #chartTip i{display:inline-block;width:10px;height:3px;border-radius:2px} #chartTip .tres{color:var(--muted);margin-left:6px}
+#chartTip .tchg{font-weight:700;color:var(--muted)} #chartTip .tchg.up{color:var(--win)} #chartTip .tchg.dn{color:var(--loss)} #chartTip .tkey{display:block;color:var(--muted);font-size:11px;margin-top:1px}
 .trbar{gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 10px} #trAdd{max-width:200px}
 .trchips{display:flex;flex-wrap:wrap;gap:6px} .trchip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 6px 3px 10px;font-size:13px;box-shadow:inset 4px 0 var(--tc,transparent)}
 .trchip i{display:inline-block;width:14px;height:3px;border-radius:2px} .trchip{box-shadow:none !important}
@@ -180,7 +181,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .ch-anb{margin:8px 0 2px}
 .ch-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
 .ch-form ul{list-style:none;margin:0;padding:0;font-size:12.5px} .ch-form li{display:flex;gap:6px;padding:2px 0;align-items:baseline}
-.ch-form .ork{color:var(--muted);font-size:11.5px} .ch-form .imp{font:700 12px var(--body);white-space:nowrap} .ch-form .imp.up{color:var(--win)} .ch-form .imp.dn{color:var(--loss)}
+.ch-form .ork{color:var(--muted);font-size:11.5px} .ch-form .wk{min-width:3.1em} .ch-form .imp{font:700 12px var(--body);white-space:nowrap} .ch-form .imp.up{color:var(--win)} .ch-form .imp.dn{color:var(--loss)}
 .ch-form .r{font-weight:800;width:1em} .ch-form .W{color:var(--win)} .ch-form .L{color:var(--loss)}
 .ch-form h5{margin:0 0 2px;font:700 13px var(--cond)}
 .ch-st{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
@@ -1459,7 +1460,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         t.games.forEach((g,i)=>{ const x=mg[i]||[]; g.close=!!x[0]; g.value=x[1];
           if(x.length>2){ g.offEpa=x[2]; g.defEpa=x[3]; g.oppDefEpa=x[4]; g.oppOffEpa=x[5]; } });
     }
-    S.teams=T; S._mdl=null; S._race=null; lastGame.top=null;
+    S.teams=T; S._mdl=null; S._race=null; S._trend=null; lastGame.top=null;
   }
   // the latest saved SP+ ratings and ranks (SP+ is fetched every update and saved per week)
   const spNow = () => { const p=(S.picks||[]).filter(x=>x.sp).sort((a,b)=>b.week-a.week)[0]; return p ? {r:p.sp, rk:ranksFromRatings(p.sp)} : {r:{}, rk:{}}; };
@@ -1758,6 +1759,12 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       <div class="act"><button type="button" class="btn primary" data-chan-save="${esc(c.game_id)}">Save</button><button type="button" class="btn" data-chan-cancel>Cancel</button>${txt ? `<button type="button" class="btn" data-chan-clear="${esc(c.game_id)}">Remove analysis</button>` : ''}<span class="note" data-chan-count>${txt.length} / 600</span></div></div>`;
     return show + `<button type="button" class="btn ch-anb" data-chan-edit="${esc(c.game_id)}">${txt ? '✎ Edit analysis' : '+ Add analysis'}</button>`;
   }
+  // the matchup card's Wolp+ chart: both teams, Ratings (points) or Ranks (#1 at the top) by the shared Ranks / Ratings choice
+  function mxTrend(A, H){
+    const wk = histWeeks(), wh = HIST.find(h=>h[0]==='Wolp+'), rating = S.histMode==='rating';
+    const svg = rankChart([A, H].map((t,i)=>({name: nm(t), team: t, col: TR_COL[i], pts: rating ? histVals(wh[4], wh[2], t, wk) : histPts(wh[2], false, t, wk)})), wk, `Wolp+ ${rating ? 'rating' : 'rank'} by week: ${nm(A)} and ${nm(H)}`, null, rating);
+    return svg ? `<div class="rhtop">${modePills()}</div>${svg}<div class="rhleg">${[A, H].map((t,i)=>`<span><i style="background:${TR_COL[i]}"></i>${esc(nm(t))}</span>`).join('')}<span>${rating ? 'Points better than an average FBS team' : 'Rank among FBS teams'}, with every game judged by today's ratings. Hover over or tap a week for details.</span></div>` : '';
+  }
   // The matchup format (championship previews and the game pop-up): rematch, ratings, offense vs defense with normalized
   // bars, and the games that moved each team's Wolp+ most. A = left (away) team, H = right (home) team.
   function matchupHtml(A, H, skipDate){   // skipDate: this game's own date (YYYY-MM-DD, Eastern), so a played game isn't its own rematch
@@ -1773,17 +1780,17 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const pts = v => typeof v==='number' ? `${v>0?'+':''}${v.toFixed(1)}` : '';
     // the 4 games that moved each team's Wolp+ most (teams.json games[].impact, from the update run), biggest first
     const moved = t => gamesOf(t).filter(x=>x.result && typeof x.impact==='number').sort((x,y)=>Math.abs(y.impact)-Math.abs(x.impact)).slice(0,4)
-      .map(x=>{ const o=S.teams[x.opp], up=x.impact>0; return `<li><span class="r ${x.result}">${x.result}</span><span style="flex:1">${x.pf}-${x.pa} ${gAt(x)} <span class="ork">${o && o.powerRank ? '#'+o.powerRank : 'FCS'}</span> ${esc(nm(x.opp))}</span><b class="imp ${up?'up':'dn'}">${up?'▲':'▼'} ${Math.abs(x.impact).toFixed(1)}</b></li>`; }).join('');
+      .map(x=>{ const o=S.teams[x.opp], up=x.impact>0; return `<li><span class="ork wk">Wk ${weekOfDate(x.date)||'?'}</span><span class="r ${x.result}">${x.result}</span><span style="flex:1">${x.pf}-${x.pa} ${gAt(x)} <span class="ork">${o && o.powerRank ? '#'+o.powerRank : 'FCS'}</span> ${esc(nm(x.opp))}</span><b class="imp ${up?'up':'dn'}">${up?'▲':'▼'} ${Math.abs(x.impact).toFixed(1)}</b></li>`; }).join('');
     const hasMoved = gamesOf(A).some(x=>typeof x.impact==='number') || gamesOf(H).some(x=>typeof x.impact==='number');
     const sp = spNow();
-    // both teams' Wolp+ rating by week (the team pop-up's Ratings chart, Wolp+ only): one line per team
-    const wk = histWeeks(), wh = HIST.find(h=>h[0]==='Wolp+');
-    const trend = rankChart([A, H].map((t,i)=>({name: nm(t), team: t, col: TR_COL[i], pts: histVals(wh[4], wh[2], t, wk)})), wk, `Wolp+ rating by week: ${nm(A)} and ${nm(H)}`, null, true);
+    // both teams' Wolp+ by week WITH TODAY'S DATA (teams.json model trend: every opponent judged at its current rating), so
+    // each week's move is that week's game in "Games that moved Wolp+ most"; trend[k] = after week k, shown at point k+1
+    const trend = mxTrend(A, H);
     return `${rm ? `<div class="ch-rm"><b>Rematch.</b> ${rm}</div>` : ''}
       <div class="ch-tg">Ratings</div>${row('Wolp+', ta.powerRank, th.powerRank, pts(ta.powerRating), pts(th.powerRating), chBar(chZ(A,'powerRating'), chZ(H,'powerRating')))}${row('ESPN FPI', ta.fpiRank, th.fpiRank, pts(ta.fpi), pts(th.fpi), chBar(chZ(A,'fpi'), chZ(H,'fpi')))}${sp.rk[A] || sp.rk[H] ? row('SP+', sp.rk[A], sp.rk[H], pts(sp.r[A]), pts(sp.r[H]), chBar(chZ(A,'sp',false,sp.r), chZ(H,'sp',false,sp.r))) : ''}
       ${side(A,'Offense',H,'Defense')}${unit(A,'off',H,'def','Run')}${unit(A,'off',H,'def','Pass')}
       ${side(A,'Defense',H,'Offense')}${unit(A,'def',H,'off','Run')}${unit(A,'def',H,'off','Pass')}
-      ${trend ? `<div class="ch-tg">Wolp+ by week</div><div class="rhist ch-trend">${trend}<div class="rhleg">${[A, H].map((t,i)=>`<span><i style="background:${TR_COL[i]}"></i>${esc(nm(t))}</span>`).join('')}<span>Points better than an average FBS team. Hover over or tap a week for details.</span></div></div>` : ''}
+      ${trend ? `<div class="ch-tg">Wolp+ by week</div><div class="rhist ch-trend" data-a="${esc(A)}" data-h="${esc(H)}">${trend}</div>` : ''}
       ${hasMoved ? `<div class="ch-tg">Games that moved Wolp+ most <span style="text-transform:none;letter-spacing:0;font-weight:500">(points up or down)</span></div><div class="ch-form"><div><h5>${esc(nm(A))}</h5><ul>${moved(A)}</ul></div><div><h5>${esc(nm(H))}</h5><ul>${moved(H)}</ul></div></div>` : ''}`;
   }
   const champPreview = c => `<details class="ch-pv"><summary>Matchup preview</summary>${chAnalysis(c)}${matchupHtml(c.away, c.home)}</details>`;
@@ -3205,12 +3212,22 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     ['Straw Poll', '#f4f1e8', w => { const m = S.weeks[w] ? rankMap(w) : null; return m; }, true],
     ['AP', '#5aa9ff', w => (S.ap && S.ap.weeks && S.ap.weeks[w]) || (pickWeek(w) || {}).ap || null, true],
     ['CFP', '#4fbf7a', w => cfpWeek(w), true],
-    ['Wolp+', '#e8b64c', w => wolpWeek(w), false, w => (pickWeek(w)||{}).wolp || null],
+    ['Wolp+', '#e8b64c', w => trendRanks(w), false, w => trendVals(w)],
     ['ESPN FPI', '#f08a4b', w => { const p=pickWeek(w); return p && p.fpi ? ranksFromRatings(p.fpi) : null; }, false, w => (pickWeek(w)||{}).fpi || null],
     ['SP+', '#b48cff', w => { const p=pickWeek(w); return p && p.sp ? ranksFromRatings(p.sp) : null; }, false, w => (pickWeek(w)||{}).sp || null],
   ];   // [name, color, ranks by week, poll (Top 25 only), ratings by week (power ratings only: the Ratings view)]
+  // Wolp+ by week in every chart = the update's re-trace WITH TODAY'S DATA (model trend: every opponent at its current
+  // rating; trend[k] = after week k = data week k+1), so a week's move is that week's game in "Games that moved Wolp+ most".
+  // Before the first update that publishes it, the weekly saved ratings are used instead.
+  const trendVals = w => { const c = S._trend || (S._trend = {});
+    if(!(w in c)){ const o = {}; let any = false;
+      for(const [a,t] of Object.entries(S.teams)){ const v = (t.trend||[])[w-1]; if(typeof v==='number'){ o[a]=v; any=true; } }
+      c[w] = any ? o : Object.values(S.teams).some(t=>t.trend) ? null : ((pickWeek(w)||{}).wolp || null); }
+    return c[w]; };
+  const trendRanks = w => { const v = trendVals(w); return v ? ranksFromRatings(v) : null; };
   const fmtRating = v => (v>0 ? '+' : v<0 ? '\u2212' : '') + Math.abs(v).toFixed(1);
-  const histWeeks = () => [...new Set(Object.keys(S.weeks).map(Number).concat((S.picks||[]).map(p=>p.week), cfpWeeks()))].filter(w=>w>=1).sort((x,y)=>x-y);
+  const histWeeks = () => { const tw = Math.max(0, ...Object.values(S.teams).map(t=>(t.trend||[]).length));
+    return [...new Set(Object.keys(S.weeks).map(Number).concat((S.picks||[]).map(p=>p.week), cfpWeeks(), Array.from({length: tw}, (_,i)=>i+1)))].filter(w=>w>=1).sort((x,y)=>x-y); };
   // one series per line: {name, col, pts:[{w, r}]}; #1 at the top, a gap where a week has no rank
   // a game's week from its date: weeks run Tuesday-Monday (Eastern), anchored on the earliest saved week-5 kickoff;
   // week 0 games count as week 1 (like CFBD)
@@ -3256,7 +3273,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     }
     grid += ''
       + weeks.map(w=>`<text x="${X(w)}" y="${H-8}" text-anchor="middle">${w===1 ? 'Pre' : w-1}</text>`).join('');   // a point = the rank going into week w = after week w-1 (week 1 = preseason)
-    const show = p => rating ? `${fmtRating(p.v)} (#${p.r})` : `#${p.r}`;
+    const show = p => rating ? `${fmtRating(p.v)}${p.r ? ` (#${p.r})` : ''}` : `#${p.r}`;
     const path = pts => { let d='', prev=null; pts.forEach(p=>{ d += (prev!=null && weeks.indexOf(p.w)===weeks.indexOf(prev)+1 ? 'L' : 'M') + X(p.w).toFixed(1) + ' ' + Y(val(p)).toFixed(1); prev=p.w; }); return d; };
     const lines = series.map(x=>`<path class="ln" stroke="${x.col}" d="${path(x.pts)}"/>` + x.pts.map(p=>`<circle cx="${X(p.w).toFixed(1)}" cy="${Y(val(p)).toFixed(1)}" r="3" fill="${x.col}"><title>${p.w===1 ? 'Preseason' : `After Week ${p.w-1}`} · ${esc(x.name)} ${show(p)}</title></circle>`).join('')).join('');
     // hover / tap a week: a guide line and a box listing every line's rank that week (#chartTip)
@@ -3265,8 +3282,12 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       const at = series.map(x=>({name:x.name, col:x.col, team:x.team, p:x.pts.find(p=>p.w===w)})).filter(v=>v.p).sort((a,b)=>rating ? b.p.v-a.p.v : a.p.r-b.p.r);
       if(!at.length) return '';
       const hd = header && w>1 ? header(w-1) : '';   // the team pop-up: the game that produced this rank
-      const tip = `<b>${w===1 ? 'Preseason' : `After Week ${w-1}`}</b>${hd ? ` · ${esc(hd)}` : ''}` + at.map(v=>{ const res = v.team && w>1 ? weekResult(v.team, w-1) : '';
-        return `<div><i style="background:${v.col}"></i>${esc(v.name)} <b>${show(v.p)}</b>${res ? `<span class="tres">${esc(res)}</span>` : ''}</div>`; }).join('');
+      // each line's change from the week before (rating points, or rank spots: ▲ = moved up), so the box never reads a level as a move
+      const chg = v => { const i = weeks.indexOf(w), q = i>0 ? series.find(x=>x.name===v.name).pts.find(p=>p.w===weeks[i-1]) : null; if(!q) return '';
+        const d = rating ? v.p.v - q.v : q.r - v.p.r; if(Math.abs(d) < (rating ? 0.05 : 1)) return '<span class="tchg">no change</span>';
+        return `<span class="tchg ${d>0?'up':'dn'}">${d>0?'▲':'▼'} ${rating ? Math.abs(d).toFixed(1) : Math.abs(d)}</span>`; };
+      const tip = `<b>${w===1 ? 'Preseason' : `After Week ${w-1}`}</b>${hd ? ` · ${esc(hd)}` : ''}${w>1 ? `<span class="tkey">${rating ? 'change that week' : 'rank, change that week'}</span>` : rating ? '<span class="tkey">starting rating</span>' : ''}` + at.map(v=>{ const res = v.team && w>1 ? weekResult(v.team, w-1) : '';
+        return `<div><i style="background:${v.col}"></i>${esc(v.name)} ${rating && w>1 ? '' : `<b>${show(v.p)}</b>`}${chg(v)}${res ? `<span class="tres">${esc(res)}</span>` : ''}</div>`; }).join('');
       return `<g class="wkcol"><line class="guide" x1="${X(w)}" x2="${X(w)}" y1="${T}" y2="${H-B}"/><rect x="${x0.toFixed(1)}" y="${T}" width="${(x1-x0).toFixed(1)}" height="${H-T-B}" data-ctip="${CHART_TIPS.push(tip)-1}"/></g>`;
     }).join('');
     return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">${grid}${lines}${cols}</svg>`;
@@ -3299,7 +3320,8 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   document.addEventListener('click', e=>{ const b=e.target.closest('[data-hm]'); if(!b) return;
     setHistMode(b.dataset.hm);
-    if(b.closest('#dHist')){ const a=$('dCmp').dataset.abbr; $('dHist').innerHTML = rankHistory(a); } else renderTrend(); });
+    if(b.closest('#dHist')){ const a=$('dCmp').dataset.abbr; $('dHist').innerHTML = rankHistory(a); } else renderTrend();
+    document.querySelectorAll('.ch-trend').forEach(x=>{ x.innerHTML = mxTrend(x.dataset.a, x.dataset.h); }); });
   // Research "Rank by week": up to 6 teams on one ranking, a line per team in its own color (kept in this browser)
   const TR_MAX = 6, TR_COL = ['#e8b64c', '#5aa9ff', '#4fbf7a', '#f08a4b', '#b48cff', '#ff6b8b'];   // one distinct color per slot (team colors clash on the dark page)
   S.trend = (()=>{ try{ const x=JSON.parse(localStorage.getItem('sp-trend')||'null'); if(x && Array.isArray(x.teams)) return x; }catch(e){} return {metric:'Wolp+', teams:[]}; })();
