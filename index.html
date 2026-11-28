@@ -1776,10 +1776,14 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       .map(x=>{ const o=S.teams[x.opp], up=x.impact>0; return `<li><span class="r ${x.result}">${x.result}</span><span style="flex:1">${x.pf}-${x.pa} ${gAt(x)} <span class="ork">${o && o.powerRank ? '#'+o.powerRank : 'FCS'}</span> ${esc(nm(x.opp))}</span><b class="imp ${up?'up':'dn'}">${up?'▲':'▼'} ${Math.abs(x.impact).toFixed(1)}</b></li>`; }).join('');
     const hasMoved = gamesOf(A).some(x=>typeof x.impact==='number') || gamesOf(H).some(x=>typeof x.impact==='number');
     const sp = spNow();
+    // both teams' Wolp+ rating by week (the team pop-up's Ratings chart, Wolp+ only): one line per team
+    const wk = histWeeks(), wh = HIST.find(h=>h[0]==='Wolp+');
+    const trend = rankChart([A, H].map((t,i)=>({name: nm(t), team: t, col: TR_COL[i], pts: histVals(wh[4], wh[2], t, wk)})), wk, `Wolp+ rating by week: ${nm(A)} and ${nm(H)}`, null, true);
     return `${rm ? `<div class="ch-rm"><b>Rematch.</b> ${rm}</div>` : ''}
       <div class="ch-tg">Ratings</div>${row('Wolp+', ta.powerRank, th.powerRank, pts(ta.powerRating), pts(th.powerRating), chBar(chZ(A,'powerRating'), chZ(H,'powerRating')))}${row('ESPN FPI', ta.fpiRank, th.fpiRank, pts(ta.fpi), pts(th.fpi), chBar(chZ(A,'fpi'), chZ(H,'fpi')))}${sp.rk[A] || sp.rk[H] ? row('SP+', sp.rk[A], sp.rk[H], pts(sp.r[A]), pts(sp.r[H]), chBar(chZ(A,'sp',false,sp.r), chZ(H,'sp',false,sp.r))) : ''}
       ${side(A,'Offense',H,'Defense')}${unit(A,'off',H,'def','Run')}${unit(A,'off',H,'def','Pass')}
       ${side(A,'Defense',H,'Offense')}${unit(A,'def',H,'off','Run')}${unit(A,'def',H,'off','Pass')}
+      ${trend ? `<div class="ch-tg">Wolp+ by week</div><div class="rhist ch-trend">${trend}<div class="rhleg">${[A, H].map((t,i)=>`<span><i style="background:${TR_COL[i]}"></i>${esc(nm(t))}</span>`).join('')}<span>Points better than an average FBS team. Hover over or tap a week for details.</span></div></div>` : ''}
       ${hasMoved ? `<div class="ch-tg">Games that moved Wolp+ most <span style="text-transform:none;letter-spacing:0;font-weight:500">(points up or down)</span></div><div class="ch-form"><div><h5>${esc(nm(A))}</h5><ul>${moved(A)}</ul></div><div><h5>${esc(nm(H))}</h5><ul>${moved(H)}</ul></div></div>` : ''}`;
   }
   const champPreview = c => `<details class="ch-pv"><summary>Matchup preview</summary>${chAnalysis(c)}${matchupHtml(c.away, c.home)}</details>`;
