@@ -1802,7 +1802,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const ph = winPct(m)/100, home = m>=0 ? ph : 1-ph, away = 1-home;
     const tile = (t, p) => { const won = r.winner && t===r.winner, lost = r.winner && t!==r.winner, rk = headRank(t);
       const mark = mine===t ? (r.winner ? (won ? '<span class="mk ok">✓</span>' : '<span class="mk no">✗</span>') : '<span class="mk pick" title="Your pick">✓</span>') : '';
-      const sub = [S.teams[t] ? rec(S.teams[t].w, S.teams[t].l) : '', t===r.underdog ? 'underdog' : '', locked ? `${counts[t]||0} pick${counts[t]===1?'':'s'}` : ''].filter(Boolean).join(' · ');
+      const sub = [S.teams[t] ? rec(S.teams[t].w, S.teams[t].l) : '', locked ? `${counts[t]||0} pick${counts[t]===1?'':'s'}` : ''].filter(Boolean).join(' · ');
       return `<button type="button" class="ch-tm${won?' won':''}${lost?' lost':''}" data-chpick="${esc(c.game_id)}" data-team="${esc(t)}" aria-pressed="${mine===t}"${interactive && !locked ? '' : ' disabled'} aria-label="${esc(nm(t))}${mine===t ? ', your pick' : ''}">`
         + `${logo(t)}<span style="min-width:0"><span class="nm">${rk && rk<=TOP ? `<span class="rk">${rk}</span>` : ''}${esc(nm(t))}</span><small>${sub}</small></span><span class="pct">${Math.round(p*100)}%${mark}</span></button>`; };
     const when = g.hp!=null && g.ap!=null ? `Final: ${esc(nm(A))} ${g.ap}, ${esc(nm(H))} ${g.hp}` : esc(kick(c.start));
