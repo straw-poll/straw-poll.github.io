@@ -161,6 +161,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .ch-ln{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;font-size:12px;color:var(--muted)}
 .ch-pv{margin-top:8px;border-top:1px solid var(--line2)}
 .ch-pv>summary{list-style:none;cursor:pointer;padding:9px 0 2px;font-weight:600;color:var(--gold);font-size:13px}
+.ch-sub{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:14px} .ch-st-msg{font-weight:600;font-size:13.5px} .ch-st-msg.warn{color:var(--gold)} .ch-st-msg.ok{color:var(--win)}
 .ch-allg{margin-top:6px} .ch-allg>summary{cursor:pointer;color:var(--gold);font-size:12.5px;font-weight:600;padding:4px 0}
 .ch-pv>summary::-webkit-details-marker{display:none} .ch-pv>summary::after{content:" \25BE"} .ch-pv[open]>summary::after{content:" \25B4"}
 .ch-rm{margin:8px 0 2px;padding:8px 10px;border-radius:8px;background:var(--panel);font-size:13px}
@@ -1709,10 +1710,19 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const mine = {};
     if(uid){ const m = await sb.from('contest_picks').select('game_id,team').eq('season', season).eq('contest', 'champ').eq('user_id', uid); (m.data||[]).forEach(x=>mine[x.game_id]=x.team); }
     const pub = locked ? ((await sb.rpc('contest_picks_public', {s: season, c: 'champ'})).data || []) : [];
-    S.champ = {season, lock, games: (g.data||[]).sort((a,b)=>String(a.start).localeCompare(String(b.start))), mine, pub};
+    const games = (g.data||[]).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+    // picks count only once SUBMITTED (user, 2026-11-29); taps before that are a draft kept in this browser
+    let saved = {}; try { saved = JSON.parse(localStorage.getItem(champKey(uid, season)) || '{}') || {}; } catch(e){}
+    const draft = {...mine}; games.forEach(c=>{ if(saved[c.game_id]===c.home || saved[c.game_id]===c.away) draft[c.game_id] = saved[c.game_id]; });
+    S.champ = {season, lock, games, mine, draft, pub};
     renderChampAll();
   }
   const champLocked = () => !!S.champ && serverNow() >= S.champ.lock;
+  const champKey = (uid, season) => `sp-champ:${uid}:${season}`;
+  const champDirty = () => !!S.champ && !champLocked() && S.champ.games.some(c=>S.champ.draft[c.game_id] && S.champ.draft[c.game_id]!==S.champ.mine[c.game_id]);
+  function champSaveDraft(){ const C=S.champ, uid=S.me && S.me.user.id; if(!C || !uid) return;
+    try { if(champDirty()) localStorage.setItem(champKey(uid, C.season), JSON.stringify(C.draft)); else localStorage.removeItem(champKey(uid, C.season)); } catch(e){} }
+  window.addEventListener('beforeunload', e=>{ if(champDirty() && S.canWrite){ e.preventDefault(); e.returnValue = ''; } });
   // a title game's result and kickoff line, from the picks archive (games that have kicked off) or this week's schedule
   function champGame(id){
     for(const p of (S.picks||[])) for(const g of (p.games||[])) if(String(g.id)===String(id)) return g;
@@ -1800,7 +1810,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   const champPreview = c => `<details class="ch-pv"><summary>Matchup preview</summary>${chAnalysis(c)}${matchupHtml(c.away, c.home, null, true)}</details>`;
   function champGameHtml(c, interactive){
-    const r = champResult(c), mine = S.champ.mine[c.game_id], locked = champLocked(), A=c.away, H=c.home;
+    const locked = champLocked(), r = champResult(c), mine = (locked ? S.champ.mine : S.champ.draft)[c.game_id], A=c.away, H=c.home;
     const counts = {}, who = {}; if(locked) S.champ.pub.forEach(x=>{ if(String(x.game_id)===String(c.game_id)){ counts[x.team]=(counts[x.team]||0)+1; (who[x.team]=who[x.team]||[]).push(x.username); } });
     // Wolp+ margin for the home team: the schedule's (home field + travel included), else the ratings (+ home field unless neutral)
     const g = r.g || {}, m = typeof g.model==='number' ? g.model : ((S.teams[H]||{}).powerRating||0) - ((S.teams[A]||{}).powerRating||0) + (g.neutral ? 0 : poHome());
@@ -1824,14 +1834,18 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   function renderChamp(){
     const box = $('champCard'); if(!box) return;
     const C = S.champ; box.hidden = !C || !C.games.length; if(box.hidden) return;
-    const locked = champLocked(), can = S.canWrite, N = C.games.length, n = C.games.filter(g=>C.mine[g.game_id]).length;
+    const locked = champLocked(), can = S.canWrite, N = C.games.length, n = C.games.filter(g=>C.draft[g.game_id]).length;
+    const dirty = champDirty(), nSaved = C.games.filter(g=>C.mine[g.game_id]).length;
+    const status = dirty ? `<span class="ch-st-msg warn">Not submitted yet</span>` : nSaved ? `<span class="ch-st-msg ok">Submitted ✓</span>` : '';
+    const submit = `<div class="ch-sub">${status}<button type="button" class="btn${dirty ? ' primary' : ''}" data-chsubmit${dirty ? '' : ' disabled'}>${dirty || !nSaved ? 'Submit picks' : 'Submitted'}</button></div>`;
     const when = etTime(new Date(C.lock)), st = locked ? champStandings() : [];
     const open = [...box.querySelectorAll('.ch-pv[open]')].map(d=>d.closest('.ch-gm').querySelector('[data-chpick]').dataset.chpick);   // keep previews open across re-renders
     box.innerHTML = `<div class="ch-top"><div><h2>Championship picks</h2><p class="sub">${locked ? 'Picks are locked. Everyone’s picks are shown under each team.'
-        : can ? `Pick the winner of every conference title game. All picks lock at the first kickoff, <b>${esc(when)}</b>.`
+        : can ? `Pick the winner of every conference title game, then press <b>Submit picks</b>. You can change and resubmit until the first kickoff, <b>${esc(when)}</b>.`
         : `Approved voters pick the winner of every conference title game. Picks lock at the first kickoff, ${esc(when)}; then everyone’s picks are shown here.`} 1 point for each right winner, +1 if you picked the underdog.</p></div>
       ${can && !locked ? `<div class="ch-prog">${n} of ${N} picked<span class="bar"><i style="width:${(n/N*100).toFixed(0)}%"></i></span></div>` : ''}</div>
       <div class="ch-grid">${C.games.map(c=>champGameHtml(c, can)).join('')}</div>
+      ${can && !locked ? submit : ''}
       ${locked ? `<h3 style="margin:18px 0 0;font:700 20px var(--cond)">Standings</h3>${champTable(st)}` : ''}`;
     open.forEach(id=>{ const t=box.querySelector(`[data-chpick="${CSS.escape(id)}"]`); const d=t && t.closest('.ch-gm').querySelector('.ch-pv'); if(d) d.open=true; });
   }
@@ -1848,11 +1862,20 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   function renderChampAll(){ renderChamp(); renderHomeChamp(); const cw = champWeek(); $('view-work').classList.toggle('champweek', cw); $('chNoBallot').hidden = !cw; }
   document.addEventListener('click', async e=>{
     const b = e.target.closest('[data-chpick]'); if(!b || b.disabled || !S.champ || !S.canWrite || champLocked()) return;
-    const C = S.champ, gid = Number(b.dataset.chpick), team = b.dataset.team, was = C.mine[gid];
-    C.mine[gid] = team; renderChampAll();
-    const r = await sb.from('contest_picks').upsert({user_id: S.me.user.id, season: C.season, contest: 'champ', game_id: gid, team});
-    if(r.error){ if(was) C.mine[gid] = was; else delete C.mine[gid]; renderChampAll(); toast(sbErr(r.error, 'Couldn’t save your pick. Try again.')); return; }
-    toast(`Picked ${nm(team)}`, 1500);
+    S.champ.draft[Number(b.dataset.chpick)] = b.dataset.team; champSaveDraft(); renderChampAll();
+  });
+  document.addEventListener('click', async e=>{
+    const b = e.target.closest('[data-chsubmit]'); if(!b || b.disabled || !S.champ || !S.canWrite) return;
+    const C = S.champ; if(champLocked()){ toast('Picks are locked.'); renderChampAll(); return; }
+    const rows = C.games.filter(c=>C.draft[c.game_id] && C.draft[c.game_id]!==C.mine[c.game_id])
+      .map(c=>({user_id: S.me.user.id, season: C.season, contest: 'champ', game_id: Number(c.game_id), team: C.draft[c.game_id]}));
+    if(!rows.length) return;
+    b.disabled = true; b.textContent = 'Submitting…';
+    const r = await sb.from('contest_picks').upsert(rows);
+    if(r.error){ renderChampAll(); toast(sbErr(r.error, 'Couldn’t submit your picks. Try again.')); return; }
+    rows.forEach(x=>C.mine[x.game_id] = x.team); champSaveDraft(); renderChampAll();
+    const n = C.games.filter(g=>C.mine[g.game_id]).length, N = C.games.length;
+    toast(n===N ? `All ${N} picks submitted ✓` : `Picks submitted ✓ (${n} of ${N} games)`, 2500);
   });
   document.addEventListener('click', async e=>{
     if(!S.champ || !S.isOwner) return;
