@@ -161,6 +161,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .ch-ln{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;font-size:12px;color:var(--muted)}
 .ch-pv{margin-top:8px;border-top:1px solid var(--line2)}
 .ch-pv>summary{list-style:none;cursor:pointer;padding:9px 0 2px;font-weight:600;color:var(--gold);font-size:13px}
+.ch-allg{margin-top:6px} .ch-allg>summary{cursor:pointer;color:var(--gold);font-size:12.5px;font-weight:600;padding:4px 0}
 .ch-pv>summary::-webkit-details-marker{display:none} .ch-pv>summary::after{content:" \25BE"} .ch-pv[open]>summary::after{content:" \25B4"}
 .ch-rm{margin:8px 0 2px;padding:8px 10px;border-radius:8px;background:var(--panel);font-size:13px}
 .ch-tg{font:700 11.5px/1 var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:12px 0 4px}
@@ -1767,7 +1768,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   // The matchup format (championship previews and the game pop-up): rematch, ratings, offense vs defense with normalized
   // bars, and the games that moved each team's Wolp+ most. A = left (away) team, H = right (home) team.
-  function matchupHtml(A, H, skipDate){   // skipDate: this game's own date (YYYY-MM-DD, Eastern), so a played game isn't its own rematch
+  function matchupHtml(A, H, skipDate, allGames){   // skipDate: this game's own date (YYYY-MM-DD, Eastern), so a played game isn't its own rematch; allGames: add "Show all games" (championship cards; the game pop-up has its own All results)
     const ta=S.teams[A]||{}, th=S.teams[H]||{}, games = gamesOf(A).filter(x=>x.opp===H && x.result && x.date!==skipDate);
     const rm = games.map(x=>`${fmtDate(x.date)}: ${esc(nm(x.result==='W'?A:H))} ${Math.max(x.pf,x.pa)}, ${esc(nm(x.result==='W'?H:A))} ${Math.min(x.pf,x.pa)}`).join(' · ');
     const row = (lab, ra, rh, sa, sh, bar) => `<div class="ch-tr"><span class="tl">${lab}</span><b class="va">${ra?'#'+ra:'–'}${sa?`<small>${sa}</small>`:''}</b>${bar}<b>${rh?'#'+rh:'–'}${sh?`<small>${sh}</small>`:''}</b></div>`;
@@ -1779,8 +1780,11 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       return row(k, R(lt,kl,ll), R(rt,kr,rl), ep(S.teams[lt]||{},kl), ep(S.teams[rt]||{},kr), chBar(chZ(lt,kl,ll), chZ(rt,kr,rl))); };
     const pts = v => typeof v==='number' ? `${v>0?'+':''}${v.toFixed(1)}` : '';
     // the 4 games that moved each team's Wolp+ most (teams.json games[].impact, from the update run), biggest first
-    const moved = t => gamesOf(t).filter(x=>x.result && typeof x.impact==='number').sort((x,y)=>Math.abs(y.impact)-Math.abs(x.impact)).slice(0,4)
-      .map(x=>{ const o=S.teams[x.opp], up=x.impact>0; return `<li><span class="ork wk">Wk ${weekOfDate(x.date)||'?'}</span><span class="r ${x.result}">${x.result}</span><span style="flex:1">${x.pf}-${x.pa} ${gAt(x)} <span class="ork">${o && o.powerRank ? '#'+o.powerRank : 'FCS'}</span> ${esc(nm(x.opp))}</span><b class="imp ${up?'up':'dn'}">${up?'▲':'▼'} ${Math.abs(x.impact).toFixed(1)}</b></li>`; }).join('');
+    const gRow = x => { const o=S.teams[x.opp], has=typeof x.impact==='number', up=has && x.impact>0;
+      return `<li><span class="ork wk">Wk ${weekOfDate(x.date)||'?'}</span><span class="r ${x.result}">${x.result}</span><span style="flex:1">${x.pf}-${x.pa} ${gAt(x)} <span class="ork">${o && o.powerRank ? '#'+o.powerRank : 'FCS'}</span> ${esc(nm(x.opp))}</span>${has ? `<b class="imp ${up?'up':'dn'}">${up?'▲':'▼'} ${Math.abs(x.impact).toFixed(1)}</b>` : ''}</li>`; };
+    const moved = t => gamesOf(t).filter(x=>x.result && typeof x.impact==='number').sort((x,y)=>Math.abs(y.impact)-Math.abs(x.impact)).slice(0,4).map(gRow).join('');
+    // every game played, in week order (user, 2026-11-29: "allow the option to see all games")
+    const allG = t => gamesOf(t).filter(x=>x.result).sort((x,y)=>String(x.date).localeCompare(String(y.date))).map(gRow).join('');
     const hasMoved = gamesOf(A).some(x=>typeof x.impact==='number') || gamesOf(H).some(x=>typeof x.impact==='number');
     const sp = spNow();
     // both teams' Wolp+ by week WITH TODAY'S DATA (teams.json model trend: every opponent judged at its current rating), so
@@ -1791,9 +1795,10 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       ${side(A,'Offense',H,'Defense')}${unit(A,'off',H,'def','Run')}${unit(A,'off',H,'def','Pass')}
       ${side(A,'Defense',H,'Offense')}${unit(A,'def',H,'off','Run')}${unit(A,'def',H,'off','Pass')}
       ${trend ? `<div class="ch-tg">Wolp+ by week</div><div class="rhist ch-trend" data-a="${esc(A)}" data-h="${esc(H)}">${trend}</div>` : ''}
-      ${hasMoved ? `<div class="ch-tg">Games that moved Wolp+ most <span style="text-transform:none;letter-spacing:0;font-weight:500">(points up or down)</span></div><div class="ch-form"><div><h5>${esc(nm(A))}</h5><ul>${moved(A)}</ul></div><div><h5>${esc(nm(H))}</h5><ul>${moved(H)}</ul></div></div>` : ''}`;
+      ${hasMoved ? `<div class="ch-tg">Games that moved Wolp+ most <span style="text-transform:none;letter-spacing:0;font-weight:500">(points up or down)</span></div><div class="ch-form"><div><h5>${esc(nm(A))}</h5><ul>${moved(A)}</ul></div><div><h5>${esc(nm(H))}</h5><ul>${moved(H)}</ul></div></div>${allGames ? `
+      <details class="ch-allg"><summary>Show all games</summary><div class="ch-form"><div><h5>${esc(nm(A))}</h5><ul>${allG(A)}</ul></div><div><h5>${esc(nm(H))}</h5><ul>${allG(H)}</ul></div></div></details>` : ''}` : ''}`;
   }
-  const champPreview = c => `<details class="ch-pv"><summary>Matchup preview</summary>${chAnalysis(c)}${matchupHtml(c.away, c.home)}</details>`;
+  const champPreview = c => `<details class="ch-pv"><summary>Matchup preview</summary>${chAnalysis(c)}${matchupHtml(c.away, c.home, null, true)}</details>`;
   function champGameHtml(c, interactive){
     const r = champResult(c), mine = S.champ.mine[c.game_id], locked = champLocked(), A=c.away, H=c.home;
     const counts = {}, who = {}; if(locked) S.champ.pub.forEach(x=>{ if(String(x.game_id)===String(c.game_id)){ counts[x.team]=(counts[x.team]||0)+1; (who[x.team]=who[x.team]||[]).push(x.username); } });
