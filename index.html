@@ -1858,7 +1858,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       : `<div class="ch"><h2>Championship picks</h2>${go}</div><p class="note" style="margin:0">Pick the winner of all ${C.games.length} conference title games. Picks lock ${esc(etTime(new Date(C.lock)))}.</p>`;
   }
   // championship week: the contest is on, no ballot week is open, and some title game isn't final yet
-  const champWeek = () => !!S.champ && S.champ.games.length > 0 && openWeekNum()==null && !S.champ.games.every(g=>champResult(g).winner);
+  const champWeek = () => !!S.champ && S.champ.games.length > 0 && S.vote.state==='ready' && openWeekNum()==null && !S.champ.games.every(g=>champResult(g).winner);   // only once the open weeks are known (signed-out visitors never load them)
   function renderChampAll(){ renderChamp(); renderHomeChamp(); const cw = champWeek(); $('view-work').classList.toggle('champweek', cw); $('chNoBallot').hidden = !cw; }
   document.addEventListener('click', async e=>{
     const b = e.target.closest('[data-chpick]'); if(!b || b.disabled || !S.champ || !S.canWrite || champLocked()) return;
