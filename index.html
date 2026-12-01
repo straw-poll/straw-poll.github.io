@@ -1032,7 +1032,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       <button class="btn quiet" id="withdraw" hidden>Withdraw</button>
       <button class="btn primary" id="save" disabled>Submit ballot</button>
     </div>
-    <p class="dnote voter-only">Voting opens Sunday at 7 AM and closes Monday at 5 PM ET. Your ballot is private until the Straw Poll is released, right after voting closes; after that, ballots are public, shown with usernames.</p>
+    <p class="dnote voter-only"><span id="voteRule">Voting opens Sunday at 7 AM and closes Monday at 5 PM ET.</span> Your ballot is private until the Straw Poll is released, right after voting closes; after that, ballots are public, shown with usernames.</p>
     <div class="wsub" role="group" aria-label="Vote view">
       <span class="lab">View</span><button class="pill" data-ws="ballot">List</button><button class="pill" data-ws="map">Results Map</button>
     </div>
@@ -2512,6 +2512,9 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       else if(S.dirty || pdirty){ msg = sub || Object.keys(S.champ.mine).length ? 'Changes not submitted' : 'Ready to submit'; warn=true; }
       else if(sub){ msg = 'Ballot and picks submitted ' + atTime(sub.at) + ` · you can change them until ${etTime(L)}`; btn='Submitted'; warn=false; }
     }
+    // the usual rule, unless this week's deadline is different (Week 14 of 2026: Thursday 5 PM with the Championship Picks)
+    const usual = L && L.toLocaleString('en-US', {timeZone:'America/New_York', weekday:'short', hour:'numeric', minute:'2-digit'})==='Mon 5:00 PM';
+    $('voteRule').textContent = L && !usual && (ph==='open' || ph==='soon') ? `This week, voting closes ${etTime(L)}.` : 'Voting opens Sunday at 7 AM and closes Monday at 5 PM ET.';
     st.textContent=msg; st.className='status'+(warn==='err'?' warn':warn?' nudge':'');
     sv.hidden = !can; sv.textContent = S.busy ? 'Sending…' : btn;
     sv.disabled = S.busy || !can || ph==='soon' || S.draft.length!==BMAX || (both ? np<N || !(S.dirty || pdirty) : !S.dirty);
