@@ -2040,16 +2040,25 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(now >= lock) return `<span class="po-note" style="margin:0"><b>Bracket Challenge locked</b> ${esc(etTime(new Date(lock)))}.${S.myBracket ? ' Your saved bracket is shown (changes here aren’t saved).' : ''} Standings are on the Leagues tab.</span>`;
     if(!FR.open) return `<span class="po-note" style="margin:0"><b>The Bracket Challenge opens soon.</b> Until then, tap teams to try a bracket; it isn’t saved.</span>`;
     if(!S.canWrite) return `<span class="po-note" style="margin:0"><b>Bracket Challenge:</b> approved voters fill in a bracket until ${esc(etTime(new Date(lock)))}. Tap teams to try one; it isn’t saved.</span>`;
-    const M = S.myBracket, dirty = !M || PO_IDS.some(id=>P[id]!==M.picks[id]) || (S.poTb!=null && S.poTb!==M.tiebreak);
-    const msg = n<11 ? `${n} of 11 games picked` : S.poTb==null ? 'Enter the tiebreaker' : dirty ? (M ? 'Changes not saved' : 'Ready to save') : M.saved_at ? `Saved ${esc(atTime(M.saved_at))}` : 'Saved';
+    const {msg, dirty, ready, label} = brState();
     return `<span class="po-note" style="margin:0;flex-basis:100%"><b>Bracket Challenge:</b> pick every game, enter the tiebreaker, then <b>Save bracket</b>. You can change it until ${esc(etTime(new Date(lock)))}.</span>
       <label class="po-note" style="margin:0">Tiebreaker: total points in the title game <input type="number" id="poTb" min="0" max="200" inputmode="numeric" style="width:5em" value="${S.poTb==null ? '' : S.poTb}"></label>
       <span class="status${dirty?' nudge':''}" id="poBrMsg">${msg}</span>
-      <button class="btn${dirty && n===11 && S.poTb!=null ? ' primary' : ''}" type="button" data-po="save"${dirty && n===11 && S.poTb!=null ? '' : ' disabled'}>${dirty || !M ? 'Save bracket' : 'Saved'}</button>`;
+      <button class="btn${ready ? ' primary' : ''}" type="button" data-po="save"${ready ? '' : ' disabled'}>${label}</button>`;
+  }
+  // the save status: games picked, tiebreaker, saved or not
+  function brState(){
+    const P = S.po.pick, n = PO_IDS.filter(id=>P[id]).length, M = S.myBracket;
+    const dirty = !M || PO_IDS.some(id=>P[id]!==M.picks[id]) || (S.poTb!=null && S.poTb!==M.tiebreak);
+    const msg = n<11 ? `${n} of 11 games picked` : S.poTb==null ? 'Enter the tiebreaker' : dirty ? (M ? 'Changes not saved' : 'Ready to save') : M.saved_at ? `Saved ${atTime(M.saved_at)}` : 'Saved';
+    return {msg, dirty, ready: dirty && n===11 && S.poTb!=null, label: dirty || !M ? 'Save bracket' : 'Saved'};
   }
   document.addEventListener('input', e=>{ if(e.target.id!=='poTb') return; const v=e.target.value.trim(), n=Number(v);
     S.poTb = v!=='' && Number.isInteger(n) && n>=0 && n<=200 ? n : null;
-    const bar = e.target.closest('.po-bar'); if(bar){ const pos=e.target.selectionStart; renderPlayoffs(); const t=$('poTb'); if(t){ t.focus(); try{ t.setSelectionRange(pos,pos); }catch(x){} } } });
+    // update only the status and the button: redrawing the box would move the cursor back to the start
+    const st = brState(), m = $('poBrMsg'), b = document.querySelector('[data-po="save"]');
+    if(m){ m.textContent = st.msg; m.className = 'status' + (st.dirty ? ' nudge' : ''); }
+    if(b){ b.disabled = !st.ready; b.classList.toggle('primary', st.ready); b.textContent = st.label; } });
   async function saveBracket(){
     const FR = S.cfpFieldRow, P = S.po.pick; if(!FR || !S.canWrite || PO_IDS.some(id=>!P[id]) || S.poTb==null) return;
     if(!(S.me.profile && S.me.profile.username)){ renderAcct(); $('acctDlg').showModal(); acctMsg('Choose a username first, then save again.'); $('acctName').focus(); return; }
