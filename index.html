@@ -193,7 +193,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .ch-st td{padding:6px;border-bottom:1px solid var(--line2);text-align:right;font-variant-numeric:tabular-nums}
 .ch-st td:nth-child(-n+2){text-align:left} .ch-st tr.me td{background:rgba(227,179,65,.08)}
 .ch-noballot{margin:0 0 18px}
-#view-work.champweek > :not(#champCard):not(#chNoBallot):not(#wsGate){display:none!important}   /* championship week: picks instead of a ballot */
+#view-work.champweek > :not(#champCard):not(#chNoBallot):not(#wsGate):not(#bowlCard):not(#bwJump){display:none!important}   /* championship week: picks instead of a ballot */
 @media (max-width:420px){ .ch-tm .lg{width:34px;height:34px} .ch-tm .nm{font-size:16px} .ch-sd,.ch-tr{grid-template-columns:3.8em 5em minmax(0,1fr) 5em;gap:6px} .ch-sd{font-size:11.5px} }
 .po-bar{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 0 16px}
 .po-note{color:var(--muted);font-size:13.5px;margin:0 0 12px}
@@ -535,6 +535,7 @@ button.slot{width:100%;background:none;border-width:0 0 1px;text-align:left;font
 @media (prefers-reduced-motion:reduce){ .pool{transition:none} }
 .pscroll .phead{position:sticky;top:0;z-index:2;background:var(--panel)}
 .ups td{vertical-align:middle}
+.po-bar{flex-wrap:wrap}
 .admseeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 12px} .admseeds label{display:flex;gap:8px;align-items:center;font-size:13px} .admseeds b{min-width:2.2em}
 .ups td.l{text-align:left}
 .ups input[type=text]{width:100%;min-width:14rem;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px}
@@ -871,7 +872,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     <div class="mwrap">
       <nav class="toc" aria-label="Methodology sections">
         <a href="#m-wolp">The Straw Poll</a><a href="#m-power">Wolp+</a>
-        <a href="#m-qw">Resume Strength</a><a href="#m-proj">Win chances and projections</a><a href="#m-map">Results Map</a><a href="#m-home">Home page</a><a href="#m-cols">Columns and flags</a><a href="#m-data">Data and updates</a><a href="#m-pickem" class="lg-only">Ballot Score</a><a href="#m-faq">FAQ</a>
+        <a href="#m-qw">Resume Strength</a><a href="#m-proj">Win chances and projections</a><a href="#m-map">Results Map</a><a href="#m-home">Home page</a><a href="#m-cols">Columns and flags</a><a href="#m-data">Data and updates</a><a href="#m-pickem" class="lg-only">Ballot Score</a><a href="#m-post">Bowl Pick'em and Bracket</a><a href="#m-faq">FAQ</a>
       </nav>
       <article class="method">
         <h2 id="m-wolp">The Straw Poll</h2>
@@ -977,6 +978,13 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         </ul>
         </div>
 
+        <h2 id="m-post">Bowl Pick'em and Bracket Challenge</h2>
+        <p>Two postseason contests for approved voters, each with its own standings on the Leagues tab, plus a <b>Postseason</b> total that adds them up. Neither changes the season's Ballot Score.</p>
+        <ul>
+          <li><b>Bowl Pick'em:</b> pick the winner of each bowl on the slate (the site owner chooses which bowls count; playoff games are in the Bracket Challenge instead). 1 point for each right winner. Each bowl locks at its own kickoff, and its picks are shown then.</li>
+          <li><b>Bracket Challenge:</b> fill in the whole 12-team playoff bracket before the first playoff game. 1 point for each first-round winner, 2 per quarterfinal, 4 per semifinal and 8 for the national champion, plus 1 more for each right pick of the lower seed. Ties go to the closest guess at the title game's total points. Brackets lock at the first playoff kickoff and are shown then. A <b>Wolp+ bracket</b> (the Wolp+ favorite in every game) is listed for comparison and doesn't place.</li>
+        </ul>
+
         <h2 id="m-faq">FAQ</h2>
         <dl class="faq">
           <dt>Can I change my ballot after submitting?</dt><dd>Yes, as often as you like until Monday 5 PM ET.</dd>
@@ -1004,6 +1012,9 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       <section class="sec"><div class="sh"><h2>Standings<small id="lgStSub"></small></h2></div>
         <div class="tblw"><table id="lgStand"></table></div>
         <p class="note">Ballot Score points, updated after each weekend's games. See <button class="linkbtn" data-go="method" data-anchor="m-pickem">Methodology → Ballot Score</button> for how ballots are scored.</p></section>
+      <section class="sec" id="lgPostSec" hidden><div class="sh"><h2>Postseason<small id="lgPostSub"></small></h2><span class="rhmode" id="lgPostTabs" role="group" aria-label="Postseason standings"></span></div>
+        <div class="tblw"><table id="lgPost"></table></div>
+        <p class="note" id="lgPostNote"></p></section>
       <section class="sec" id="lgPollSec"><div class="sh"><h2>League poll<small id="lgPollSub"></small></h2>
         <label class="xsel"><span class="lab">Week</span><select id="lgPollWk" class="fsel xpick" aria-label="League poll week"></select></label></div>
         <div id="lgPoll"></div></section>
@@ -1015,6 +1026,8 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   <section id="view-work" hidden>
     <p class="ch-jump" id="chJump" hidden></p>
     <section class="card ch-card" id="champCard" hidden></section>
+    <p class="ch-jump" id="bwJump" hidden></p>
+    <section class="card ch-card" id="bowlCard" hidden></section>
     <p class="empty ch-noballot" id="chNoBallot" hidden><strong>No Top 25 ballot this week</strong>Championship weekend has the picks above instead. Ballot voting returns the morning after the title games and closes Monday at 5 PM ET.</p>
     <div class="empty" id="wsGate" role="status"></div>
     <div class="guide" id="wsGuide" hidden><div><strong>How voting works</strong>
@@ -1181,7 +1194,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
 </dialog>
 <dialog id="privDlg" aria-labelledby="privTitle">
   <h3 id="privTitle">Privacy Policy &amp; Terms of Use</h3>
-  <div class="sub">Last updated November 21, 2026</div>
+  <div class="sub">Last updated December 1, 2026</div>
   <div class="priv">
     <p>Straw Poll ("the Site") is a free, non-commercial college football rankings website operated by an individual site administrator. This page explains what information the Site collects, how it is used, and the terms that apply when you use the Site.</p>
 
@@ -1190,7 +1203,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     <ul>
       <li><b>Browsing.</b> No account is required to view the Site. Display preferences (such as selected columns and filters) are stored only in your own browser and are never sent to us.</li>
       <li><b>Account information.</b> If you sign in with Google, we receive your email address. Google also provides your name and profile picture to our authentication provider; the Site displays only the username you choose.</li>
-      <li><b>Content you provide.</b> Your username, an optional note to the administrator, your weekly ballots, your league memberships, and the scores calculated from your ballots.</li>
+      <li><b>Content you provide.</b> Your username, an optional note to the administrator, your weekly ballots, your picks and bracket in the site's contests, your league memberships, and the scores calculated from them.</li>
       <li><b>Technical data.</b> Our service providers automatically record standard technical information, such as IP addresses and request times, for security and reliability.</li>
     </ul>
     <p><b>How we use information.</b> To sign you in, review requests to join, run the weekly Straw Poll and league standings, send ballot reminder emails (on for approved voters by default; turn them off in your account window or with the link in any reminder), and keep the Site secure. We do not sell, rent, or share personal information for marketing, and the Site does not use advertising or third-party tracking.</p>
@@ -1199,6 +1212,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       <li>Your email address and note are visible only to you and the administrator.</li>
       <li>Your username is visible to other approved members, and to anyone viewing the Site next to your published ballots (see below). Your scores are visible to you and to members of your leagues.</li>
       <li>Your ballot is private until the weekly deadline. After the deadline, the administrator and members of your leagues (other than the All voters league) can see it. Once that week's Straw Poll is published, your ballot is public: anyone viewing the Site can see it with your username.</li>
+      <li>Your Championship Picks, bowl picks and playoff bracket are private until they lock (the first title-game kickoff, each bowl's kickoff, and the first playoff kickoff). After that they are public with your username.</li>
     </ul>
     <p><b>Service providers and outside services.</b> The Site is hosted on GitHub Pages. Accounts and ballots are stored with Supabase. Sign-in is provided by Google, and reminder emails are sent through Gmail. Football data and team logos come from CollegeFootballData.com. When you open the Site, your browser also loads fonts from Google Fonts and code libraries from cdnjs and jsDelivr, and, while games are in progress, live scores from ESPN. Like any website, each of these services receives your IP address and basic browser information when your browser contacts it. Each provider handles data under its own privacy policy.</p>
     <p><b>Retention and deletion.</b> Your information is kept while your account is active. You may delete your account at any time with <b>Delete my account</b> in your account window, which permanently removes your account, ballots, league memberships, and scores. Previously published Straw Polls, which contain only aggregate results, are not affected. Service providers may keep technical logs for a limited period.</p>
@@ -1874,7 +1888,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   // championship week: the contest is on, no ballot week is open, and some title game isn't final yet
   const champWeek = () => !!S.champ && S.champ.games.length > 0 && S.vote.state==='ready' && openWeekNum()==null && !S.champ.games.every(g=>champResult(g).winner);   // only once the open weeks are known (signed-out visitors never load them)
-  function renderChampAll(){ renderChamp(); renderHomeChamp(); const cw = champWeek(); $('view-work').classList.toggle('champweek', cw); $('chNoBallot').hidden = !cw;
+  function renderChampAll(){ renderChamp(); renderHomeChamp(); renderBowls(); const cw = champWeek(); $('view-work').classList.toggle('champweek', cw); $('chNoBallot').hidden = !cw;
     // a ballot week open at the same time (2026-11-29: Week 14 alongside the picks): the BALLOT comes first and the picks card
     // moves below it, with a jump link at the top (the 10-game card had pushed the ballot screens down; nobody found it)
     const vw = $('view-work'), card = $('champCard'), jump = $('chJump');
@@ -1978,18 +1992,20 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     return c;
   }
   function renderPlayoffs(){
-    const F = poField();
+    let F = poField();
     if(!F){ $('poSub').textContent=''; $('poMain').innerHTML='<p class="lead">The bracket appears once the first CFP rankings are out.</p>'; return; }
+    const FR = S.cfpFieldRow; if(FR) F = Object.assign({}, F, {field: FR.seeds.slice()});   // the real field once the site owner has set it (Bracket Challenge)
     const key = F.w+':'+F.field.join('|'); if(S.po.key!==key){ S.po={pick:{}, odds:poOdds(F), key}; }   // new rankings: fresh bracket and odds
+    if(S.poLoadMine && S.myBracket && FR){ S.po.pick = Object.assign({}, S.myBracket.picks); S.poTb = S.myBracket.tiebreak; S.poLoadMine = false; }
     const P=S.po.pick, seed = a => F.field.indexOf(a)+1;
-    $('poSub').textContent = `Projected 12-team field from the Week ${F.w} CFP rankings, if the season ended today`;
+    $('poSub').textContent = FR ? 'The 12-team College Football Playoff' : `Projected 12-team field from the Week ${F.w} CFP rankings, if the season ended today`;
     const game = (id, label) => { const [a,b]=poTeams(F,id), h=id[0]==='f', w=P[id], p = a&&b ? poP(a,b,h) : null;
       const row = (x, px) => !x ? `<div class="po-t tbd"><span class="sd"></span><span></span><b>${id[0]==='f' ? 'TBD' : 'Winner of the earlier game'}</b><span></span></div>`
         : `<button class="po-t${w ? (w===x?' win':' lose') : ''}" type="button" data-pg="${id}" data-pa="${esc(x)}"${a&&b?'':' disabled'} aria-pressed="${w===x}">${'<span class="sd">'+seed(x)+'</span>'}${logo(x)}<b>${esc(nm(x))}</b><span class="p">${px==null?'':poPct(px)}</span></button>`;
       return `<div class="po-g"><div class="gl"><span>${label}</span><span>${a&&b ? 'Wolp+: '+esc(poSpread(a,b,h)) : ''}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}</div>`; };
     const O=S.po.odds, list=F.field.filter(Boolean).sort((a,b)=>O[b].w-O[a].w || seed(a)-seed(b));
     const hc = v => `<td class="h" style="--v:${v.toFixed(3)}"><span>${poPct(v)}</span></td>`, ch=P.c;
-    $('poMain').innerHTML = `<div class="po-bar"><button class="btn primary" type="button" data-po="fav">Fill with Wolp+ favorites</button><button class="btn" type="button" data-po="reset">Reset</button><span class="po-note" style="margin:0">Tap a team to send it to the next round. Your picks aren't saved.</span></div>
+    $('poMain').innerHTML = `<div class="po-bar"><button class="btn primary" type="button" data-po="fav">Fill with Wolp+ favorites</button><button class="btn" type="button" data-po="reset">Reset</button>${brBar(FR)}</div>
       <div class="po-rounds">${['First round','Quarterfinals','Semifinals','Championship'].map((r,i)=>`<button type="button" data-pcol="${i}">${r}</button>`).join('')}</div>
       <div class="po-scroll" id="poScroll"><div class="po-br">
         <div class="po-col"><h3>First round</h3>${[0,1,2,3].map(i=>game('f'+i, `at ${esc(nm(F.field[PO_FR[i][0]-1])||'TBD')}`)).join('')}</div>
@@ -1998,21 +2014,47 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         <div class="po-col"><h3>Championship</h3>${game('c', 'National championship')}</div>
         <div class="po-col last"><h3>Champion</h3><div class="po-champ"><small>National champion</small>${ch ? `${logo(ch)}<b>${esc(nm(ch))}</b>` : '<span class="po-note">Pick the winners to crown one</span>'}</div></div>
       </div></div>
-      ${poScnHtml(F)}
+      ${FR ? '' : poScnHtml(F)}
       <div class="po-two">
         <div class="card"><div class="ch"><h2>Title odds<small>Wolp+, 20,000 simulated playoffs</small></h2></div>
           <table class="po-odds"><thead><tr><th>Seed</th><th>Team</th><th class="hide-s">Quarters</th><th>Semis</th><th>Final</th><th>Title</th></tr></thead><tbody>
           ${list.map(a=>`<tr><td>${seed(a)}</td><td><button class="po-tm" type="button" data-open="${esc(a)}">${logo(a)}${esc(nm(a))}</button></td><td class="hide-s">${seed(a)<=4 ? 'Bye' : poPct(O[a].q)}</td>${hc(O[a].s)}${hc(O[a].f)}<td class="w">${poPct(O[a].w)}</td></tr>`).join('')}</tbody></table></div>
-        <div class="card"><div class="ch"><h2>How the field is set</h2></div>
+        ${FR ? '' : `<div class="card"><div class="ch"><h2>How the field is set</h2></div>
           <p class="po-note" style="color:var(--ink)">Automatic bids: ${Object.entries(F.why).map(([a,w])=>`<b>${esc(nm(a))}</b> (${esc(w)})`).join(', ')}.</p>
           ${F.g6missing ? '<p class="po-note">No Group of Six team is in the CFP Top 25, so its automatic bid is TBD.</p>' : ''}
           ${S.poScn.champ.G6 ? `<p class="po-note">Your scenario gives <b>${esc(nm(S.poScn.champ.G6))}</b> the Group of Six bid.</p>`
             : F.g6own ? `<p class="po-note"><b>${esc(nm(F.g6own))}</b> holds the Group of Six bid as the committee's top Group of Six team this week${F.ranks[F.g6own] > TOP ? ' (outside the Top 25, which is all the committee publishes)' : ''}.</p>`
             : F.g6fb ? `<p class="po-note">No Group of Six team is in this week's CFP Top 25 (the committee only publishes 25). <b>${esc(nm(F.g6fb))}</b> holds the Group of Six bid as the committee's top Group of Six team in its last release that had one.</p>` : ''}
           <p class="po-note">The top 4 seeds get byes. Automatic qualifiers ranked outside the CFP top 12 take the bottom seeds. Power 4 champions are projected as each conference's highest-ranked team that can still win it. The Group of Six bid goes to the highest-ranked Group of Six team, conference champion or not.</p>
-          ${F.out.length ? `<p class="po-note">First teams out: ${F.out.map(a=>`${esc(nm(a))} (#${F.ranks[a]})`).join(', ')}</p>` : ''}</div>
+          ${F.out.length ? `<p class="po-note">First teams out: ${F.out.map(a=>`${esc(nm(a))} (#${F.ranks[a]})`).join(', ')}</p>` : ''}</div>`}
       </div>`;
     poSortable();
+  }
+  // the Bracket Challenge bar above the bracket: tiebreaker + Save while open; status before / after
+  function brBar(FR){
+    const def = '<span class="po-note" style="margin:0">Tap a team to send it to the next round. Your picks aren’t saved.</span>';
+    if(!FR) return def;
+    const lock = Date.parse(FR.lock_at), now = serverNow(), P = S.po.pick, n = PO_IDS.filter(id=>P[id]).length;
+    if(now >= lock) return `<span class="po-note" style="margin:0"><b>Bracket Challenge locked</b> ${esc(etTime(new Date(lock)))}.${S.myBracket ? ' Your saved bracket is shown (changes here aren’t saved).' : ''} Standings are on the Leagues tab.</span>`;
+    if(!FR.open) return `<span class="po-note" style="margin:0"><b>The Bracket Challenge opens soon.</b> Until then, tap teams to try a bracket; it isn’t saved.</span>`;
+    if(!S.canWrite) return `<span class="po-note" style="margin:0"><b>Bracket Challenge:</b> approved voters fill in a bracket until ${esc(etTime(new Date(lock)))}. Tap teams to try one; it isn’t saved.</span>`;
+    const M = S.myBracket, dirty = !M || PO_IDS.some(id=>P[id]!==M.picks[id]) || (S.poTb!=null && S.poTb!==M.tiebreak);
+    const msg = n<11 ? `${n} of 11 games picked` : S.poTb==null ? 'Enter the tiebreaker' : dirty ? (M ? 'Changes not saved' : 'Ready to save') : M.saved_at ? `Saved ${esc(atTime(M.saved_at))}` : 'Saved';
+    return `<span class="po-note" style="margin:0;flex-basis:100%"><b>Bracket Challenge:</b> pick every game, enter the tiebreaker, then <b>Save bracket</b>. You can change it until ${esc(etTime(new Date(lock)))}.</span>
+      <label class="po-note" style="margin:0">Tiebreaker: total points in the title game <input type="number" id="poTb" min="0" max="200" inputmode="numeric" style="width:5em" value="${S.poTb==null ? '' : S.poTb}"></label>
+      <span class="status${dirty?' nudge':''}" id="poBrMsg">${msg}</span>
+      <button class="btn${dirty && n===11 && S.poTb!=null ? ' primary' : ''}" type="button" data-po="save"${dirty && n===11 && S.poTb!=null ? '' : ' disabled'}>${dirty || !M ? 'Save bracket' : 'Saved'}</button>`;
+  }
+  document.addEventListener('input', e=>{ if(e.target.id!=='poTb') return; const v=e.target.value.trim(), n=Number(v);
+    S.poTb = v!=='' && Number.isInteger(n) && n>=0 && n<=200 ? n : null;
+    const bar = e.target.closest('.po-bar'); if(bar){ const pos=e.target.selectionStart; renderPlayoffs(); const t=$('poTb'); if(t){ t.focus(); try{ t.setSelectionRange(pos,pos); }catch(x){} } } });
+  async function saveBracket(){
+    const FR = S.cfpFieldRow, P = S.po.pick; if(!FR || !S.canWrite || PO_IDS.some(id=>!P[id]) || S.poTb==null) return;
+    if(!(S.me.profile && S.me.profile.username)){ renderAcct(); $('acctDlg').showModal(); acctMsg('Choose a username first, then save again.'); $('acctName').focus(); return; }
+    const picks = Object.fromEntries(PO_IDS.map(id=>[id, P[id]]));
+    const { data, error } = await sb.from('brackets').upsert({user_id:S.me.user.id, season:FR.season || S.meta.season, picks, tiebreak:S.poTb}).select('picks,tiebreak,saved_at').single();
+    if(error){ toast(sbErr(error, 'Couldn’t save your bracket. If the challenge has locked, it can’t change any more.')); return; }
+    S.myBracket = data; renderPlayoffs(); toast(`Bracket saved ✓ (champion: ${nm(picks.c)})`);
   }
   function poScnHtml(F){
     const sc=S.poScn, race=F.race, champOf = c => c==='G6' ? Object.entries(F.why).find(([,w])=>w.startsWith('top Group of Six'))?.[0] : Object.entries(F.why).find(([,w])=>w===c+' champ')?.[0];
@@ -2072,6 +2114,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const b=e.target.closest('[data-po]');
     if(b && b.dataset.po==='scnreset'){ Object.assign(S.poScn, {champ:{}, order:null}); renderPlayoffs(); return; }
     if(b && b.dataset.po==='all'){ S.poScn.all = !S.poScn.all; renderPlayoffs(); return; }
+    if(b && b.dataset.po==='save'){ saveBracket(); return; }
     if(b && b.dataset.po==='reset'){ S.po.pick={}; renderPlayoffs(); }
     if(b && b.dataset.po==='fav'){ S.po.pick={}; PO_IDS.forEach(id=>{ const [x,y]=poTeams(F,id); S.po.pick[id] = x&&y ? (poP(x,y,id[0]==='f')>=0.5 ? x : y) : (x||y); }); renderPlayoffs(); }
     const c=e.target.closest('[data-pcol]'); if(c){ const col=$('poMain').querySelectorAll('.po-col')[+c.dataset.pcol]; $('poScroll').scrollTo({left: col.offsetLeft-4, behavior:'smooth'}); }
@@ -2947,6 +2990,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     $('lgStand').innerHTML = `<thead><tr class="cols"><th>#</th><th style="text-align:left">Voter</th><th>Total points</th><th>${lastChamp ? 'Championship Picks' : last!=null?`Week ${last}`:'Last week'} points</th><th>Record</th><th title="Right calls where your team was ranked lower in that week's AP poll">Upsets called</th></tr></thead><tbody>${
       rows.length ? rows.map((r,i)=>`<tr class="${r.id===uid?'me':''}"><td>${r.t?i+1:'–'}</td><td style="text-align:left"><button class="linkbtn vname" data-voter="${esc(r.id)}">${esc(lgName(r.id))}</button>${r.id===uid?' (you)':''}</td><td class="strong">${ptsTxt(r.t&&r.t.season_points)}</td><td>${ptsTxt(r.w&&r.w.points)}</td><td>${r.t?`${r.t.season_right}-${r.t.season_wrong}`:'–'}</td><td>${r.t && r.t.season_upsets!=null ? r.t.season_upsets : '–'}</td></tr>`).join('') : '<tr><td colspan="6" class="dim">Voters appear here after their first ballot.</td></tr>'}${
       apS.length ? `<tr class="dim"><td></td><td style="text-align:left">AP poll <small>(record for reference)</small></td><td>–</td><td>–</td><td>${apS.reduce((x,y)=>x+y.right,0)}-${apS.reduce((x,y)=>x+y.wrong,0)}</td><td>–</td></tr>` : ''}</tbody>`;
+    renderPostStandings();
     // league poll (All voters' poll is the Straw Poll)
     const polls = S.lg.polls[l.id] || {}, pw = Object.keys(polls).map(Number).sort((a,b)=>a-b);
     $('lgPollSec').hidden = l.everyone;
@@ -3810,7 +3854,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   // Bowl Pick'em = contest 'bowls' (per-game locks, the owner's slate); Bracket Challenge = cfp_field + brackets.
   const isCfpGame = g => /playoff|national championship|\bCFP\b/i.test((g && g.name) || '');
   const knownTeam = a => !!a && !/^TBD$/i.test(a);
-  S.bowls = {season:null, contest:null, games:[]}; S.cfpFieldRow = null; S.bowlTick = null;
+  S.bowls = {season:null, contest:null, games:[], mine:{}, draft:{}, pub:[]}; S.cfpFieldRow = null; S.bowlTick = null; S.myBracket = null; S.pubBrackets = []; S.poTb = null;
   async function loadPostContests(){
     await teamsReady;
     const season = S.meta && S.meta.season; if(!sb || !season) return;
@@ -3818,11 +3862,153 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       sb.from('contests').select('lock_at,per_game').eq('season', season).eq('contest', 'bowls'),
       sb.from('contest_games').select('game_id,home,away,start,label').eq('season', season).eq('contest', 'bowls'),
       sb.from('cfp_field').select('seeds,lock_at,open').eq('season', season)]);
-    S.bowls = {season, contest: (k.data||[])[0] || null, games: g.data || []};
+    const uid = S.me && S.me.user.id;
+    const [mp, pp, mb, pb] = await Promise.all([
+      uid ? sb.from('contest_picks').select('game_id,team').eq('season', season).eq('contest', 'bowls').eq('user_id', uid) : {data:[]},
+      sb.rpc('contest_picks_public', {s: season, c: 'bowls'}),
+      uid ? sb.from('brackets').select('picks,tiebreak,saved_at').eq('season', season).eq('user_id', uid) : {data:[]},
+      sb.rpc('brackets_public', {s: season})]);
+    const mine = {}; (mp.data||[]).forEach(x=>mine[x.game_id]=x.team);
+    let draft = {}; try { draft = JSON.parse(localStorage.getItem(bwKey(uid, season)) || '{}') || {}; } catch(e){}
+    S.bowls = {season, contest: (k.data||[])[0] || null, games: (g.data || []).sort((a,b)=>String(a.start).localeCompare(String(b.start))),
+               mine, draft: Object.assign({}, mine, draft), pub: pp.data || []};
     S.cfpFieldRow = f.error ? null : (f.data||[])[0] || null;
+    S.myBracket = (mb.data||[])[0] || null; S.pubBrackets = pb.data || [];
+    if(S.myBracket && !Object.keys(S.po.pick).length) S.poLoadMine = true;
     S.bowlTick = null;
+    renderBowls(); if(S.tab==='playoffs') renderPlayoffs(); if(S.tab==='leagues') renderPostStandings();
     if(S.isOwner) renderAdmin();
   }
+  // ---------- BOWL PICK'EM (voters) ----------
+  const bwKey = (uid, season) => `sp-bowls:${uid}:${season}`;
+  const bwGame = id => (S.post||[]).find(g=>String(g.id)===String(id)) || {};
+  const bwLocked = c => !!c.start && serverNow() >= Date.parse(c.start);
+  const bwOpenNow = () => !!S.bowls.contest && serverNow() < Date.parse(S.bowls.contest.lock_at) && S.bowls.games.some(c=>!bwLocked(c));
+  const bwWinner = c => { const g=bwGame(c.game_id); return g.hp!=null && g.ap!=null && g.hp!==g.ap ? (g.hp>g.ap ? c.home : c.away) : null; };
+  const bwDirty = () => S.bowls.games.some(c=>!bwLocked(c) && S.bowls.draft[c.game_id] && S.bowls.draft[c.game_id]!==S.bowls.mine[c.game_id]);
+  function bwSaveDraft(){ const uid=S.me && S.me.user.id; if(!uid) return;
+    try { const d={}; S.bowls.games.forEach(c=>{ const t=S.bowls.draft[c.game_id]; if(t && t!==S.bowls.mine[c.game_id] && !bwLocked(c)) d[c.game_id]=t; });
+      if(Object.keys(d).length) localStorage.setItem(bwKey(uid, S.bowls.season), JSON.stringify(d)); else localStorage.removeItem(bwKey(uid, S.bowls.season)); } catch(e){} }
+  window.addEventListener('beforeunload', e=>{ if(S.canWrite && S.bowls.games.length && bwDirty()){ e.preventDefault(); e.returnValue=''; } });
+  function bowlGameHtml(c, can){
+    const g = bwGame(c.game_id), A=c.away, H=c.home, locked = bwLocked(c), win = bwWinner(c), mine = (locked ? S.bowls.mine : S.bowls.draft)[c.game_id];
+    const m = typeof g.model==='number' ? g.model : ((S.teams[H]||{}).powerRating||0) - ((S.teams[A]||{}).powerRating||0);
+    const ph = winPct(m)/100, home = m>=0 ? ph : 1-ph, away = 1-home;
+    const who = {}; if(locked) S.bowls.pub.forEach(x=>{ if(String(x.game_id)===String(c.game_id)) (who[x.team]=who[x.team]||[]).push(x.username); });
+    const tile = (t, p) => { const won = win && t===win, lost = win && t!==win, rk = headRank(t);
+      const mark = mine===t ? (win ? (won ? '<span class="mk ok">✓</span>' : '<span class="mk no">✗</span>') : '<span class="mk pick" title="Your pick">✓</span>') : '';
+      const sub = [S.teams[t] ? rec(S.teams[t].w, S.teams[t].l) : '', locked ? `${(who[t]||[]).length} pick${(who[t]||[]).length===1?'':'s'}` : ''].filter(Boolean).join(' · ');
+      return `<button type="button" class="ch-tm${won?' won':''}${lost?' lost':''}" data-bwpick="${esc(c.game_id)}" data-team="${esc(t)}" aria-pressed="${mine===t}"${can && !locked ? '' : ' disabled'} aria-label="${esc(nm(t))}${mine===t ? ', your pick' : ''}">`
+        + `${logo(t)}<span style="min-width:0"><span class="nm">${rk && rk<=TOP ? `<span class="rk">${rk}</span>` : ''}${esc(nm(t))}</span><small>${sub}</small></span><span class="pct">${Math.round(p*100)}%${mark}</span></button>`; };
+    const when = g.hp!=null && g.ap!=null ? `Final: ${esc(nm(A))} ${g.ap}, ${esc(nm(H))} ${g.hp}` : locked ? 'Locked' : `Locks ${esc(kick(c.start))}`;
+    const line = typeof g.line==='number' ? `Line: ${spread(g.line, H, A)}` : 'Line: not posted yet';
+    const names = locked && (who[A] || who[H]) ? `<div class="ch-who">${[A,H].map(t=>`<span>${who[t] ? `<b>${esc(nm(t))}:</b> ${who[t].map(esc).join(', ')}` : ''}</span>`).join('')}</div>` : '';
+    return `<div class="ch-gm"><div class="hd"><b>${esc(c.label||'Bowl')}</b><span>${when}</span></div>
+      <div class="ch-pair">${tile(A, away)}${tile(H, home)}</div>${names}
+      <div class="ch-wb"><span class="${away>home?'fav':''}" style="width:${(away*100).toFixed(1)}%"></span><span class="${home>away?'fav':''}" style="width:${(home*100).toFixed(1)}%"></span></div>
+      <div class="ch-ln"><span>Wolp+ win chance · ${esc(kick(c.start))}</span><span>Wolp+: ${spread(m, H, A)} · ${line}</span></div>
+      <details class="ch-pv"><summary>Matchup preview</summary>${matchupHtml(A, H, null, true)}</details></div>`;
+  }
+  function renderBowls(){
+    const box = $('bowlCard'), jump = $('bwJump'); if(!box) return;
+    const B = S.bowls; box.hidden = !B.contest || !B.games.length; if(box.hidden){ jump.hidden = true; return; }
+    const can = S.canWrite, open = bwOpenNow(), still = B.games.filter(c=>!bwLocked(c)), N = still.length, n = still.filter(c=>B.draft[c.game_id]).length, dirty = bwDirty();   // progress counts the bowls still open
+    const nSaved = B.games.filter(c=>B.mine[c.game_id]).length, mineFinal = B.games.filter(c=>B.mine[c.game_id] && bwWinner(c)), right = mineFinal.filter(c=>B.mine[c.game_id]===bwWinner(c)).length;
+    const keep = [...box.querySelectorAll('.ch-pv[open]')].map(d=>d.closest('.ch-gm').querySelector('[data-bwpick]').dataset.bwpick);
+    box.innerHTML = `<div class="ch-top"><div><h2>Bowl Pick'em</h2><p class="sub">${can ? `Pick the winner of each bowl, then press <b>Submit picks</b>. Each bowl locks at its own kickoff; its picks are shown then.` : 'Approved voters pick the winner of each bowl. Each bowl locks at its own kickoff; then everyone’s picks for it are shown here.'} 1 point for each right winner.${mineFinal.length ? ` <b>You: ${right} of ${mineFinal.length}</b> so far.` : ''}</p></div>
+      ${can && open ? `<div class="ch-prog">${n} of ${N} open bowl${N===1?'':'s'} picked<span class="bar"><i style="width:${(n/N*100).toFixed(0)}%"></i></span></div>` : ''}</div>
+      <div class="ch-grid">${B.games.map(c=>bowlGameHtml(c, can)).join('')}</div>
+      ${can && open ? `<div class="ch-sub">${dirty ? '<span class="ch-st-msg warn">Not submitted yet</span>' : nSaved ? '<span class="ch-st-msg ok">Submitted ✓</span>' : ''}<button type="button" class="btn${dirty?' primary':''}" data-bwsubmit${dirty?'':' disabled'}>${dirty || !nSaved ? 'Submit picks' : 'Submitted'}</button></div>` : ''}`;
+    keep.forEach(id=>{ const t=box.querySelector(`[data-bwpick="${CSS.escape(id)}"]`); const d=t && t.closest('.ch-gm').querySelector('.ch-pv'); if(d) d.open=true; });
+    // a ballot week open at the same time: the ballot first, this card at the bottom with a jump link
+    const vw=$('view-work'), both = S.vote.state==='ready' && openWeekNum()!=null && open && can;
+    if(both){ if(vw.lastElementChild!==box) vw.appendChild(box); } else if(jump.nextElementSibling!==box) jump.after(box);
+    jump.hidden = !both; if(both) jump.innerHTML = `<b>Bowl Pick'em is open.</b> <button type="button" class="linkbtn" data-bwjump>Jump to it ↓</button>`;
+  }
+  document.addEventListener('click', async e=>{
+    if(e.target.closest('[data-bwjump]')){ $('bowlCard').scrollIntoView({behavior:'smooth', block:'start'}); return; }
+    const t = e.target.closest('[data-bwpick]');
+    if(t){ if(t.disabled || !S.canWrite) return; const c=S.bowls.games.find(x=>String(x.game_id)===t.dataset.bwpick); if(!c || bwLocked(c)){ renderBowls(); return; }
+      S.bowls.draft[c.game_id] = t.dataset.team; bwSaveDraft(); renderBowls(); return; }
+    const b = e.target.closest('[data-bwsubmit]'); if(!b || b.disabled || !S.canWrite) return;
+    const B = S.bowls, rows = B.games.filter(c=>!bwLocked(c) && B.draft[c.game_id] && B.draft[c.game_id]!==B.mine[c.game_id])
+      .map(c=>({user_id:S.me.user.id, season:B.season, contest:'bowls', game_id:Number(c.game_id), team:B.draft[c.game_id]}));
+    if(!rows.length){ renderBowls(); return; }
+    b.disabled = true; b.textContent = 'Submitting…';
+    const r = await sb.from('contest_picks').upsert(rows);
+    if(r.error){ renderBowls(); toast(sbErr(r.error, 'Couldn’t submit your picks. A bowl may have kicked off; reload and try again.')); return; }
+    rows.forEach(x=>B.mine[x.game_id]=x.team); bwSaveDraft(); renderBowls(); toast(`Bowl picks submitted ✓ (${rows.length})`);
+  });
+  // ---------- BRACKET CHALLENGE scoring (results from the postseason games) ----------
+  const BR_PTS = {f:1, q:2, s:4, c:8};
+  // the real bracket so far: each slot's two teams and winner, from the field + final CFP games
+  function brActual(seeds){
+    const s = n => seeds[n-1], W = {}, T = {};
+    const find = (a, b) => (S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b) || (g.home===b && g.away===a)));
+    const res = (id, a, b) => { T[id]=[a,b]; if(!a || !b) return; const g=find(a,b); if(g && g.hp!=null && g.ap!=null && g.hp!==g.ap) W[id] = g.hp>g.ap ? g.home : g.away; if(g && id==='c' && g.hp!=null && g.ap!=null) W.total = g.hp + g.ap; };
+    PO_FR.forEach(([x,y],k)=>res('f'+k, s(x), s(y)));
+    PO_QF.forEach(([b,k],i)=>res('q'+i, s(b), W['f'+k]||null));
+    res('s0', W.q0||null, W.q1||null); res('s1', W.q2||null, W.q3||null); res('c', W.s0||null, W.s1||null);
+    return {W, T};
+  }
+  function brScore(picks, seeds, act){
+    const seed = a => seeds.indexOf(a)+1; let pts=0, right=0, wrong=0, ups=0;
+    for(const id of PO_IDS){ const w = act.W[id]; if(!w) continue;
+      if(picks[id]===w){ pts += BR_PTS[id[0]]; right++; const lo = act.T[id].find(x=>x!==w); if(lo && seed(w) > seed(lo)){ pts += 1; ups++; } } else wrong++; }
+    return {pts, right, wrong, ups};
+  }
+  function wolpBracket(seeds){   // favorite every game (Wolp+), first round at the higher seed
+    const s=n=>seeds[n-1], P={}, pick=(id,a,b,h)=>{ P[id] = poP(a,b,h)>=0.5 ? a : b; };
+    PO_FR.forEach(([x,y],k)=>pick('f'+k, s(x), s(y), true)); PO_QF.forEach(([b,k],i)=>pick('q'+i, s(b), P['f'+k], false));
+    pick('s0', P.q0, P.q1, false); pick('s1', P.q2, P.q3, false); pick('c', P.s0, P.s1, false); return P;
+  }
+  // standings for a set of usernames (null = everyone): {bowls:[...], bracket:[...], post:[...]}
+  function postStandings(names){
+    const ok = u => !names || names.has(u), B = S.bowls, out = {};
+    const bw = {}; B.pub.forEach(x=>{ if(!ok(x.username)) return; const c=B.games.find(g=>String(g.game_id)===String(x.game_id)); const w=c && bwWinner(c);
+      const o = bw[x.username] = bw[x.username] || {name:x.username, pts:0, right:0, wrong:0}; if(!w) return; if(x.team===w){ o.pts++; o.right++; } else o.wrong++; });
+    out.bowls = Object.values(bw);
+    const F = S.cfpFieldRow, br = {};
+    if(F){ const act = brActual(F.seeds);
+      S.pubBrackets.forEach(b=>{ if(!ok(b.username)) return; const sc=brScore(b.picks, F.seeds, act); br[b.username] = Object.assign({name:b.username, champ:b.picks.c, tb:b.tiebreak, tbOff: act.W.total!=null ? Math.abs(b.tiebreak-act.W.total) : null}, sc); });
+      out.wolp = Object.assign({name:'Wolp+ bracket', champ:null, ref:true}, brScore(wolpBracket(F.seeds), F.seeds, act)); out.wolp.champ = wolpBracket(F.seeds).c; }
+    out.bracket = Object.values(br);
+    const all = {}; [...out.bowls, ...out.bracket].forEach(o=>{ const a = all[o.name] = all[o.name] || {name:o.name, bowls:0, bracket:0, pts:0}; });
+    out.bowls.forEach(o=>{ all[o.name].bowls=o.pts; }); out.bracket.forEach(o=>{ all[o.name].bracket=o.pts; all[o.name].tbOff=o.tbOff; });
+    Object.values(all).forEach(o=>o.pts=o.bowls+o.bracket); out.post = Object.values(all);
+    const tb = (a,b)=>(a.tbOff==null?1e9:a.tbOff)-(b.tbOff==null?1e9:b.tbOff);
+    out.bowls.sort((a,b)=>b.pts-a.pts || b.right-a.right || a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
+    out.bracket.sort((a,b)=>b.pts-a.pts || tb(a,b) || a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
+    out.post.sort((a,b)=>b.pts-a.pts || tb(a,b) || a.name.toLowerCase().localeCompare(b.name.toLowerCase()));
+    return out;
+  }
+  S.postTab = 'post';
+  function renderPostStandings(){
+    const sec = $('lgPostSec'); if(!sec) return;
+    const has = (S.bowls.contest && S.bowls.games.length) || S.cfpFieldRow; sec.hidden = !has || !S.canWrite || S.lg.state!=='ready'; if(sec.hidden) return;
+    const l = curLeague(), me = S.me && S.me.profile && S.me.profile.username;
+    const names = l && !l.everyone ? new Set((S.lg.members[l.id]||[]).map(lgName)) : null, st = postStandings(names);
+    $('lgPostTabs').innerHTML = [['post','Postseason'],['bowls','Bowl Pick\'em'],['bracket','Bracket']].map(([k,lab])=>`<button type="button" class="pill" data-posttab="${k}" aria-pressed="${S.postTab===k}">${lab}</button>`).join('');
+    const place = (rows, key) => rows.map((o,i)=>i && o[key]===rows[i-1][key] ? '' : i+1);
+    const tr = (o, i, cells) => `<tr class="${o.name===me?'me':''}${o.ref?' dim':''}"><td>${o.ref?'':i}</td><td style="text-align:left">${esc(o.name)}${o.name===me?' (you)':''}</td>${cells}</tr>`;
+    let head, body, note;
+    if(S.postTab==='bowls'){ const r=st.bowls, pl=place(r,'pts');
+      head = '<th>#</th><th style="text-align:left">Voter</th><th>Points</th><th>Record</th>';
+      body = r.map((o,i)=>tr(o, pl[i], `<td class="strong">${o.pts}</td><td>${o.right}-${o.wrong}</td>`)).join('');
+      note = 'Bowl Pick\'em: 1 point for each right winner. Picks are shown once each bowl kicks off.'; }
+    else if(S.postTab==='bracket'){ const r=st.bracket, pl=place(r,'pts');
+      head = '<th>#</th><th style="text-align:left">Voter</th><th>Points</th><th>Record</th><th>Upsets</th><th style="text-align:left">Champion</th><th>Tiebreaker</th>';
+      body = r.map((o,i)=>tr(o, pl[i], `<td class="strong">${o.pts}</td><td>${o.right}-${o.wrong}</td><td>${o.ups}</td><td style="text-align:left">${esc(nm(o.champ||''))}</td><td>${o.tb}</td>`)).join('')
+        + (st.wolp && r.length ? tr(st.wolp, '', `<td>${st.wolp.pts}</td><td>${st.wolp.right}-${st.wolp.wrong}</td><td>${st.wolp.ups}</td><td style="text-align:left">${esc(nm(st.wolp.champ||''))}</td><td>–</td>`) : '');
+      note = 'Bracket Challenge: 1 point per first-round win, 2 per quarterfinal, 4 per semifinal, 8 for the champion, +1 for each right pick of the lower seed. Ties: closest to the title game\'s total points. The Wolp+ bracket (the favorite every game) is for reference.'; }
+    else { const r=st.post, pl=place(r,'pts');
+      head = '<th>#</th><th style="text-align:left">Voter</th><th>Total</th><th>Bowl Pick\'em</th><th>Bracket</th>';
+      body = r.map((o,i)=>tr(o, pl[i], `<td class="strong">${o.pts}</td><td>${o.bowls}</td><td>${o.bracket}</td>`)).join('');
+      note = 'Postseason = Bowl Pick\'em points + Bracket Challenge points. Separate from the season\'s Ballot Score.'; }
+    $('lgPost').innerHTML = `<thead><tr class="cols">${head}</tr></thead><tbody>${body || `<tr><td colspan="7" class="dim">${S.postTab==='bracket' ? 'Brackets are shown once the first playoff game kicks off.' : 'No picks to show yet: they appear as games kick off.'}</td></tr>`}</tbody>`;
+    $('lgPostNote').textContent = note; $('lgPostSub').textContent = l && !l.everyone ? l.name : 'All voters';
+  }
+  document.addEventListener('click', e=>{ const b=e.target.closest('[data-posttab]'); if(b){ S.postTab=b.dataset.posttab; renderPostStandings(); } });
   function renderAdminBowls(){
     const list = (S.post||[]).filter(g=>!isCfpGame(g)).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
     $('admBowlSec').hidden = !list.length; if(!list.length) return;
