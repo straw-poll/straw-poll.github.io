@@ -162,6 +162,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .ch-pv{margin-top:8px;border-top:1px solid var(--line2)}
 .ch-pv>summary{list-style:none;cursor:pointer;padding:9px 0 2px;font-weight:600;color:var(--gold);font-size:13px}
 .ch-sub{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:14px} .ch-st-msg{font-weight:600;font-size:13.5px} .ch-st-msg.warn{color:var(--gold)} .ch-st-msg.ok{color:var(--win)}
+.ch-jump{margin:0 0 12px;padding:10px 14px;border:1px solid var(--gold);border-radius:10px;font-size:14px} .ch-jump .linkbtn{color:var(--gold);font-weight:600}
 .ch-allg{margin-top:6px} .ch-allg>summary{cursor:pointer;color:var(--gold);font-size:12.5px;font-weight:600;padding:4px 0}
 .ch-pv>summary::-webkit-details-marker{display:none} .ch-pv>summary::after{content:" \25BE"} .ch-pv[open]>summary::after{content:" \25B4"}
 .ch-rm{margin:8px 0 2px;padding:8px 10px;border-radius:8px;background:var(--panel);font-size:13px}
@@ -1011,6 +1012,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
 
   <!-- WORKSPACE (approved users: your own ballot; owner also gets Editor's Picks) -->
   <section id="view-work" hidden>
+    <p class="ch-jump" id="chJump" hidden></p>
     <section class="card ch-card" id="champCard" hidden></section>
     <p class="empty ch-noballot" id="chNoBallot" hidden><strong>No Top 25 ballot this week</strong>Championship weekend has the picks above instead. Ballot voting returns the morning after the title games and closes Monday at 5 PM ET.</p>
     <div class="empty" id="wsGate" role="status"></div>
@@ -1860,7 +1862,18 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   // championship week: the contest is on, no ballot week is open, and some title game isn't final yet
   const champWeek = () => !!S.champ && S.champ.games.length > 0 && S.vote.state==='ready' && openWeekNum()==null && !S.champ.games.every(g=>champResult(g).winner);   // only once the open weeks are known (signed-out visitors never load them)
-  function renderChampAll(){ renderChamp(); renderHomeChamp(); const cw = champWeek(); $('view-work').classList.toggle('champweek', cw); $('chNoBallot').hidden = !cw; }
+  function renderChampAll(){ renderChamp(); renderHomeChamp(); const cw = champWeek(); $('view-work').classList.toggle('champweek', cw); $('chNoBallot').hidden = !cw;
+    // a ballot week open at the same time (2026-11-29: Week 14 alongside the picks): the BALLOT comes first and the picks card
+    // moves below it, with a jump link at the top (the 10-game card had pushed the ballot screens down; nobody found it)
+    const vw = $('view-work'), card = $('champCard'), jump = $('chJump');
+    const both = !!S.champ && !card.hidden && S.canWrite && S.vote.state==='ready' && openWeekNum()!=null;
+    if(both){ if(vw.lastElementChild!==card) vw.appendChild(card); }
+    else if(jump.nextElementSibling!==card) jump.after(card);
+    const live = both && !champLocked();
+    jump.hidden = !live;
+    if(live) jump.innerHTML = `<b>Championship Picks are open too</b> (pick every title game by ${esc(etTime(new Date(S.champ.lock)))}). <button type="button" class="linkbtn" data-chjump>Jump to them ↓</button>`;
+  }
+  document.addEventListener('click', e=>{ if(e.target.closest('[data-chjump]')) $('champCard').scrollIntoView({behavior:'smooth', block:'start'}); });
   document.addEventListener('click', async e=>{
     const b = e.target.closest('[data-chpick]'); if(!b || b.disabled || !S.champ || !S.canWrite || champLocked()) return;
     S.champ.draft[Number(b.dataset.chpick)] = b.dataset.team; champSaveDraft(); renderChampAll();
