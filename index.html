@@ -2005,6 +2005,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       return `<div class="po-g"><div class="gl"><span>${label}</span><span>${a&&b ? 'Wolp+: '+esc(poSpread(a,b,h)) : ''}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}</div>`; };
     const O=S.po.odds, list=F.field.filter(Boolean).sort((a,b)=>O[b].w-O[a].w || seed(a)-seed(b));
     const hc = v => `<td class="h" style="--v:${v.toFixed(3)}"><span>${poPct(v)}</span></td>`, ch=P.c;
+    const keepX = $('poScroll') ? $('poScroll').scrollLeft : 0;   // a tap redraws the bracket: stay on the round you were on
     $('poMain').innerHTML = `<div class="po-bar"><button class="btn primary" type="button" data-po="fav">Fill with Wolp+ favorites</button><button class="btn" type="button" data-po="reset">Reset</button>${brBar(FR)}</div>
       <div class="po-rounds">${['First round','Quarterfinals','Semifinals','Championship'].map((r,i)=>`<button type="button" data-pcol="${i}">${r}</button>`).join('')}</div>
       <div class="po-scroll" id="poScroll"><div class="po-br">
@@ -2028,6 +2029,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
           <p class="po-note">The top 4 seeds get byes. Automatic qualifiers ranked outside the CFP top 12 take the bottom seeds. Power 4 champions are projected as each conference's highest-ranked team that can still win it. The Group of Six bid goes to the highest-ranked Group of Six team, conference champion or not.</p>
           ${F.out.length ? `<p class="po-note">First teams out: ${F.out.map(a=>`${esc(nm(a))} (#${F.ranks[a]})`).join(', ')}</p>` : ''}</div>`}
       </div>`;
+    if(keepX && $('poScroll')) $('poScroll').scrollLeft = keepX;
     poSortable();
   }
   // the Bracket Challenge bar above the bracket: tiebreaker + Save while open; status before / after
