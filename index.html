@@ -972,7 +972,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
           <li><b>Wrong:</b> the further apart the two teams were on your ballot, the more it costs: 1–9 spots apart −1, 10–19 spots −2, 20 or more −3. A team you didn't rank counts as #26, so your #1 losing to it is −3.</li>
           <li><b>Byes don't hurt:</b> each week's points are scaled to 25 games (points ÷ games × 25). Your season is the sum of your weeks.</li>
           <li>The standings show the AP poll's record (right and wrong calls, made the same way) so you can compare yours with it.</li>
-          <li><b>Championship Picks:</b> championship weekend has no Ballot Score. Instead, your Championship Picks are added to your season total: +1 for each right winner, +1 more if that winner was the betting underdog. They don't change your record or upsets called.</li>
+          <li><b>Championship Picks:</b> championship weekend has no Ballot Score. Instead, your Championship Picks are added to your season total: +1 for each right winner. They don't change your record or upsets called.</li>
         </ul>
         </div>
 
@@ -1699,8 +1699,8 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
 
   // ---------- CHAMPIONSHIP PICKS (backend/020) ----------
   // Pick the winner of every FBS conference title game. All picks lock at the first title game's kickoff; then everyone's
-  // picks are public (contest_picks_public). Scoring (public): 1 per correct winner, +1 when the pick was the kickoff
-  // line's underdog (a line under 1 point = toss-up, no underdog). Results come from teams.json (picks archive / schedule).
+  // picks are public (contest_picks_public). Scoring (public): 1 per correct winner (the underdog bonus was dropped
+  // 2026-12-01). Results come from teams.json (picks archive / schedule).
   S.champ = null;
   async function loadChamp(){
     await teamsReady;
@@ -1736,7 +1736,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const fav = typeof g.line==='number' && Math.abs(g.line)>=1 ? (g.line>0 ? c.home : c.away) : null;
     return {winner: done ? (g.hp>g.ap ? c.home : c.away) : null, underdog: fav ? (fav===c.home ? c.away : c.home) : null, line: g.line, model: g.model, g};
   }
-  const champPts = (c, team) => { const r=champResult(c); return !r.winner ? null : team===r.winner ? 1 + (team===r.underdog ? 1 : 0) : 0; };
+  const champPts = (c, team) => { const r=champResult(c); return !r.winner ? null : team===r.winner ? 1 : 0; };   // 1 point flat (no underdog bonus since 2026-12-01)
   function champStandings(){
     const by = {};
     for(const x of S.champ.pub){ const c=S.champ.games.find(g=>String(g.game_id)===String(x.game_id)); if(!c) continue;
@@ -1846,7 +1846,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     box.innerHTML = `<div class="ch-top"><div><h2>Championship picks</h2><p class="sub">${locked ? 'Picks are locked. Everyone’s picks are shown under each team.'
         : can && champBoth() ? `Pick the winner of every conference title game. Your picks are submitted with your ballot (<b>Submit ballot & picks</b> at the top); both are needed. You can change and resubmit until <b>${esc(when)}</b>.`
         : can ? `Pick the winner of every conference title game, then press <b>Submit picks</b>. You can change and resubmit until the first kickoff, <b>${esc(when)}</b>.`
-        : `Approved voters pick the winner of every conference title game. Picks lock at the first kickoff, ${esc(when)}; then everyone’s picks are shown here.`} 1 point for each right winner, +1 if you picked the underdog. Points are added to your season Ballot Score total.</p></div>
+        : `Approved voters pick the winner of every conference title game. Picks lock at the first kickoff, ${esc(when)}; then everyone’s picks are shown here.`} 1 point for each right winner. Points are added to your season Ballot Score total.</p></div>
       ${can && !locked ? `<div class="ch-prog">${n} of ${N} picked<span class="bar"><i style="width:${(n/N*100).toFixed(0)}%"></i></span></div>` : ''}</div>
       <div class="ch-grid">${C.games.map(c=>champGameHtml(c, can)).join('')}</div>
       ${can && !locked && !champBoth() ? submit : ''}
