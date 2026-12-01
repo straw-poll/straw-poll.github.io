@@ -535,6 +535,7 @@ button.slot{width:100%;background:none;border-width:0 0 1px;text-align:left;font
 @media (prefers-reduced-motion:reduce){ .pool{transition:none} }
 .pscroll .phead{position:sticky;top:0;z-index:2;background:var(--panel)}
 .ups td{vertical-align:middle}
+.admseeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px 12px} .admseeds label{display:flex;gap:8px;align-items:center;font-size:13px} .admseeds b{min-width:2.2em}
 .ups td.l{text-align:left}
 .ups input[type=text]{width:100%;min-width:14rem;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px}
 .ups input[type=checkbox]{width:17px;height:17px;accent-color:var(--gold)}
@@ -1076,6 +1077,16 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     <section class="sec" id="admG6Sec" hidden><div class="sh"><h2>Playoffs: Group of Six bid</h2></div>
       <div class="row" style="gap:10px"><select class="fsel" id="admG6" aria-label="Group of Six bid team"></select><button class="btn primary" id="admG6Save">Save</button><span class="note" id="admG6Msg" style="margin:0"></span></div>
       <p class="note">The committee only publishes its Top 25. When its top Group of Six team is outside it, pick that team here (from the committee's projected bracket). It applies to this week's CFP release for everyone; visitors can still try others in What if. Automatic = the highest-ranked Group of Six team in the Top 25, or the committee's last one if none.</p></section>
+    <section class="sec" id="admBowlSec" hidden><div class="sh"><h2>Bowl Pick'em slate</h2><button class="btn primary" id="admBowlSave" disabled>Save slate</button></div>
+      <p class="note" id="admBowlMsg" style="margin:0 0 10px"></p>
+      <div class="tblw"><table class="ups" id="admBowls"></table></div>
+      <p class="note">Tick the bowls that count. Playoff games aren't listed: they're in the Bracket Challenge. Each bowl can be picked once both teams are set, and locks at its own kickoff. Removing a bowl deletes the picks on it.</p></section>
+    <section class="sec" id="admBrSec" hidden><div class="sh"><h2>Bracket Challenge</h2>
+        <div class="row" style="gap:8px"><button class="btn" id="admBrSave">Save field</button><button class="btn primary" id="admBrOpen">Open bracket challenge</button><button class="btn quiet" id="admBrClose" hidden>Close it</button></div></div>
+      <p id="admBrMsg" style="margin:0 0 10px"></p>
+      <div class="admseeds" id="admSeeds"></div>
+      <label class="note" style="display:block;margin:10px 0 0">Lock (first playoff kickoff, your computer's time): <input type="datetime-local" id="admBrLock"> <span id="admBrLockEt"></span></label>
+      <p class="note">Filled in from the latest CFP rankings (and your Group of Six choice); check each seed against the committee's bracket before opening. Voters can save brackets only while it's open and before the lock; everyone's brackets are public after the lock.</p></section>
     <section class="sec"><div class="sh"><h2 id="bsTitle">Ballots</h2><button class="btn quiet" id="bsRefresh">Refresh</button></div>
       <div id="adminBallots"></div>
       <p class="note">Who has submitted and when. Ballots themselves stay private until the deadline, even from you.</p></section>
@@ -3795,9 +3806,91 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(team) S.cfpG6[w]=team; else delete S.cfpG6[w];
     toast(team ? `${nm(team)} holds the Group of Six bid for everyone` : 'Group of Six bid back to automatic'); renderAdminG6();
   });
+  // ---------- POSTSEASON CONTESTS (backend/022; plans/bowls-and-bracket.md) ----------
+  // Bowl Pick'em = contest 'bowls' (per-game locks, the owner's slate); Bracket Challenge = cfp_field + brackets.
+  const isCfpGame = g => /playoff|national championship|\bCFP\b/i.test((g && g.name) || '');
+  const knownTeam = a => !!a && !/^TBD$/i.test(a);
+  S.bowls = {season:null, contest:null, games:[]}; S.cfpFieldRow = null; S.bowlTick = null;
+  async function loadPostContests(){
+    await teamsReady;
+    const season = S.meta && S.meta.season; if(!sb || !season) return;
+    const [k, g, f] = await Promise.all([
+      sb.from('contests').select('lock_at,per_game').eq('season', season).eq('contest', 'bowls'),
+      sb.from('contest_games').select('game_id,home,away,start,label').eq('season', season).eq('contest', 'bowls'),
+      sb.from('cfp_field').select('seeds,lock_at,open').eq('season', season)]);
+    S.bowls = {season, contest: (k.data||[])[0] || null, games: g.data || []};
+    S.cfpFieldRow = f.error ? null : (f.data||[])[0] || null;
+    S.bowlTick = null;
+    if(S.isOwner) renderAdmin();
+  }
+  function renderAdminBowls(){
+    const list = (S.post||[]).filter(g=>!isCfpGame(g)).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+    $('admBowlSec').hidden = !list.length; if(!list.length) return;
+    const saved = new Set(S.bowls.games.map(g=>String(g.game_id)));
+    if(!S.bowlTick) S.bowlTick = new Set(saved);
+    const T = S.bowlTick, add = [...T].filter(i=>!saved.has(i)).length, rem = [...saved].filter(i=>!T.has(i)).length;
+    const rk = a => { const r = headRank(a); return r && r<=25 ? `<span class="ork">#${r}</span> ` : ''; };
+    $('admBowls').innerHTML = `<thead><tr><th></th><th class="l">Bowl</th><th class="l">Kickoff</th><th class="l">Matchup</th><th>Line</th><th>Wolp+</th></tr></thead><tbody>${list.map(g=>{
+      const id = String(g.id), ok = knownTeam(g.home) && knownTeam(g.away), on = T.has(id);
+      return `<tr><td><input type="checkbox" data-bowl="${esc(id)}"${on?' checked':''}${ok || on ? '' : ' disabled'} aria-label="${esc(g.name||'Bowl')} in the slate"></td>
+        <td class="l">${esc(g.name||'Bowl')}</td><td class="l">${esc(etTime(new Date(g.start)))}</td>
+        <td class="l">${ok ? `${rk(g.away)}${esc(nm(g.away))} vs ${rk(g.home)}${esc(nm(g.home))}` : '<span class="dim">Teams not set yet</span>'}</td>
+        <td>${typeof g.line==='number' ? esc(spread(g.line, g.home, g.away)) : '–'}</td><td>${typeof g.model==='number' ? esc(spread(g.model, g.home, g.away)) : '–'}</td></tr>`; }).join('')}</tbody>`;
+    $('admBowlMsg').textContent = `${saved.size} bowl${saved.size===1?'':'s'} in the slate` + (add||rem ? ` · not saved: +${add} / −${rem}` : '');
+    $('admBowlSave').disabled = !(add || rem);
+  }
+  document.addEventListener('change', e=>{ const b=e.target.closest('[data-bowl]'); if(!b || !S.bowlTick) return;
+    if(b.checked) S.bowlTick.add(b.dataset.bowl); else S.bowlTick.delete(b.dataset.bowl); renderAdminBowls(); });
+  $('admBowlSave').addEventListener('click', async ()=>{
+    const season = S.bowls.season || (S.meta && S.meta.season), saved = new Set(S.bowls.games.map(g=>String(g.game_id))), T = S.bowlTick;
+    const byId = Object.fromEntries((S.post||[]).map(g=>[String(g.id), g]));
+    const add = [...T].filter(i=>!saved.has(i)).map(i=>byId[i]).filter(Boolean), rem = [...saved].filter(i=>!T.has(i));
+    if(rem.length && !confirm(`Remove ${rem.length} bowl${rem.length===1?'':'s'} from the slate? Any picks on ${rem.length===1?'it':'them'} are deleted.`)) return;
+    $('admBowlSave').disabled = true;
+    if(!S.bowls.contest){   // the contest closes after the bowl season; each bowl locks at its own kickoff
+      const r = await sb.from('contests').insert({season, contest:'bowls', per_game:true, lock_at:`${season+1}-02-01T05:00:00Z`});
+      if(r.error){ toast(sbErr(r.error, 'Couldn’t create the Bowl Pick’em. If it says per_game is missing, run backend/022.')); renderAdminBowls(); return; }
+    }
+    if(add.length){ const r = await sb.from('contest_games').insert(add.map(g=>({season, contest:'bowls', game_id:Number(g.id), home:g.home, away:g.away, start:g.start, label:String(g.name||'Bowl').slice(0,80)})));
+      if(r.error){ toast(sbErr(r.error, 'Couldn’t add the bowls. Try again.')); await loadPostContests(); return; } }
+    for(const i of rem){ const r = await sb.from('contest_games').delete().eq('season', season).eq('contest', 'bowls').eq('game_id', Number(i));
+      if(r.error){ toast(sbErr(r.error, 'Couldn’t remove a bowl. Try again.')); break; } }
+    await loadPostContests(); toast('Bowl slate saved');
+  });
+  // bracket field: the saved one, else the page's field from the latest CFP rankings
+  function admSeedsNow(){ return S.cfpFieldRow ? S.cfpFieldRow.seeds.slice() : (((poField()||{}).realField)||[]).slice(0, 12); }
+  const firstCfpKick = () => (S.post||[]).filter(isCfpGame).map(g=>g.start).filter(Boolean).sort()[0] || null;
+  const toLocalInput = t => { if(!t) return ''; const d=new Date(t); d.setMinutes(d.getMinutes()-d.getTimezoneOffset()); return d.toISOString().slice(0,16); };
+  function renderAdminBracket(){
+    const has = cfpWeeks().length > 0 || !!S.cfpFieldRow; $('admBrSec').hidden = !has; if(!has) return;
+    const F = S.cfpFieldRow, seeds = admSeedsNow(), teams = Object.keys(S.teams).sort((a,b)=>nm(a).localeCompare(nm(b)));
+    if(!$('admSeeds').contains(document.activeElement)) $('admSeeds').innerHTML = Array.from({length:12}, (_,i)=>`<label><b>#${i+1}</b><select class="fsel" data-seed="${i}"><option value="">–</option>${teams.map(a=>`<option value="${esc(a)}"${a===seeds[i]?' selected':''}>${esc(nm(a))}</option>`).join('')}</select></label>`).join('');
+    if(document.activeElement!==$('admBrLock')) $('admBrLock').value = toLocalInput(F ? F.lock_at : firstCfpKick());
+    const lk = $('admBrLock').value ? new Date($('admBrLock').value) : null; $('admBrLockEt').textContent = lk && !isNaN(lk) ? `= ${etTime(lk)}` : '';
+    const locked = F && Date.now() >= Date.parse(F.lock_at);
+    $('admBrMsg').innerHTML = !F ? 'Not set up yet. Check the field and the lock time, then <b>Save field</b>.'
+      : locked ? `Locked ${esc(etTime(new Date(F.lock_at)))}. Brackets are public.`
+      : F.open ? `<b>Open.</b> Voters can save brackets until ${esc(etTime(new Date(F.lock_at)))}.` : `Saved, not open yet. Locks ${esc(etTime(new Date(F.lock_at)))}.`;
+    $('admBrOpen').hidden = !F || F.open || locked; $('admBrClose').hidden = !F || !F.open || locked;
+  }
+  $('admBrLock').addEventListener('input', ()=>{ const lk=$('admBrLock').value ? new Date($('admBrLock').value) : null; $('admBrLockEt').textContent = lk && !isNaN(lk) ? `= ${etTime(lk)}` : ''; });
+  async function admSaveField(open){
+    const season = S.meta && S.meta.season, seeds = [...document.querySelectorAll('[data-seed]')].map(x=>x.value);
+    const lk = $('admBrLock').value ? new Date($('admBrLock').value) : null;
+    if(seeds.some(x=>!x) || new Set(seeds).size!==12){ toast('Pick 12 different teams, one for each seed.'); return; }
+    if(!lk || isNaN(lk)){ toast('Set the lock time (the first playoff kickoff).'); return; }
+    const F = S.cfpFieldRow, changed = F && JSON.stringify(F.seeds)!==JSON.stringify(seeds);
+    if(changed && F.open && !confirm('The challenge is open. Changing seeds can make brackets already saved impossible. Change them anyway?')) return;
+    const r = await sb.from('cfp_field').upsert({season, seeds, lock_at: lk.toISOString(), open: open==null ? !!(F && F.open) : open});
+    if(r.error){ toast(sbErr(r.error, 'Couldn’t save the field. If cfp_field is missing, run backend/022.')); return; }
+    await loadPostContests(); toast(open===true ? 'Bracket Challenge is open' : open===false ? 'Bracket Challenge closed' : 'Field saved');
+  }
+  $('admBrSave').addEventListener('click', ()=>admSaveField(null));
+  $('admBrOpen').addEventListener('click', ()=>{ if(confirm('Open the Bracket Challenge for every approved voter?')) admSaveField(true); });
+  $('admBrClose').addEventListener('click', ()=>admSaveField(false));
   function renderAdmin(){
     if(!S.isOwner) return;
-    renderAdminG6();
+    renderAdminG6(); renderAdminBowls(); renderAdminBracket();
     renderUpsetRecord(); renderPollCmp(); renderModelCmp(); renderBallotStatus();
     const o=openWeekNum(), nx=S.vote.next;
     $('adminVote').innerHTML = S.vote.state==='loading' ? 'Loading…' : S.vote.state==='error' ? esc(sbErr(S.vote.err, 'Voting status couldn’t load. Reload the page to try again.'))
@@ -3945,11 +4038,11 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const f = (()=>{ try{ return JSON.parse(localStorage.getItem('cfb-dials')||'null'); }catch(e){ return null; } })();  // each viewer's own what-if
     if(f && typeof f==='object' && 'Group of 5' in f){ f['Group of 6'] = f['Group of 5']; delete f['Group of 5']; }  // renamed 2026-10-04
     if(f && typeof f==='object'){ const g=Object.fromEntries(Object.entries(f).filter(([k])=>DIALS.includes(k))); S.adj={...g}; S.adjPub={...g}; S._mdl=null; }
-    loadUpsets(); loadCfpG6(); loadChamp();
+    loadUpsets(); loadCfpG6(); loadChamp(); loadPostContests();
     db.teams.then(d=>{
       S.meta = {through:d.through, updatedAt:d.updatedAt, season:d.season};
       if(d.season){ $('brandYr').textContent=d.season; document.title=`Straw Poll ${d.season}`; }
-      S._sp = null; S.teamsRaw = d.teams||{}; S.model = d.model||null; S.schedule = d.schedule||null; S.ap = d.ap||null; S.cfp = d.cfp||null; S.picks = d.picks||[];
+      S._sp = null; S.teamsRaw = d.teams||{}; S.model = d.model||null; S.schedule = d.schedule||null; S.ap = d.ap||null; S.cfp = d.cfp||null; S.picks = d.picks||[]; S.post = d.postseason||[];
       $('tab-playoffs').hidden = $('bTabPo').hidden = !cfpWeeks().length;   // the Playoffs tab appears with the first CFP rankings
       mergeModel(); renderConfs(); renderAll(); teamsLoaded(); pollLive();
     }).catch(()=>{ $('stamp').textContent='Team data couldn’t load. Reload the page to try again.'; S.loadErr=true; renderBanner(); toast('Team data couldn’t load. Reload the page to try again.'); teamsLoaded(); });
