@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-11-30T12:07:49.945908+00:00",
+ "updatedAt": "2026-12-01T12:07:48.905204+00:00",
  "through": "games through Sat, Nov 28",
  "teams": {
   "Air Force": {
@@ -20993,7 +20993,7 @@
     "home": "Liberty",
     "away": "Jacksonville State",
     "neutral": false,
-    "line": 13.75,
+    "line": 13.25,
     "model": 12.8
    },
    {
@@ -21002,7 +21002,7 @@
     "home": "Georgia Southern",
     "away": "Louisiana Tech",
     "neutral": false,
-    "line": 3.0,
+    "line": 2.5,
     "model": 6.5
    },
    {
@@ -21011,7 +21011,7 @@
     "home": "Boise State",
     "away": "San Diego State",
     "neutral": false,
-    "line": 16.0,
+    "line": 16.75,
     "model": 15.7
    },
    {
@@ -21029,7 +21029,7 @@
     "home": "New Mexico",
     "away": "North Dakota State",
     "neutral": false,
-    "line": 7.0,
+    "line": 7.25,
     "model": 10.4
    },
    {
@@ -21038,7 +21038,7 @@
     "home": "Miami",
     "away": "Wake Forest",
     "neutral": true,
-    "line": 3.25,
+    "line": 3.5,
     "model": -5.5
    },
    {
@@ -21047,7 +21047,7 @@
     "home": "Buffalo",
     "away": "Toledo",
     "neutral": true,
-    "line": -7.75,
+    "line": -7.25,
     "model": -7.6
    },
    {
@@ -21056,7 +21056,7 @@
     "home": "Georgia",
     "away": "Texas",
     "neutral": true,
-    "line": 9.5,
+    "line": 9.75,
     "model": 12.8
    },
    {
@@ -21065,7 +21065,7 @@
     "home": "UTSA",
     "away": "North Texas",
     "neutral": false,
-    "line": 7.5,
+    "line": 7.25,
     "model": 1.6
    },
    {
@@ -21074,7 +21074,7 @@
     "home": "UCLA",
     "away": "Indiana",
     "neutral": true,
-    "line": -13.5,
+    "line": -14.0,
     "model": -11.2
    }
   ]
@@ -33152,7 +33152,7 @@
      "neutral": false,
      "start": "2026-12-05T00:00:00.000Z",
      "model": 6.5,
-     "line": 3.0,
+     "line": 2.5,
      "id": 401869546,
      "hp": null,
      "ap": null
@@ -33163,7 +33163,7 @@
      "neutral": false,
      "start": "2026-12-04T23:00:00.000Z",
      "model": 12.8,
-     "line": 13.75,
+     "line": 13.25,
      "id": 401869535,
      "hp": null,
      "ap": null
@@ -33174,7 +33174,7 @@
      "neutral": false,
      "start": "2026-12-05T01:00:00.000Z",
      "model": 15.7,
-     "line": 16.0,
+     "line": 16.75,
      "id": 401869542,
      "hp": null,
      "ap": null
@@ -33196,7 +33196,7 @@
      "neutral": true,
      "start": "2026-12-05T17:00:00.000Z",
      "model": -7.6,
-     "line": -7.75,
+     "line": -7.25,
      "id": 401869536,
      "hp": null,
      "ap": null
@@ -33207,7 +33207,7 @@
      "neutral": true,
      "start": "2026-12-05T17:00:00.000Z",
      "model": -5.5,
-     "line": 3.25,
+     "line": 3.5,
      "id": 401858318,
      "hp": null,
      "ap": null
@@ -33218,7 +33218,7 @@
      "neutral": true,
      "start": "2026-12-05T21:00:00.000Z",
      "model": 12.8,
-     "line": 9.5,
+     "line": 9.75,
      "id": 401869545,
      "hp": null,
      "ap": null
@@ -33229,7 +33229,7 @@
      "neutral": true,
      "start": "2026-12-06T01:00:00.000Z",
      "model": -11.2,
-     "line": -13.5,
+     "line": -14.0,
      "id": 401869534,
      "hp": null,
      "ap": null
@@ -33240,7 +33240,7 @@
      "neutral": false,
      "start": "2026-12-06T01:00:00.000Z",
      "model": 1.6,
-     "line": 7.5,
+     "line": 7.25,
      "id": 401869532,
      "hp": null,
      "ap": null
@@ -33251,7 +33251,7 @@
      "neutral": false,
      "start": "2026-12-05T02:00:00.000Z",
      "model": 10.4,
-     "line": 7.0,
+     "line": 7.25,
      "id": 401874049,
      "hp": null,
      "ap": null
@@ -33261,7 +33261,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-11-30T12:07:49.945908+00:00",
+  "updatedAt": "2026-12-01T12:07:48.905204+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.7066,
