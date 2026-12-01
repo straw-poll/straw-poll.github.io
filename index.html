@@ -1844,11 +1844,12 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const when = etTime(new Date(C.lock)), st = locked ? champStandings() : [];
     const open = [...box.querySelectorAll('.ch-pv[open]')].map(d=>d.closest('.ch-gm').querySelector('[data-chpick]').dataset.chpick);   // keep previews open across re-renders
     box.innerHTML = `<div class="ch-top"><div><h2>Championship picks</h2><p class="sub">${locked ? 'Picks are locked. Everyone’s picks are shown under each team.'
+        : can && champBoth() ? `Pick the winner of every conference title game. Your picks are submitted with your ballot (<b>Submit ballot & picks</b> at the top); both are needed. You can change and resubmit until <b>${esc(when)}</b>.`
         : can ? `Pick the winner of every conference title game, then press <b>Submit picks</b>. You can change and resubmit until the first kickoff, <b>${esc(when)}</b>.`
         : `Approved voters pick the winner of every conference title game. Picks lock at the first kickoff, ${esc(when)}; then everyone’s picks are shown here.`} 1 point for each right winner, +1 if you picked the underdog. Points are added to your season Ballot Score total.</p></div>
       ${can && !locked ? `<div class="ch-prog">${n} of ${N} picked<span class="bar"><i style="width:${(n/N*100).toFixed(0)}%"></i></span></div>` : ''}</div>
       <div class="ch-grid">${C.games.map(c=>champGameHtml(c, can)).join('')}</div>
-      ${can && !locked ? submit : ''}
+      ${can && !locked && !champBoth() ? submit : ''}
       ${locked ? `<h3 style="margin:18px 0 0;font:700 20px var(--cond)">Standings</h3>${champTable(st)}` : ''}`;
     open.forEach(id=>{ const t=box.querySelector(`[data-chpick="${CSS.escape(id)}"]`); const d=t && t.closest('.ch-gm').querySelector('.ch-pv'); if(d) d.open=true; });
   }
@@ -1871,24 +1872,33 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     else if(jump.nextElementSibling!==card) jump.after(card);
     const live = both && !champLocked();
     jump.hidden = !live;
-    if(live) jump.innerHTML = `<b>Championship Picks are open too</b> (pick every title game by ${esc(etTime(new Date(S.champ.lock)))}). <button type="button" class="linkbtn" data-chjump>Jump to them ↓</button>`;
+    if(S.vote.state==='ready' && $('save')) renderStatus();   // the one-Submit rule depends on the picks (they may load after the ballot)
+    if(live) jump.innerHTML = `<b>Championship Picks:</b> pick every title game too. They’re submitted with your ballot, and both are needed. <button type="button" class="linkbtn" data-chjump>Jump to them ↓</button>`;
   }
   document.addEventListener('click', e=>{ if(e.target.closest('[data-chjump]')) $('champCard').scrollIntoView({behavior:'smooth', block:'start'}); });
   document.addEventListener('click', async e=>{
     const b = e.target.closest('[data-chpick]'); if(!b || b.disabled || !S.champ || !S.canWrite || champLocked()) return;
-    S.champ.draft[Number(b.dataset.chpick)] = b.dataset.team; champSaveDraft(); renderChampAll();
+    S.champ.draft[Number(b.dataset.chpick)] = b.dataset.team; champSaveDraft(); renderChampAll(); if(champBoth()) renderStatus();
   });
-  document.addEventListener('click', async e=>{
-    const b = e.target.closest('[data-chsubmit]'); if(!b || b.disabled || !S.champ || !S.canWrite) return;
-    const C = S.champ; if(champLocked()){ toast('Picks are locked.'); renderChampAll(); return; }
+  // save the changed picks; true when saved (or nothing to save)
+  async function champSubmit(){
+    const C = S.champ; if(champLocked()){ toast('Picks are locked.'); renderChampAll(); return false; }
     const rows = C.games.filter(c=>C.draft[c.game_id] && C.draft[c.game_id]!==C.mine[c.game_id])
       .map(c=>({user_id: S.me.user.id, season: C.season, contest: 'champ', game_id: Number(c.game_id), team: C.draft[c.game_id]}));
-    if(!rows.length) return;
-    b.disabled = true; b.textContent = 'Submitting…';
+    if(!rows.length) return true;
     const r = await sb.from('contest_picks').upsert(rows);
-    if(r.error){ renderChampAll(); toast(sbErr(r.error, 'Couldn’t submit your picks. Try again.')); return; }
+    if(r.error){ renderChampAll(); toast(sbErr(r.error, 'Couldn’t submit your picks. Try again.')); return false; }
     rows.forEach(x=>C.mine[x.game_id] = x.team); champSaveDraft(); renderChampAll();
-    const n = C.games.filter(g=>C.mine[g.game_id]).length, N = C.games.length;
+    return true;
+  }
+  // a ballot week open at the same time as the picks: ONE Submit for both, only once both are complete (owner, 2026-12-01)
+  const champBoth = () => !!S.champ && !champLocked() && S.canWrite && S.vote.state==='ready' && S.cur!=null && S.cur===openWeekNum();
+  const champCount = () => S.champ ? S.champ.games.filter(g=>S.champ.draft[g.game_id]).length : 0;
+  document.addEventListener('click', async e=>{
+    const b = e.target.closest('[data-chsubmit]'); if(!b || b.disabled || !S.champ || !S.canWrite) return;
+    b.disabled = true; b.textContent = 'Submitting…';
+    if(!await champSubmit()) return;
+    const C = S.champ, n = C.games.filter(g=>C.mine[g.game_id]).length, N = C.games.length;
     toast(n===N ? `All ${N} picks submitted ✓` : `Picks submitted ✓ (${n} of ${N} games)`, 2500);
   });
   document.addEventListener('click', async e=>{
@@ -2494,9 +2504,17 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     else if(S.dirty){ msg = sub ? 'Changes not submitted' : 'Ready to submit'; warn=true; }
     else if(pend){ msg = `Late ballot sent ${atTime(lt.at)}. It counts once the site owner approves it.`; btn='Pending'; }
     else { msg = 'Submitted ' + atTime(sub.at) + (ph==='open' ? ` · you can change it until ${etTime(L)}` : ''); btn='Submitted'; }
+    const both = can && ph==='open' && champBoth(), N = both ? S.champ.games.length : 0, np = both ? champCount() : 0, pdirty = both && champDirty();
+    if(both){
+      btn = 'Submit ballot & picks';
+      if(S.draft.length<BMAX){ msg=`${S.draft.length} of ${BMAX} ranked · ${np} of ${N} title games picked`; warn=true; }
+      else if(np<N){ msg=`Ballot ready · pick every title game below (${np} of ${N})`; warn=true; }
+      else if(S.dirty || pdirty){ msg = sub || Object.keys(S.champ.mine).length ? 'Changes not submitted' : 'Ready to submit'; warn=true; }
+      else if(sub){ msg = 'Ballot and picks submitted ' + atTime(sub.at) + ` · you can change them until ${etTime(L)}`; btn='Submitted'; warn=false; }
+    }
     st.textContent=msg; st.className='status'+(warn==='err'?' warn':warn?' nudge':'');
     sv.hidden = !can; sv.textContent = S.busy ? 'Sending…' : btn;
-    sv.disabled = S.busy || !can || ph==='soon' || S.draft.length!==BMAX || !S.dirty;
+    sv.disabled = S.busy || !can || ph==='soon' || S.draft.length!==BMAX || (both ? np<N || !(S.dirty || pdirty) : !S.dirty);
     wd.hidden = !can || !(pend || (ph==='open' && sub)); wd.disabled = S.busy;
     $('startFrom').hidden = !can;
   }
@@ -2517,12 +2535,19 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   // in the late window it waits for the owner's approval.
   async function submitBallot(){
     const n=S.cur, ph=phase(n);
-    if(S.busy || !(ph==='open' || ph==='late') || !editable(n) || S.draft.length!==BMAX || !S.dirty) return;
+    const both = ph==='open' && champBoth();
+    if(S.busy || !(ph==='open' || ph==='late') || !editable(n) || S.draft.length!==BMAX) return;
+    if(both ? champCount()<S.champ.games.length || !(S.dirty || champDirty()) : !S.dirty) return;
     if(!(S.me.profile && S.me.profile.username)){  // every voter needs a username (standings, admin lists)
       renderAcct(); $('acctDlg').showModal(); acctMsg('Choose a username first, then submit again.'); $('acctName').focus(); return;
     }
     const late = ph==='late', table = late ? 'late_ballots' : 'ballots';
     S.busy=true; renderStatus();
+    if(both){   // picks first; the ballot only if they saved
+      const ok = await champSubmit();
+      if(!ok){ S.busy=false; renderStatus(); return; }
+      if(!S.dirty){ S.busy=false; renderWork(); toast('Ballot and picks submitted ✓'); return; }   // only picks had changed
+    }
     const row = {user_id:S.me.user.id, season:S.vote.season, week:n, ranking:S.draft.slice()};
     const { data, error } = await sb.from(table).upsert(row, {onConflict:'user_id,season,week'}).select('ranking,submitted_at' + (late ? ',status' : '')).single();
     S.busy=false;
@@ -2539,7 +2564,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(late) S.vote.late[n] = {ranking:data.ranking, at:data.submitted_at, status:data.status};
     else S.vote.mine[n] = {ranking:data.ranking, at:data.submitted_at};
     S.draft = data.ranking.slice(); setDirty(); renderWork(); renderBanner();
-    toast(late ? `Late ballot sent for Week ${n}. It counts once the site owner approves it.` : `Week ${n} ballot submitted`);
+    toast(late ? `Late ballot sent for Week ${n}. It counts once the site owner approves it.` : both ? `Week ${n} ballot and picks submitted ✓` : `Week ${n} ballot submitted`);
   }
   // the next Monday 5:00 PM Eastern still ahead (today, if it's Monday before 5), on the server's clock
   function nextMondayDeadline(){
