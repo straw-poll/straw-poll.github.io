@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-02T00:25:55.502373+00:00",
+ "updatedAt": "2026-12-02T02:07:26.933346+00:00",
  "through": "games through Sat, Nov 28",
  "teams": {
   "Air Force": {
@@ -20993,7 +20993,7 @@
     "home": "Liberty",
     "away": "Jacksonville State",
     "neutral": false,
-    "line": 12.75,
+    "line": 13.25,
     "model": 12.8
    },
    {
@@ -21006,15 +21006,6 @@
     "model": 6.5
    },
    {
-    "id": 401869542,
-    "start": "2026-12-05T01:00:00.000Z",
-    "home": "Boise State",
-    "away": "San Diego State",
-    "neutral": false,
-    "line": 16.5,
-    "model": 15.7
-   },
-   {
     "id": 401869533,
     "start": "2026-12-05T01:00:00.000Z",
     "home": "Utah",
@@ -21022,6 +21013,15 @@
     "neutral": true,
     "line": 2.5,
     "model": 0.4
+   },
+   {
+    "id": 401869542,
+    "start": "2026-12-05T01:00:00.000Z",
+    "home": "Boise State",
+    "away": "San Diego State",
+    "neutral": false,
+    "line": 16.5,
+    "model": 15.7
    },
    {
     "id": 401874049,
@@ -21033,6 +21033,15 @@
     "model": 10.4
    },
    {
+    "id": 401869536,
+    "start": "2026-12-05T17:00:00.000Z",
+    "home": "Buffalo",
+    "away": "Toledo",
+    "neutral": true,
+    "line": -7.5,
+    "model": -7.6
+   },
+   {
     "id": 401858318,
     "start": "2026-12-05T17:00:00.000Z",
     "home": "Miami",
@@ -21040,15 +21049,6 @@
     "neutral": true,
     "line": 3.25,
     "model": -5.5
-   },
-   {
-    "id": 401869536,
-    "start": "2026-12-05T17:00:00.000Z",
-    "home": "Buffalo",
-    "away": "Toledo",
-    "neutral": true,
-    "line": -7.25,
-    "model": -7.6
    },
    {
     "id": 401869545,
@@ -33190,7 +33190,7 @@
      "neutral": false,
      "start": "2026-12-04T23:00:00.000Z",
      "model": 12.8,
-     "line": 12.75,
+     "line": 13.25,
      "id": 401869535,
      "hp": null,
      "ap": null
@@ -33223,7 +33223,7 @@
      "neutral": true,
      "start": "2026-12-05T17:00:00.000Z",
      "model": -7.6,
-     "line": -7.25,
+     "line": -7.5,
      "id": 401869536,
      "hp": null,
      "ap": null
@@ -33289,7 +33289,7 @@
  "postseason": [],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-02T00:25:55.502373+00:00",
+  "updatedAt": "2026-12-02T02:07:26.933346+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.7066,
@@ -35551,7 +35551,7 @@
      "w": 9.3,
      "l": 3.7,
      "unb": 0.0,
-     "w10": 0.338,
+     "w10": 0.335,
      "bowl": 1.0
     },
     "upcoming": [
@@ -50239,7 +50239,7 @@
     "proj": {
      "w": 12.5,
      "l": 0.5,
-     "unb": 0.512,
+     "unb": 0.501,
      "w10": 1.0,
      "bowl": 1.0
     },
