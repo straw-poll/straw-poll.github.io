@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-04T04:37:26.219488+00:00",
+ "updatedAt": "2026-12-04T07:44:28.859523+00:00",
  "through": "games through Sat, Nov 28",
  "teams": {
   "Air Force": {
@@ -21006,15 +21006,6 @@
     "model": 6.5
    },
    {
-    "id": 401869533,
-    "start": "2026-12-05T01:00:00.000Z",
-    "home": "Utah",
-    "away": "Texas Tech",
-    "neutral": true,
-    "line": 2.5,
-    "model": 0.4
-   },
-   {
     "id": 401869542,
     "start": "2026-12-05T01:00:00.000Z",
     "home": "Boise State",
@@ -21024,22 +21015,22 @@
     "model": 15.7
    },
    {
+    "id": 401869533,
+    "start": "2026-12-05T01:00:00.000Z",
+    "home": "Utah",
+    "away": "Texas Tech",
+    "neutral": true,
+    "line": 2.5,
+    "model": 0.4
+   },
+   {
     "id": 401874049,
     "start": "2026-12-05T02:00:00.000Z",
     "home": "New Mexico",
     "away": "North Dakota State",
     "neutral": false,
-    "line": 9.5,
+    "line": 9.75,
     "model": 10.4
-   },
-   {
-    "id": 401869536,
-    "start": "2026-12-05T17:00:00.000Z",
-    "home": "Buffalo",
-    "away": "Toledo",
-    "neutral": true,
-    "line": -7.5,
-    "model": -7.6
    },
    {
     "id": 401858318,
@@ -21051,6 +21042,15 @@
     "model": -5.5
    },
    {
+    "id": 401869536,
+    "start": "2026-12-05T17:00:00.000Z",
+    "home": "Buffalo",
+    "away": "Toledo",
+    "neutral": true,
+    "line": -7.5,
+    "model": -7.6
+   },
+   {
     "id": 401869545,
     "start": "2026-12-05T21:00:00.000Z",
     "home": "Georgia",
@@ -21060,15 +21060,6 @@
     "model": 12.8
    },
    {
-    "id": 401869532,
-    "start": "2026-12-06T01:00:00.000Z",
-    "home": "UTSA",
-    "away": "North Texas",
-    "neutral": false,
-    "line": 4.75,
-    "model": 1.6
-   },
-   {
     "id": 401869534,
     "start": "2026-12-06T01:00:00.000Z",
     "home": "Indiana",
@@ -21076,6 +21067,15 @@
     "neutral": true,
     "line": 14.0,
     "model": 11.2
+   },
+   {
+    "id": 401869532,
+    "start": "2026-12-06T01:00:00.000Z",
+    "home": "UTSA",
+    "away": "North Texas",
+    "neutral": false,
+    "line": 4.75,
+    "model": 1.6
    }
   ]
  },
@@ -33278,7 +33278,7 @@
      "neutral": false,
      "start": "2026-12-05T02:00:00.000Z",
      "model": 10.4,
-     "line": 9.5,
+     "line": 9.75,
      "id": 401874049,
      "hp": null,
      "ap": null
@@ -33289,7 +33289,7 @@
  "postseason": [],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-04T04:37:26.219488+00:00",
+  "updatedAt": "2026-12-04T07:44:28.859523+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.7066,
@@ -35551,7 +35551,7 @@
      "w": 9.3,
      "l": 3.7,
      "unb": 0.0,
-     "w10": 0.335,
+     "w10": 0.338,
      "bowl": 1.0
     },
     "upcoming": [
@@ -50239,7 +50239,7 @@
     "proj": {
      "w": 12.5,
      "l": 0.5,
-     "unb": 0.501,
+     "unb": 0.512,
      "w10": 1.0,
      "bowl": 1.0
     },
