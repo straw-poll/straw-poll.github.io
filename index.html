@@ -1763,15 +1763,33 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const mine = {};
     if(uid){ const m = await sb.from('contest_picks').select('game_id,team').eq('season', season).eq('contest', 'champ').eq('user_id', uid); (m.data||[]).forEach(x=>mine[x.game_id]=x.team); }
     const pub = locked ? ((await sb.rpc('contest_picks_public', {s: season, c: 'champ'})).data || []) : [];
+    const late = {};   // own late picks (backend/023): {game_id: {team, status}}; none before 023 is run
+    if(uid && locked){ const lp = await sb.from('contest_late_picks').select('game_id,team,status').eq('season', season).eq('contest', 'champ').eq('user_id', uid); (lp.data||[]).forEach(x=>late[x.game_id]={team:x.team, status:x.status}); }
     const games = (g.data||[]).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
     // picks count only once SUBMITTED (user, 2026-11-29); taps before that are a draft kept in this browser
     let saved = {}; try { saved = JSON.parse(localStorage.getItem(champKey(uid, season)) || '{}') || {}; } catch(e){}
     const draft = {...mine}; games.forEach(c=>{ if(saved[c.game_id]===c.home || saved[c.game_id]===c.away) draft[c.game_id] = saved[c.game_id]; });
-    S.champ = {season, lock, games, mine, draft, pub};
+    S.champ = {season, lock, games, mine, draft, pub, late, lateDraft:{}};
     renderChampAll();
   }
   const champLocked = () => !!S.champ && serverNow() >= S.champ.lock;
   const champKey = (uid, season) => `sp-champ:${uid}:${season}`;
+  // late picks (backend/023): after the lock, for a game that hasn't kicked off, if you have no counted pick on it and
+  // no declined late pick; the site owner approves them in Admin
+  const champLateOk = c => !!S.champ && champLocked() && S.canWrite && !S.champ.mine[c.game_id]
+    && !(S.champ.late[c.game_id] && S.champ.late[c.game_id].status==='declined') && (!c.start || serverNow() < Date.parse(c.start));
+  document.addEventListener('click', async e=>{
+    const b = e.target.closest('[data-chlate]'); if(!b || b.disabled || !S.champ || !S.canWrite) return;
+    const C = S.champ, rows = C.games.filter(c=>C.lateDraft[c.game_id] && champLateOk(c))
+      .map(c=>({user_id:S.me.user.id, season:C.season, contest:'champ', game_id:Number(c.game_id), team:C.lateDraft[c.game_id]}));
+    if(!rows.length){ C.lateDraft = {}; renderChampAll(); return; }
+    if(!(S.me.profile && S.me.profile.username)){ renderAcct(); $('acctDlg').showModal(); acctMsg('Choose a username first, then send again.'); $('acctName').focus(); return; }
+    b.disabled = true; b.textContent = 'Sending…';
+    const r = await sb.from('contest_late_picks').upsert(rows);
+    if(r.error){ renderChampAll(); toast(sbErr(r.error, 'Couldn’t send your late picks. A game may have kicked off; reload and try again.')); return; }
+    rows.forEach(x=>{ C.late[x.game_id] = {team:x.team, status:'pending'}; delete C.lateDraft[x.game_id]; });
+    renderChampAll(); toast(`Late picks sent (${rows.length}). They count once the site owner approves them.`, 3500);
+  });
   const champDirty = () => !!S.champ && !champLocked() && S.champ.games.some(c=>S.champ.draft[c.game_id] && S.champ.draft[c.game_id]!==S.champ.mine[c.game_id]);
   function champSaveDraft(){ const C=S.champ, uid=S.me && S.me.user.id; if(!C || !uid) return;
     try { if(champDirty()) localStorage.setItem(champKey(uid, C.season), JSON.stringify(C.draft)); else localStorage.removeItem(champKey(uid, C.season)); } catch(e){} }
@@ -1863,15 +1881,17 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   const champPreview = c => `<details class="ch-pv"><summary>Matchup preview</summary>${chAnalysis(c)}${matchupHtml(c.away, c.home, null, true)}</details>`;
   function champGameHtml(c, interactive){
-    const locked = champLocked(), r = champResult(c), mine = (locked ? S.champ.mine : S.champ.draft)[c.game_id], A=c.away, H=c.home;
+    const locked = champLocked(), r = champResult(c), gid = c.game_id, lt = S.champ.late[gid], lateOk = champLateOk(c);
+    const mine = locked ? (S.champ.mine[gid] || S.champ.lateDraft[gid] || (lt && lt.status==='pending' ? lt.team : null)) : S.champ.draft[gid], A=c.away, H=c.home;
+    const lateNote = locked && !S.champ.mine[gid] ? (S.champ.lateDraft[gid] ? 'not sent' : lt && lt.status==='pending' ? 'pending' : lt && lt.status==='declined' ? 'declined' : '') : '';
     const counts = {}, who = {}; if(locked) S.champ.pub.forEach(x=>{ if(String(x.game_id)===String(c.game_id)){ counts[x.team]=(counts[x.team]||0)+1; (who[x.team]=who[x.team]||[]).push(x.username); } });
     // Wolp+ margin for the home team: the schedule's (home field + travel included), else the ratings (+ home field unless neutral)
     const g = r.g || {}, m = typeof g.model==='number' ? g.model : ((S.teams[H]||{}).powerRating||0) - ((S.teams[A]||{}).powerRating||0) + (g.neutral ? 0 : poHome());
     const ph = winPct(m)/100, home = m>=0 ? ph : 1-ph, away = 1-home;
     const tile = (t, p) => { const won = r.winner && t===r.winner, lost = r.winner && t!==r.winner, rk = headRank(t);
       const mark = mine===t ? (r.winner ? (won ? '<span class="mk ok">✓</span>' : '<span class="mk no">✗</span>') : '<span class="mk pick" title="Your pick">✓</span>') : '';
-      const sub = [S.teams[t] ? rec(S.teams[t].w, S.teams[t].l) : '', locked ? `${counts[t]||0} pick${counts[t]===1?'':'s'}` : ''].filter(Boolean).join(' · ');
-      return `<button type="button" class="ch-tm${won?' won':''}${lost?' lost':''}" data-chpick="${esc(c.game_id)}" data-team="${esc(t)}" aria-pressed="${mine===t}"${interactive && !locked ? '' : ' disabled'} aria-label="${esc(nm(t))}${mine===t ? ', your pick' : ''}">`
+      const sub = [S.teams[t] ? rec(S.teams[t].w, S.teams[t].l) : '', locked ? `${counts[t]||0} pick${counts[t]===1?'':'s'}` : '', mine===t ? lateNote : ''].filter(Boolean).join(' · ');
+      return `<button type="button" class="ch-tm${won?' won':''}${lost?' lost':''}" data-chpick="${esc(c.game_id)}" data-team="${esc(t)}" aria-pressed="${mine===t}"${interactive && (!locked || lateOk) ? '' : ' disabled'} aria-label="${esc(nm(t))}${mine===t ? ', your pick' : ''}">`
         + `${logo(t)}<span style="min-width:0"><span class="nm">${rk && rk<=TOP ? `<span class="rk">${rk}</span>` : ''}${esc(nm(t))}</span><small>${sub}</small></span><span class="pct">${Math.round(p*100)}%${mark}</span></button>`; };
     const when = g.hp!=null && g.ap!=null ? `Final: ${esc(nm(A))} ${g.ap}, ${esc(nm(H))} ${g.hp}` : esc(kick(c.start));
     const line = typeof r.line==='number' ? `Line: ${spread(r.line, H, A)}` : 'Line: not posted yet';
@@ -1892,14 +1912,18 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const status = dirty ? `<span class="ch-st-msg warn">Not submitted yet</span>` : nSaved ? `<span class="ch-st-msg ok">Submitted ✓</span>` : '';
     const submit = `<div class="ch-sub">${status}<button type="button" class="btn${dirty ? ' primary' : ''}" data-chsubmit${dirty ? '' : ' disabled'}>${dirty || !nSaved ? 'Submit picks' : 'Submitted'}</button></div>`;
     const when = etTime(new Date(C.lock)), st = locked ? champStandings() : [];
+    // late picks (backend/023): games still to kick off that you can send a late pick for
+    const lateGames = locked && can ? C.games.filter(champLateOk) : [], nDraft = Object.keys(C.lateDraft).length;
+    const nPend = Object.values(C.late).filter(x=>x.status==='pending').length;
+    const lateBar = lateGames.length || nPend ? `<div class="ch-sub">${nDraft ? `<span class="ch-st-msg warn">${nDraft} late pick${nDraft===1?'':'s'} not sent</span>` : nPend ? `<span class="ch-st-msg warn">${nPend} late pick${nPend===1?'':'s'} waiting for approval</span>` : ''}${lateGames.length ? `<button type="button" class="btn${nDraft?' primary':''}" data-chlate${nDraft?'':' disabled'}>Send late picks</button>` : ''}</div>` : '';
     const open = [...box.querySelectorAll('.ch-pv[open]')].map(d=>d.closest('.ch-gm').querySelector('[data-chpick]').dataset.chpick);   // keep previews open across re-renders
-    box.innerHTML = `<div class="ch-top"><div><h2>Championship picks</h2><p class="sub">${locked ? 'Picks are locked. Everyone’s picks are shown under each team.'
+    box.innerHTML = `<div class="ch-top"><div><h2>Championship picks</h2><p class="sub">${locked ? 'Picks are locked. Everyone’s picks are shown under each team.' + (lateGames.length ? ' You can still send <b>late picks</b> for games that haven’t kicked off; they count once the site owner approves them.' : '')
         : can && champBoth() ? `Pick the winner of every conference title game. Your picks are submitted with your ballot (<b>Submit ballot & picks</b> at the top); both are needed. You can change and resubmit until <b>${esc(when)}</b>.`
         : can ? `Pick the winner of every conference title game, then press <b>Submit picks</b>. You can change and resubmit until the first kickoff, <b>${esc(when)}</b>.`
         : `Approved voters pick the winner of every conference title game. Picks lock at the first kickoff, ${esc(when)}; then everyone’s picks are shown here.`} 1 point for each right winner. Points are added to your season Ballot Score total.</p></div>
       ${can && !locked ? `<div class="ch-prog">${n} of ${N} picked<span class="bar"><i style="width:${(n/N*100).toFixed(0)}%"></i></span></div>` : ''}</div>
       <div class="ch-grid">${C.games.map(c=>champGameHtml(c, can)).join('')}</div>
-      ${can && !locked && !champBoth() ? submit : ''}
+      ${can && !locked && !champBoth() ? submit : ''}${lateBar}
       ${locked ? `<h3 style="margin:18px 0 0;font:700 20px var(--cond)">Standings</h3>${champTable(st)}` : ''}`;
     open.forEach(id=>{ const t=box.querySelector(`[data-chpick="${CSS.escape(id)}"]`); const d=t && t.closest('.ch-gm').querySelector('.ch-pv'); if(d) d.open=true; });
   }
@@ -1927,7 +1951,10 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   document.addEventListener('click', e=>{ if(e.target.closest('[data-chjump]')) $('champCard').scrollIntoView({behavior:'smooth', block:'start'}); });
   document.addEventListener('click', async e=>{
-    const b = e.target.closest('[data-chpick]'); if(!b || b.disabled || !S.champ || !S.canWrite || champLocked()) return;
+    const b = e.target.closest('[data-chpick]'); if(!b || b.disabled || !S.champ || !S.canWrite) return;
+    if(champLocked()){   // late pick for a game that hasn't kicked off (backend/023)
+      const c = S.champ.games.find(x=>String(x.game_id)===b.dataset.chpick); if(!c || !champLateOk(c)){ renderChampAll(); return; }
+      S.champ.lateDraft[c.game_id] = b.dataset.team; renderChampAll(); return; }
     S.champ.draft[Number(b.dataset.chpick)] = b.dataset.team; champSaveDraft(); renderChampAll(); if(champBoth()) renderStatus();
   });
   // save the changed picks; true when saved (or nothing to save)
@@ -3665,7 +3692,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   S.clockSkew = 0;
   const serverFetch = (...args) => fetch(...args).then(r=>{ const d=Date.parse(r.headers.get('date')||''); if(!isNaN(d)) S.clockSkew = d - Date.now(); return r; });
   const sb = window.supabase ? window.supabase.createClient(SB_URL, SB_KEY, {auth:{flowType:'pkce', detectSessionInUrl:true, persistSession:true}, global:{fetch:serverFetch}}) : null;
-  S.reqs = []; S.lateReqs = [];
+  S.reqs = []; S.lateReqs = []; S.latePicks = [];
   const acctMsg = t => { $('acctMsg').textContent = t || ''; };
   async function loadMe(){
     if(!sb) return;
@@ -3719,9 +3746,16 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const names = ids.length ? (await sb.from('profiles').select('id,username').in('id', ids)).data || [] : [];
     const nameOf = Object.fromEntries(names.map(x=>[x.id, x.username]));
     S.lateReqs = late.map(x=>Object.assign({}, x, {username: nameOf[x.user_id]}));
+    // late picks (backend/023), grouped by voter and contest
+    const lp = await sb.from('contest_late_picks').select('user_id,season,contest,game_id,team,submitted_at').eq('status','pending').order('submitted_at');
+    const rows = lp.error ? [] : lp.data || [], pids = [...new Set(rows.map(x=>x.user_id))].filter(i=>!nameOf[i]);
+    if(pids.length) ((await sb.from('profiles').select('id,username').in('id', pids)).data || []).forEach(x=>nameOf[x.id]=x.username);
+    const by = {}; rows.forEach(x=>{ const k=[x.user_id, x.season, x.contest].join('|'); const o = by[k] = by[k] || {k, user_id:x.user_id, season:x.season, contest:x.contest, username:nameOf[x.user_id], picks:[], at:x.submitted_at};
+      o.picks.push(x.team); if(x.submitted_at > o.at) o.at = x.submitted_at; });
+    S.latePicks = Object.values(by);
   }
   function renderAcct(){
-    const me=S.me, pr=me&&me.profile, n=S.reqs.length + S.lateReqs.length;
+    const me=S.me, pr=me&&me.profile, n=S.reqs.length + S.lateReqs.length + (S.latePicks||[]).length;
     $('acctBtn').textContent = !me ? 'Sign in' : ((pr&&pr.username) || 'Account') + (n ? ` (${n})` : '');
     $('acctOut').hidden = !!me; $('acctIn').hidden = !me; $('acctSignOut').hidden = !me;
     $('acctTitle').textContent = me ? 'Your account' : 'Sign in';
@@ -4122,7 +4156,9 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     $('adminReqs').innerHTML = `<div class="reqs"><h4>Requests to join${S.reqs.length?` (${S.reqs.length})`:''}</h4>${S.reqs.length ? S.reqs.map(x=>`<div class="req"><div>${esc(x.username||'(no username yet)')}<small>${esc(x.email||'')}${x.note?' · '+esc(x.note):''}</small></div><button class="btn primary" data-appr="${esc(x.id)}">Approve</button><button class="btn quiet" data-decl="${esc(x.id)}">Decline</button></div>`).join('') : '<p class="dnote">No pending requests.</p>'}</div>`
       + `<div class="reqs"><h4>Late ballots${S.lateReqs.length?` (${S.lateReqs.length})`:''}</h4>${S.lateReqs.length ? S.lateReqs.map(x=>{ const k=esc([x.user_id, x.season, x.week].join('|'));
           return `<div class="req"><div>${esc(x.username||'(no username)')}<small>Week ${esc(x.week)} · sent ${esc(atTime(x.submitted_at))}</small></div><button class="btn primary" data-lapp="${k}" aria-label="Approve ${esc(x.username||'')}'s late Week ${esc(x.week)} ballot">Approve</button><button class="btn quiet" data-ldec="${k}" aria-label="Decline ${esc(x.username||'')}'s late Week ${esc(x.week)} ballot">Decline</button></div>`; }).join('')
-        : S.lateErr ? `<p class="dnote">${esc(sbErr(S.lateErr, 'Late ballots couldn’t load. Reload the page to try again.'))}</p>` : '<p class="dnote">No late ballots waiting.</p>'}<p class="dnote">Approving makes it that person’s ballot for the week (replacing any on-time one). Declining is final for that week.</p></div>`;
+        : S.lateErr ? `<p class="dnote">${esc(sbErr(S.lateErr, 'Late ballots couldn’t load. Reload the page to try again.'))}</p>` : '<p class="dnote">No late ballots waiting.</p>'}<p class="dnote">Approving makes it that person’s ballot for the week (replacing any on-time one). Declining is final for that week.</p></div>`
+      + `<div class="reqs"><h4>Late picks${S.latePicks.length?` (${S.latePicks.length})`:''}</h4>${S.latePicks.length ? S.latePicks.map(x=>`<div class="req"><div>${esc(x.username||'(no username)')}<small>${x.contest==='champ' ? 'Championship Picks' : esc(x.contest)} · ${x.picks.length} pick${x.picks.length===1?'':'s'} (${x.picks.map(t=>esc(nm(t))).join(', ')}) · sent ${esc(atTime(x.at))}</small></div><button class="btn primary" data-lpapp="${esc(x.k)}" aria-label="Approve ${esc(x.username||'')}'s late picks">Approve</button><button class="btn quiet" data-lpdec="${esc(x.k)}" aria-label="Decline ${esc(x.username||'')}'s late picks">Decline</button></div>`).join('')
+        : '<p class="dnote">No late picks waiting.</p>'}<p class="dnote">Approving counts every pick that person sent before its game kicked off. Declining is final for those games.</p></div>`;
     renderUps();
   }
   $('acctBtn').addEventListener('click', ()=>{ acctMsg(''); renderAcct(); $('acctDlg').showModal(); if(S.me) loadMe(); else setupGoogle(); });
@@ -4184,6 +4220,17 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     toast(error ? 'Couldn’t update that request. Try again.' : a ? 'Approved.' : 'Declined.'); loadMe();
   });
   $('adminReqs').addEventListener('click', async e=>{
+    const pa=e.target.closest('[data-lpapp]'), pd=e.target.closest('[data-lpdec]');
+    if(pa || pd){   // late picks (backend/023)
+      const [who, season, contest] = (pa ? pa.dataset.lpapp : pd.dataset.lpdec).split('|'), s=Number(season);
+      if(pd && !confirm('Decline these late picks? They can’t be sent again for those games.')) return;
+      (pa||pd).disabled = true;
+      const r = pa ? await sb.rpc('approve_late_picks', {who, s, c: contest})
+        : await sb.from('contest_late_picks').update({status:'declined'}).eq('user_id', who).eq('season', s).eq('contest', contest).eq('status', 'pending');
+      toast(r.error ? sbErr(r.error, 'Couldn’t update those late picks. Try again.') : pa ? `Late picks approved (${r.data}): they now count.` : 'Late picks declined.');
+      if(!r.error && contest==='champ') loadChamp();
+      loadMe(); return;
+    }
     const a=e.target.closest('[data-lapp]'), d=e.target.closest('[data-ldec]'); if(!a && !d) return;
     const [who, season, week] = (a ? a.dataset.lapp : d.dataset.ldec).split('|'), s=Number(season), w=Number(week);
     if(d && !confirm(`Decline this late Week ${w} ballot? It can’t be sent again.`)) return;
