@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-06T19:34:43.413062+00:00",
+ "updatedAt": "2026-12-06T20:07:24.966190+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -153,7 +153,10 @@
    "defPassEpa": 0.2563,
    "defPassSr": 0.429,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2005.png",
-   "color": "#003594"
+   "color": "#003594",
+   "stadium": "Falcon Stadium",
+   "city": "Colorado Springs",
+   "state": "CO"
   },
   "Akron": {
    "name": "Akron",
@@ -305,7 +308,10 @@
    "defPassEpa": 0.4291,
    "defPassSr": 0.4644,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2006.png",
-   "color": "#041e42"
+   "color": "#041e42",
+   "stadium": "InfoCision Stadium",
+   "city": "Akron",
+   "state": "OH"
   },
   "Alabama": {
    "name": "Alabama",
@@ -457,7 +463,10 @@
    "defPassEpa": 0.0128,
    "defPassSr": 0.3897,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/333.png",
-   "color": "#9e1b32"
+   "color": "#9e1b32",
+   "stadium": "Bryant-Denny Stadium",
+   "city": "Tuscaloosa",
+   "state": "AL"
   },
   "App State": {
    "name": "App State",
@@ -610,6 +619,9 @@
    "defPassSr": 0.4443,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2026.png",
    "color": "#000000",
+   "stadium": "Kidd Brewer Stadium",
+   "city": "Boone",
+   "state": "NC",
    "div": "East"
   },
   "Arizona": {
@@ -762,7 +774,10 @@
    "defPassEpa": 0.0291,
    "defPassSr": 0.3667,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/12.png",
-   "color": "#cc0033"
+   "color": "#cc0033",
+   "stadium": "Arizona Stadium",
+   "city": "Tucson",
+   "state": "AZ"
   },
   "Arizona State": {
    "name": "Arizona State",
@@ -914,7 +929,10 @@
    "defPassEpa": 0.1784,
    "defPassSr": 0.43,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/9.png",
-   "color": "#ffc627"
+   "color": "#ffc627",
+   "stadium": "Mountain America Stadium",
+   "city": "Tempe",
+   "state": "AZ"
   },
   "Arkansas": {
    "name": "Arkansas",
@@ -1066,7 +1084,10 @@
    "defPassEpa": 0.1414,
    "defPassSr": 0.4104,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/8.png",
-   "color": "#a32136"
+   "color": "#a32136",
+   "stadium": "Razorback Stadium",
+   "city": "Fayetteville",
+   "state": "AR"
   },
   "Arkansas State": {
    "name": "Arkansas State",
@@ -1219,6 +1240,9 @@
    "defPassSr": 0.4529,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2032.png",
    "color": "#cc092f",
+   "stadium": "Centennial Bank Stadium",
+   "city": "Jonesboro",
+   "state": "AR",
    "div": "West"
   },
   "Army": {
@@ -1361,7 +1385,10 @@
    "defPassEpa": 0.3881,
    "defPassSr": 0.5232,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/349.png",
-   "color": "#000000"
+   "color": "#000000",
+   "stadium": "Michie Stadium",
+   "city": "West Point",
+   "state": "NY"
   },
   "Auburn": {
    "name": "Auburn",
@@ -1513,7 +1540,10 @@
    "defPassEpa": 0.1165,
    "defPassSr": 0.3946,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2.png",
-   "color": "#0c2340"
+   "color": "#0c2340",
+   "stadium": "Jordan-Hare Stadium",
+   "city": "Auburn",
+   "state": "AL"
   },
   "BYU": {
    "name": "BYU",
@@ -1665,7 +1695,10 @@
    "defPassEpa": 0.0461,
    "defPassSr": 0.3445,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/252.png",
-   "color": "#003da5"
+   "color": "#003da5",
+   "stadium": "LaVell Edwards Stadium",
+   "city": "Provo",
+   "state": "UT"
   },
   "Ball State": {
    "name": "Ball State",
@@ -1817,7 +1850,10 @@
    "defPassEpa": 0.437,
    "defPassSr": 0.4786,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2050.png",
-   "color": "#ba0c2f"
+   "color": "#ba0c2f",
+   "stadium": "Scheumann Stadium",
+   "city": "Muncie",
+   "state": "IN"
   },
   "Baylor": {
    "name": "Baylor",
@@ -1969,7 +2005,10 @@
    "defPassEpa": -0.022,
    "defPassSr": 0.3659,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/239.png",
-   "color": "#154734"
+   "color": "#154734",
+   "stadium": "McLane Stadium",
+   "city": "Waco",
+   "state": "TX"
   },
   "Boise State": {
    "name": "Boise State",
@@ -2131,7 +2170,10 @@
    "defPassEpa": 0.1444,
    "defPassSr": 0.4102,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/68.png",
-   "color": "#0033a0"
+   "color": "#0033a0",
+   "stadium": "Albertsons Stadium",
+   "city": "Boise",
+   "state": "ID"
   },
   "Boston College": {
    "name": "Boston College",
@@ -2283,7 +2325,10 @@
    "defPassEpa": 0.1993,
    "defPassSr": 0.4243,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/103.png",
-   "color": "#8c2232"
+   "color": "#8c2232",
+   "stadium": "Alumni Stadium (Chestnut Hill, MA)",
+   "city": "Chestnut Hill",
+   "state": "MA"
   },
   "Bowling Green": {
    "name": "Bowling Green",
@@ -2435,7 +2480,10 @@
    "defPassEpa": 0.2438,
    "defPassSr": 0.4138,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/189.png",
-   "color": "#fd5000"
+   "color": "#fd5000",
+   "stadium": "Doyt L. Perry Stadium",
+   "city": "Bowling Green",
+   "state": "OH"
   },
   "Buffalo": {
    "name": "Buffalo",
@@ -2597,7 +2645,10 @@
    "defPassEpa": 0.2873,
    "defPassSr": 0.4599,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2084.png",
-   "color": "#005bbb"
+   "color": "#005bbb",
+   "stadium": "UB Stadium",
+   "city": "Amherst",
+   "state": "NY"
   },
   "California": {
    "name": "California",
@@ -2749,7 +2800,10 @@
    "defPassEpa": 0.1628,
    "defPassSr": 0.3744,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/25.png",
-   "color": "#041e42"
+   "color": "#041e42",
+   "stadium": "California Memorial Stadium",
+   "city": "Berkeley",
+   "state": "CA"
   },
   "Central Michigan": {
    "name": "Central Michigan",
@@ -2901,7 +2955,10 @@
    "defPassEpa": 0.1691,
    "defPassSr": 0.417,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2117.png",
-   "color": "#6a0032"
+   "color": "#6a0032",
+   "stadium": "Kelly/Shorts Stadium",
+   "city": "Mount Pleasant",
+   "state": "MI"
   },
   "Charlotte": {
    "name": "Charlotte",
@@ -3053,7 +3110,10 @@
    "defPassEpa": 0.3452,
    "defPassSr": 0.513,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2429.png",
-   "color": "#005035"
+   "color": "#005035",
+   "stadium": "Jerry Richardson Stadium",
+   "city": "Charlotte",
+   "state": "NC"
   },
   "Cincinnati": {
    "name": "Cincinnati",
@@ -3205,7 +3265,10 @@
    "defPassEpa": 0.3697,
    "defPassSr": 0.481,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2132.png",
-   "color": "#000000"
+   "color": "#000000",
+   "stadium": "Nippert Stadium",
+   "city": "Cincinnati",
+   "state": "OH"
   },
   "Clemson": {
    "name": "Clemson",
@@ -3357,7 +3420,10 @@
    "defPassEpa": -0.0278,
    "defPassSr": 0.3279,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/228.png",
-   "color": "#f56600"
+   "color": "#f56600",
+   "stadium": "Memorial Stadium (Clemson, SC)",
+   "city": "Clemson",
+   "state": "SC"
   },
   "Coastal Carolina": {
    "name": "Coastal Carolina",
@@ -3510,6 +3576,9 @@
    "defPassSr": 0.4834,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/324.png",
    "color": "#006f71",
+   "stadium": "Brooks Stadium (SC)",
+   "city": "Conway",
+   "state": "SC",
    "div": "East"
   },
   "Colorado": {
@@ -3662,7 +3731,10 @@
    "defPassEpa": 0.2639,
    "defPassSr": 0.394,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/38.png",
-   "color": "#cfb87c"
+   "color": "#cfb87c",
+   "stadium": "Folsom Field",
+   "city": "Boulder",
+   "state": "CO"
   },
   "Colorado State": {
    "name": "Colorado State",
@@ -3814,7 +3886,10 @@
    "defPassEpa": 0.6181,
    "defPassSr": 0.6157,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/36.png",
-   "color": "#1e4d2b"
+   "color": "#1e4d2b",
+   "stadium": "Canvas Stadium",
+   "city": "Fort Collins",
+   "state": "CO"
   },
   "Delaware": {
    "name": "Delaware",
@@ -3966,7 +4041,10 @@
    "defPassEpa": 0.2627,
    "defPassSr": 0.4601,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/48.png",
-   "color": "#00539f"
+   "color": "#00539f",
+   "stadium": "Delaware Stadium",
+   "city": "Newark",
+   "state": "DE"
   },
   "Duke": {
    "name": "Duke",
@@ -4118,7 +4196,10 @@
    "defPassEpa": 0.1642,
    "defPassSr": 0.4053,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/150.png",
-   "color": "#00539b"
+   "color": "#00539b",
+   "stadium": "Wallace Wade Stadium",
+   "city": "Durham",
+   "state": "NC"
   },
   "East Carolina": {
    "name": "East Carolina",
@@ -4270,7 +4351,10 @@
    "defPassEpa": 0.1158,
    "defPassSr": 0.4104,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/151.png",
-   "color": "#592a8a"
+   "color": "#592a8a",
+   "stadium": "Dowdy-Ficklen Stadium",
+   "city": "Greenville",
+   "state": "NC"
   },
   "Eastern Michigan": {
    "name": "Eastern Michigan",
@@ -4422,7 +4506,10 @@
    "defPassEpa": 0.4254,
    "defPassSr": 0.51,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2199.png",
-   "color": "#046a38"
+   "color": "#046a38",
+   "stadium": "Rynearson Stadium",
+   "city": "Ypsilanti",
+   "state": "MI"
   },
   "Florida": {
    "name": "Florida",
@@ -4574,7 +4661,10 @@
    "defPassEpa": 0.1247,
    "defPassSr": 0.4038,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/57.png",
-   "color": "#0021a5"
+   "color": "#0021a5",
+   "stadium": "Ben Hill Griffin Stadium",
+   "city": "Gainesville",
+   "state": "FL"
   },
   "Florida Atlantic": {
    "name": "Florida Atlantic",
@@ -4726,7 +4816,10 @@
    "defPassEpa": 0.3016,
    "defPassSr": 0.437,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2226.png",
-   "color": "#003366"
+   "color": "#003366",
+   "stadium": "FAU Stadium",
+   "city": "Boca Raton",
+   "state": "FL"
   },
   "Florida International": {
    "name": "Florida International",
@@ -4878,7 +4971,10 @@
    "defPassEpa": 0.2,
    "defPassSr": 0.4479,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2229.png",
-   "color": "#091f3f"
+   "color": "#091f3f",
+   "stadium": "Pitbull Stadium",
+   "city": "Miami",
+   "state": "FL"
   },
   "Florida State": {
    "name": "Florida State",
@@ -5030,7 +5126,10 @@
    "defPassEpa": 0.2417,
    "defPassSr": 0.4197,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/52.png",
-   "color": "#782f40"
+   "color": "#782f40",
+   "stadium": "Doak Campbell Stadium",
+   "city": "Tallahassee",
+   "state": "FL"
   },
   "Fresno State": {
    "name": "Fresno State",
@@ -5182,7 +5281,10 @@
    "defPassEpa": 0.2268,
    "defPassSr": 0.4318,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/278.png",
-   "color": "#c41230"
+   "color": "#c41230",
+   "stadium": "Valley Children's Stadium",
+   "city": "Fresno",
+   "state": "CA"
   },
   "Georgia": {
    "name": "Georgia",
@@ -5344,7 +5446,10 @@
    "defPassEpa": -0.0554,
    "defPassSr": 0.3429,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/61.png",
-   "color": "#ba0c2f"
+   "color": "#ba0c2f",
+   "stadium": "Sanford Stadium",
+   "city": "Athens",
+   "state": "GA"
   },
   "Georgia Southern": {
    "name": "Georgia Southern",
@@ -5507,6 +5612,9 @@
    "defPassSr": 0.3858,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/290.png",
    "color": "#041e42",
+   "stadium": "Allen E. Paulson Stadium",
+   "city": "Statesboro",
+   "state": "GA",
    "div": "East"
   },
   "Georgia State": {
@@ -5660,6 +5768,9 @@
    "defPassSr": 0.4223,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2247.png",
    "color": "#0039a6",
+   "stadium": "Center Parc Stadium",
+   "city": "Atlanta",
+   "state": "GA",
    "div": "East"
   },
   "Georgia Tech": {
@@ -5812,7 +5923,10 @@
    "defPassEpa": 0.3171,
    "defPassSr": 0.4067,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/59.png",
-   "color": "#b3a369"
+   "color": "#b3a369",
+   "stadium": "Bobby Dodd Stadium",
+   "city": "Atlanta",
+   "state": "GA"
   },
   "Hawai'i": {
    "name": "Hawai'i",
@@ -5964,7 +6078,10 @@
    "defPassEpa": 0.3227,
    "defPassSr": 0.4513,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/62.png",
-   "color": "#024731"
+   "color": "#024731",
+   "stadium": "Clarence T.C. Ching Athletics Complex",
+   "city": "Honolulu",
+   "state": "HI"
   },
   "Houston": {
    "name": "Houston",
@@ -6116,7 +6233,10 @@
    "defPassEpa": 0.2183,
    "defPassSr": 0.4182,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/248.png",
-   "color": "#c8102e"
+   "color": "#c8102e",
+   "stadium": "TDECU Stadium",
+   "city": "Houston",
+   "state": "TX"
   },
   "Illinois": {
    "name": "Illinois",
@@ -6268,7 +6388,10 @@
    "defPassEpa": 0.2459,
    "defPassSr": 0.4319,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/356.png",
-   "color": "#ff5f05"
+   "color": "#ff5f05",
+   "stadium": "Memorial Stadium (Champaign, IL)",
+   "city": "Champaign",
+   "state": "IL"
   },
   "Indiana": {
    "name": "Indiana",
@@ -6430,7 +6553,10 @@
    "defPassEpa": -0.0311,
    "defPassSr": 0.3421,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/84.png",
-   "color": "#990000"
+   "color": "#990000",
+   "stadium": "Memorial Stadium (Bloomington, IN)",
+   "city": "Bloomington",
+   "state": "IN"
   },
   "Iowa": {
    "name": "Iowa",
@@ -6582,7 +6708,10 @@
    "defPassEpa": 0.1183,
    "defPassSr": 0.3796,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2294.png",
-   "color": "#000000"
+   "color": "#000000",
+   "stadium": "Kinnick Stadium",
+   "city": "Iowa City",
+   "state": "IA"
   },
   "Iowa State": {
    "name": "Iowa State",
@@ -6734,7 +6863,10 @@
    "defPassEpa": 0.2108,
    "defPassSr": 0.4269,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/66.png",
-   "color": "#c8102e"
+   "color": "#c8102e",
+   "stadium": "Jack Trice Stadium",
+   "city": "Ames",
+   "state": "IA"
   },
   "Jacksonville State": {
    "name": "Jacksonville State",
@@ -6896,7 +7028,10 @@
    "defPassEpa": 0.1043,
    "defPassSr": 0.3971,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/55.png",
-   "color": "#cc0000"
+   "color": "#cc0000",
+   "stadium": "AmFirst Stadium",
+   "city": "Jacksonville",
+   "state": "AL"
   },
   "James Madison": {
    "name": "James Madison",
@@ -7049,6 +7184,9 @@
    "defPassSr": 0.4141,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/256.png",
    "color": "#450084",
+   "stadium": "Bridgeforth Stadium",
+   "city": "Harrisonburg",
+   "state": "VA",
    "div": "East"
   },
   "Kansas": {
@@ -7201,7 +7339,10 @@
    "defPassEpa": 0.1578,
    "defPassSr": 0.3808,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2305.png",
-   "color": "#0051ba"
+   "color": "#0051ba",
+   "stadium": "Memorial Stadium",
+   "city": "Lawrence",
+   "state": "KS"
   },
   "Kansas State": {
    "name": "Kansas State",
@@ -7353,7 +7494,10 @@
    "defPassEpa": 0.229,
    "defPassSr": 0.3834,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2306.png",
-   "color": "#512888"
+   "color": "#512888",
+   "stadium": "Bill Snyder Family Stadium",
+   "city": "Manhattan",
+   "state": "KS"
   },
   "Kennesaw State": {
    "name": "Kennesaw State",
@@ -7505,7 +7649,10 @@
    "defPassEpa": 0.1795,
    "defPassSr": 0.4187,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/338.png",
-   "color": "#fdbb30"
+   "color": "#fdbb30",
+   "stadium": "Fifth Third Stadium",
+   "city": "Kennesaw",
+   "state": "GA"
   },
   "Kent State": {
    "name": "Kent State",
@@ -7657,7 +7804,10 @@
    "defPassEpa": 0.31,
    "defPassSr": 0.4482,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2309.png",
-   "color": "#002664"
+   "color": "#002664",
+   "stadium": "Dix Stadium",
+   "city": "Kent",
+   "state": "OH"
   },
   "Kentucky": {
    "name": "Kentucky",
@@ -7809,7 +7959,10 @@
    "defPassEpa": 0.1127,
    "defPassSr": 0.4344,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/96.png",
-   "color": "#0033a0"
+   "color": "#0033a0",
+   "stadium": "Kroger Field",
+   "city": "Lexington",
+   "state": "KY"
   },
   "LSU": {
    "name": "LSU",
@@ -7961,7 +8114,10 @@
    "defPassEpa": -0.0666,
    "defPassSr": 0.3487,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/99.png",
-   "color": "#461d7c"
+   "color": "#461d7c",
+   "stadium": "Tiger Stadium (LA)",
+   "city": "Baton Rouge",
+   "state": "LA"
   },
   "Liberty": {
    "name": "Liberty",
@@ -8123,7 +8279,10 @@
    "defPassEpa": 0.1636,
    "defPassSr": 0.418,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2335.png",
-   "color": "#0a254e"
+   "color": "#0a254e",
+   "stadium": "Williams Stadium (VA)",
+   "city": "Lynchburg",
+   "state": "VA"
   },
   "Louisiana": {
    "name": "Louisiana",
@@ -8276,6 +8435,9 @@
    "defPassSr": 0.4085,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/309.png",
    "color": "#ce181e",
+   "stadium": "Cajun Field",
+   "city": "Lafayette",
+   "state": "LA",
    "div": "West"
   },
   "Louisiana Tech": {
@@ -8439,6 +8601,9 @@
    "defPassSr": 0.3924,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2348.png",
    "color": "#003087",
+   "stadium": "Joe Aillet Stadium",
+   "city": "Ruston",
+   "state": "LA",
    "div": "West"
   },
   "Louisville": {
@@ -8591,7 +8756,10 @@
    "defPassEpa": 0.1313,
    "defPassSr": 0.3514,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/97.png",
-   "color": "#c9001f"
+   "color": "#c9001f",
+   "stadium": "L&N Federal Credit Union Stadium",
+   "city": "Louisville",
+   "state": "KY"
   },
   "Marshall": {
    "name": "Marshall",
@@ -8744,6 +8912,9 @@
    "defPassSr": 0.4405,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/276.png",
    "color": "#00b140",
+   "stadium": "Joan C. Edwards Stadium",
+   "city": "Huntington",
+   "state": "WV",
    "div": "East"
   },
   "Maryland": {
@@ -8896,7 +9067,10 @@
    "defPassEpa": 0.13,
    "defPassSr": 0.4066,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/120.png",
-   "color": "#ce1126"
+   "color": "#ce1126",
+   "stadium": "SECU Stadium",
+   "city": "College Park",
+   "state": "MD"
   },
   "Massachusetts": {
    "name": "Massachusetts",
@@ -9048,7 +9222,10 @@
    "defPassEpa": 0.1683,
    "defPassSr": 0.4351,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/113.png",
-   "color": "#881c1c"
+   "color": "#881c1c",
+   "stadium": "Warren McGuirk Alumni Stadium",
+   "city": "Hadley",
+   "state": "MA"
   },
   "Memphis": {
    "name": "Memphis",
@@ -9200,7 +9377,10 @@
    "defPassEpa": 0.0651,
    "defPassSr": 0.3899,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/235.png",
-   "color": "#00498f"
+   "color": "#00498f",
+   "stadium": "Simmons Bank Liberty Stadium",
+   "city": "Memphis",
+   "state": "TN"
   },
   "Miami": {
    "name": "Miami",
@@ -9362,7 +9542,10 @@
    "defPassEpa": 0.1541,
    "defPassSr": 0.4161,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2390.png",
-   "color": "#f47321"
+   "color": "#f47321",
+   "stadium": "Hard Rock Stadium",
+   "city": "Miami Gardens",
+   "state": "FL"
   },
   "Miami (OH)": {
    "name": "Miami (OH)",
@@ -9514,7 +9697,10 @@
    "defPassEpa": 0.3215,
    "defPassSr": 0.4526,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/193.png",
-   "color": "#c41230"
+   "color": "#c41230",
+   "stadium": "Yager Stadium",
+   "city": "Oxford",
+   "state": "OH"
   },
   "Michigan": {
    "name": "Michigan",
@@ -9666,7 +9852,10 @@
    "defPassEpa": 0.0471,
    "defPassSr": 0.3712,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/130.png",
-   "color": "#00274c"
+   "color": "#00274c",
+   "stadium": "Michigan Stadium",
+   "city": "Ann Arbor",
+   "state": "MI"
   },
   "Michigan State": {
    "name": "Michigan State",
@@ -9818,7 +10007,10 @@
    "defPassEpa": 0.1882,
    "defPassSr": 0.3803,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/127.png",
-   "color": "#173f35"
+   "color": "#173f35",
+   "stadium": "Spartan Stadium",
+   "city": "East Lansing",
+   "state": "MI"
   },
   "Middle Tennessee": {
    "name": "Middle Tennessee",
@@ -9970,7 +10162,10 @@
    "defPassEpa": 0.2697,
    "defPassSr": 0.4633,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2393.png",
-   "color": "#036eb7"
+   "color": "#036eb7",
+   "stadium": "Johnny \"Red\" Floyd Stadium",
+   "city": "Murfreesboro",
+   "state": "TN"
   },
   "Minnesota": {
    "name": "Minnesota",
@@ -10122,7 +10317,10 @@
    "defPassEpa": 0.1434,
    "defPassSr": 0.3795,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/135.png",
-   "color": "#7a0019"
+   "color": "#7a0019",
+   "stadium": "Huntington Bank Stadium",
+   "city": "Minneapolis",
+   "state": "MN"
   },
   "Mississippi State": {
    "name": "Mississippi State",
@@ -10274,7 +10472,10 @@
    "defPassEpa": 0.207,
    "defPassSr": 0.4284,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/344.png",
-   "color": "#5d1725"
+   "color": "#5d1725",
+   "stadium": "Davis Wade Stadium",
+   "city": "Starkville",
+   "state": "MS"
   },
   "Missouri": {
    "name": "Missouri",
@@ -10426,7 +10627,10 @@
    "defPassEpa": 0.1389,
    "defPassSr": 0.3941,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/142.png",
-   "color": "#f1b82d"
+   "color": "#f1b82d",
+   "stadium": "Memorial Stadium",
+   "city": "Columbia",
+   "state": "MO"
   },
   "Missouri State": {
    "name": "Missouri State",
@@ -10578,7 +10782,10 @@
    "defPassEpa": 0.3676,
    "defPassSr": 0.4765,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2623.png",
-   "color": "#5e0009"
+   "color": "#5e0009",
+   "stadium": "Plaster Sports Complex",
+   "city": "Springfield",
+   "state": "MO"
   },
   "NC State": {
    "name": "NC State",
@@ -10730,7 +10937,10 @@
    "defPassEpa": 0.2666,
    "defPassSr": 0.438,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/152.png",
-   "color": "#cc0000"
+   "color": "#cc0000",
+   "stadium": "Carter-Finley Stadium",
+   "city": "Raleigh",
+   "state": "NC"
   },
   "Navy": {
    "name": "Navy",
@@ -10872,7 +11082,10 @@
    "defPassEpa": 0.3374,
    "defPassSr": 0.4559,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2426.png",
-   "color": "#00225b"
+   "color": "#00225b",
+   "stadium": "Navy-Marine Corps Memorial Stadium",
+   "city": "Annapolis",
+   "state": "MD"
   },
   "Nebraska": {
    "name": "Nebraska",
@@ -11024,7 +11237,10 @@
    "defPassEpa": -0.0126,
    "defPassSr": 0.3313,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/158.png",
-   "color": "#d00000"
+   "color": "#d00000",
+   "stadium": "Memorial Stadium (Lincoln, NE)",
+   "city": "Lincoln",
+   "state": "NE"
   },
   "Nevada": {
    "name": "Nevada",
@@ -11176,7 +11392,10 @@
    "defPassEpa": 0.189,
    "defPassSr": 0.3749,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2440.png",
-   "color": "#041e42"
+   "color": "#041e42",
+   "stadium": "Mackay Stadium",
+   "city": "Reno",
+   "state": "NV"
   },
   "New Mexico": {
    "name": "New Mexico",
@@ -11338,7 +11557,10 @@
    "defPassEpa": 0.1076,
    "defPassSr": 0.382,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/167.png",
-   "color": "#ba0c2f"
+   "color": "#ba0c2f",
+   "stadium": "University Stadium (NM)",
+   "city": "Albuquerque",
+   "state": "NM"
   },
   "New Mexico State": {
    "name": "New Mexico State",
@@ -11490,7 +11712,10 @@
    "defPassEpa": 0.3233,
    "defPassSr": 0.4638,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/166.png",
-   "color": "#8c0b42"
+   "color": "#8c0b42",
+   "stadium": "Aggie Memorial Stadium",
+   "city": "Las Cruces",
+   "state": "NM"
   },
   "North Carolina": {
    "name": "North Carolina",
@@ -11642,7 +11867,10 @@
    "defPassEpa": 0.1178,
    "defPassSr": 0.4124,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/153.png",
-   "color": "#7bafd4"
+   "color": "#7bafd4",
+   "stadium": "Kenan Stadium",
+   "city": "Chapel Hill",
+   "state": "NC"
   },
   "North Dakota State": {
    "name": "North Dakota State",
@@ -11804,7 +12032,10 @@
    "defPassEpa": 0.0874,
    "defPassSr": 0.4193,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2449.png",
-   "color": "#00583d"
+   "color": "#00583d",
+   "stadium": "Fargodome",
+   "city": "Fargo",
+   "state": "ND"
   },
   "North Texas": {
    "name": "North Texas",
@@ -11966,7 +12197,10 @@
    "defPassEpa": 0.3354,
    "defPassSr": 0.4494,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/249.png",
-   "color": "#00853e"
+   "color": "#00853e",
+   "stadium": "DATCU Stadium",
+   "city": "Denton",
+   "state": "TX"
   },
   "Northern Illinois": {
    "name": "Northern Illinois",
@@ -12118,7 +12352,10 @@
    "defPassEpa": 0.452,
    "defPassSr": 0.4974,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2459.png",
-   "color": "#c8102e"
+   "color": "#c8102e",
+   "stadium": "Huskie Stadium",
+   "city": "DeKalb",
+   "state": "IL"
   },
   "Northwestern": {
    "name": "Northwestern",
@@ -12270,7 +12507,10 @@
    "defPassEpa": 0.0559,
    "defPassSr": 0.4015,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/77.png",
-   "color": "#582c83"
+   "color": "#582c83",
+   "stadium": "Lanny and Sharon Martin Stadium",
+   "city": "Evanston",
+   "state": "IL"
   },
   "Notre Dame": {
    "name": "Notre Dame",
@@ -12422,7 +12662,10 @@
    "defPassEpa": -0.0439,
    "defPassSr": 0.3444,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/87.png",
-   "color": "#0c2340"
+   "color": "#0c2340",
+   "stadium": "Notre Dame Stadium",
+   "city": "Notre Dame",
+   "state": "IN"
   },
   "Ohio": {
    "name": "Ohio",
@@ -12574,7 +12817,10 @@
    "defPassEpa": 0.2527,
    "defPassSr": 0.46,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/195.png",
-   "color": "#024230"
+   "color": "#024230",
+   "stadium": "Peden Stadium",
+   "city": "Athens",
+   "state": "OH"
   },
   "Ohio State": {
    "name": "Ohio State",
@@ -12726,7 +12972,10 @@
    "defPassEpa": 0.0844,
    "defPassSr": 0.3332,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/194.png",
-   "color": "#ba0c2f"
+   "color": "#ba0c2f",
+   "stadium": "Ohio Stadium",
+   "city": "Columbus",
+   "state": "OH"
   },
   "Oklahoma": {
    "name": "Oklahoma",
@@ -12878,7 +13127,10 @@
    "defPassEpa": -0.0144,
    "defPassSr": 0.3381,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/201.png",
-   "color": "#841617"
+   "color": "#841617",
+   "stadium": "Memorial Stadium (Norman, OK)",
+   "city": "Norman",
+   "state": "OK"
   },
   "Oklahoma State": {
    "name": "Oklahoma State",
@@ -13030,7 +13282,10 @@
    "defPassEpa": 0.2061,
    "defPassSr": 0.3977,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/197.png",
-   "color": "#fe5c00"
+   "color": "#fe5c00",
+   "stadium": "Boone Pickens Stadium",
+   "city": "Stillwater",
+   "state": "OK"
   },
   "Old Dominion": {
    "name": "Old Dominion",
@@ -13183,6 +13438,9 @@
    "defPassSr": 0.4024,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/295.png",
    "color": "#043657",
+   "stadium": "S.B. Ballard Stadium",
+   "city": "Norfolk",
+   "state": "VA",
    "div": "East"
   },
   "Ole Miss": {
@@ -13335,7 +13593,10 @@
    "defPassEpa": 0.0597,
    "defPassSr": 0.384,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/145.png",
-   "color": "#13294b"
+   "color": "#13294b",
+   "stadium": "Vaught-Hemingway Stadium",
+   "city": "Oxford",
+   "state": "MS"
   },
   "Oregon": {
    "name": "Oregon",
@@ -13487,7 +13748,10 @@
    "defPassEpa": -0.0221,
    "defPassSr": 0.3208,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2483.png",
-   "color": "#007030"
+   "color": "#007030",
+   "stadium": "Autzen Stadium",
+   "city": "Eugene",
+   "state": "OR"
   },
   "Oregon State": {
    "name": "Oregon State",
@@ -13639,7 +13903,10 @@
    "defPassEpa": 0.258,
    "defPassSr": 0.4453,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/204.png",
-   "color": "#dc4405"
+   "color": "#dc4405",
+   "stadium": "Reser Stadium",
+   "city": "Corvallis",
+   "state": "OR"
   },
   "Penn State": {
    "name": "Penn State",
@@ -13791,7 +14058,10 @@
    "defPassEpa": 0.0383,
    "defPassSr": 0.3408,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/213.png",
-   "color": "#001e44"
+   "color": "#001e44",
+   "stadium": "Beaver Stadium",
+   "city": "University Park",
+   "state": "PA"
   },
   "Pittsburgh": {
    "name": "Pittsburgh",
@@ -13943,7 +14213,10 @@
    "defPassEpa": 0.1867,
    "defPassSr": 0.3908,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/221.png",
-   "color": "#003594"
+   "color": "#003594",
+   "stadium": "Acrisure Stadium",
+   "city": "Pittsburgh",
+   "state": "PA"
   },
   "Purdue": {
    "name": "Purdue",
@@ -14095,7 +14368,10 @@
    "defPassEpa": 0.3838,
    "defPassSr": 0.4698,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2509.png",
-   "color": "#ceb888"
+   "color": "#ceb888",
+   "stadium": "Ross-Ade Stadium",
+   "city": "West Lafayette",
+   "state": "IN"
   },
   "Rice": {
    "name": "Rice",
@@ -14247,7 +14523,10 @@
    "defPassEpa": 0.2388,
    "defPassSr": 0.4444,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/242.png",
-   "color": "#00205b"
+   "color": "#00205b",
+   "stadium": "Rice Stadium",
+   "city": "Houston",
+   "state": "TX"
   },
   "Rutgers": {
    "name": "Rutgers",
@@ -14399,7 +14678,10 @@
    "defPassEpa": 0.3866,
    "defPassSr": 0.4937,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/164.png",
-   "color": "#ce0e2d"
+   "color": "#ce0e2d",
+   "stadium": "SHI Stadium",
+   "city": "Piscataway",
+   "state": "NJ"
   },
   "SMU": {
    "name": "SMU",
@@ -14551,7 +14833,10 @@
    "defPassEpa": 0.2066,
    "defPassSr": 0.4069,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2567.png",
-   "color": "#d70000"
+   "color": "#d70000",
+   "stadium": "Gerald J. Ford Stadium",
+   "city": "University Park",
+   "state": "TX"
   },
   "Sacramento State": {
    "name": "Sacramento State",
@@ -14703,7 +14988,10 @@
    "defPassEpa": 0.3046,
    "defPassSr": 0.469,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/16.png",
-   "color": "#00573c"
+   "color": "#00573c",
+   "stadium": "Hornet Stadium",
+   "city": "Sacramento",
+   "state": "CA"
   },
   "Sam Houston": {
    "name": "Sam Houston",
@@ -14855,7 +15143,10 @@
    "defPassEpa": 0.1305,
    "defPassSr": 0.3949,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2534.png",
-   "color": "#f56423"
+   "color": "#f56423",
+   "stadium": "Elliott T. Bowers Stadium",
+   "city": "Huntsville",
+   "state": "TX"
   },
   "San Diego State": {
    "name": "San Diego State",
@@ -15017,7 +15308,10 @@
    "defPassEpa": 0.1061,
    "defPassSr": 0.4397,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/21.png",
-   "color": "#a6192e"
+   "color": "#a6192e",
+   "stadium": "Snapdragon Stadium",
+   "city": "San Diego",
+   "state": "CA"
   },
   "San Jos\u00e9 State": {
    "name": "San Jos\u00e9 State",
@@ -15179,7 +15473,10 @@
    "defPassEpa": 0.202,
    "defPassSr": 0.4309,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/23.png",
-   "color": "#0055a2"
+   "color": "#0055a2",
+   "stadium": "CEFCU Stadium",
+   "city": "San Jose",
+   "state": "CA"
   },
   "South Alabama": {
    "name": "South Alabama",
@@ -15332,6 +15629,9 @@
    "defPassSr": 0.4809,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/6.png",
    "color": "#00205b",
+   "stadium": "Hancock Whitney Stadium",
+   "city": "Mobile",
+   "state": "AL",
    "div": "West"
   },
   "South Carolina": {
@@ -15484,7 +15784,10 @@
    "defPassEpa": 0.333,
    "defPassSr": 0.4403,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2579.png",
-   "color": "#73000a"
+   "color": "#73000a",
+   "stadium": "Williams-Brice Stadium",
+   "city": "Columbia",
+   "state": "SC"
   },
   "South Florida": {
    "name": "South Florida",
@@ -15636,7 +15939,10 @@
    "defPassEpa": 0.2546,
    "defPassSr": 0.4529,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/58.png",
-   "color": "#006747"
+   "color": "#006747",
+   "stadium": "Raymond James Stadium",
+   "city": "Tampa",
+   "state": "FL"
   },
   "Southern Miss": {
    "name": "Southern Miss",
@@ -15789,6 +16095,9 @@
    "defPassSr": 0.4737,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2572.png",
    "color": "#ffc72c",
+   "stadium": "M. M. Roberts Stadium",
+   "city": "Hattiesburg",
+   "state": "MS",
    "div": "West"
   },
   "Stanford": {
@@ -15941,7 +16250,10 @@
    "defPassEpa": 0.3047,
    "defPassSr": 0.4209,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/24.png",
-   "color": "#8c1515"
+   "color": "#8c1515",
+   "stadium": "Stanford Stadium",
+   "city": "Stanford",
+   "state": "CA"
   },
   "Syracuse": {
    "name": "Syracuse",
@@ -16093,7 +16405,10 @@
    "defPassEpa": 0.1723,
    "defPassSr": 0.4031,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/183.png",
-   "color": "#f76900"
+   "color": "#f76900",
+   "stadium": "JMA Wireless Dome",
+   "city": "Syracuse",
+   "state": "NY"
   },
   "TCU": {
    "name": "TCU",
@@ -16245,7 +16560,10 @@
    "defPassEpa": 0.1022,
    "defPassSr": 0.3801,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2628.png",
-   "color": "#4d1979"
+   "color": "#4d1979",
+   "stadium": "Amon G. Carter Stadium",
+   "city": "Fort Worth",
+   "state": "TX"
   },
   "Temple": {
    "name": "Temple",
@@ -16397,7 +16715,10 @@
    "defPassEpa": 0.3654,
    "defPassSr": 0.5151,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/218.png",
-   "color": "#a41e35"
+   "color": "#a41e35",
+   "stadium": "Lincoln Financial Field",
+   "city": "Philadelphia",
+   "state": "PA"
   },
   "Tennessee": {
    "name": "Tennessee",
@@ -16549,7 +16870,10 @@
    "defPassEpa": -0.1632,
    "defPassSr": 0.3431,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2633.png",
-   "color": "#ff8200"
+   "color": "#ff8200",
+   "stadium": "Neyland Stadium",
+   "city": "Knoxville",
+   "state": "TN"
   },
   "Texas": {
    "name": "Texas",
@@ -16711,7 +17035,10 @@
    "defPassEpa": -0.0157,
    "defPassSr": 0.322,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/251.png",
-   "color": "#bf5700"
+   "color": "#bf5700",
+   "stadium": "DKR-Texas Memorial Stadium",
+   "city": "Austin",
+   "state": "TX"
   },
   "Texas A&M": {
    "name": "Texas A&M",
@@ -16863,7 +17190,10 @@
    "defPassEpa": 0.2295,
    "defPassSr": 0.3918,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/245.png",
-   "color": "#500000"
+   "color": "#500000",
+   "stadium": "Kyle Field",
+   "city": "College Station",
+   "state": "TX"
   },
   "Texas State": {
    "name": "Texas State",
@@ -17015,7 +17345,10 @@
    "defPassEpa": 0.2967,
    "defPassSr": 0.4669,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/326.png",
-   "color": "#501214"
+   "color": "#501214",
+   "stadium": "Bobcat Stadium (TX)",
+   "city": "San Marcos",
+   "state": "TX"
   },
   "Texas Tech": {
    "name": "Texas Tech",
@@ -17177,7 +17510,10 @@
    "defPassEpa": 0.0945,
    "defPassSr": 0.3922,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2641.png",
-   "color": "#c30020"
+   "color": "#c30020",
+   "stadium": "Jones AT&T Stadium",
+   "city": "Lubbock",
+   "state": "TX"
   },
   "Toledo": {
    "name": "Toledo",
@@ -17339,7 +17675,10 @@
    "defPassEpa": 0.171,
    "defPassSr": 0.423,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2649.png",
-   "color": "#0b2240"
+   "color": "#0b2240",
+   "stadium": "Glass Bowl",
+   "city": "Toledo",
+   "state": "OH"
   },
   "Troy": {
    "name": "Troy",
@@ -17492,6 +17831,9 @@
    "defPassSr": 0.4401,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2653.png",
    "color": "#862633",
+   "stadium": "Veterans Memorial Stadium (AL)",
+   "city": "Troy",
+   "state": "AL",
    "div": "West"
   },
   "Tulane": {
@@ -17644,7 +17986,10 @@
    "defPassEpa": 0.2257,
    "defPassSr": 0.4485,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2655.png",
-   "color": "#006747"
+   "color": "#006747",
+   "stadium": "Yulman Stadium",
+   "city": "New Orleans",
+   "state": "LA"
   },
   "Tulsa": {
    "name": "Tulsa",
@@ -17796,7 +18141,10 @@
    "defPassEpa": 0.1573,
    "defPassSr": 0.3905,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/202.png",
-   "color": "#003595"
+   "color": "#003595",
+   "stadium": "Chapman Stadium",
+   "city": "Tulsa",
+   "state": "OK"
   },
   "UAB": {
    "name": "UAB",
@@ -17948,7 +18296,10 @@
    "defPassEpa": -0.0092,
    "defPassSr": 0.3975,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/5.png",
-   "color": "#1a5632"
+   "color": "#1a5632",
+   "stadium": "Protective Stadium",
+   "city": "Birmingham",
+   "state": "AL"
   },
   "UCF": {
    "name": "UCF",
@@ -18100,7 +18451,10 @@
    "defPassEpa": 0.2221,
    "defPassSr": 0.4273,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2116.png",
-   "color": "#000000"
+   "color": "#000000",
+   "stadium": "FBC Mortgage Stadium",
+   "city": "Orlando",
+   "state": "FL"
   },
   "UCLA": {
    "name": "UCLA",
@@ -18262,7 +18616,10 @@
    "defPassEpa": -0.0751,
    "defPassSr": 0.3194,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/26.png",
-   "color": "#2774ae"
+   "color": "#2774ae",
+   "stadium": "Rose Bowl",
+   "city": "Pasadena",
+   "state": "CA"
   },
   "UConn": {
    "name": "UConn",
@@ -18414,7 +18771,10 @@
    "defPassEpa": 0.2978,
    "defPassSr": 0.4624,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/41.png",
-   "color": "#000e2f"
+   "color": "#000e2f",
+   "stadium": "Pratt & Whitney Stadium",
+   "city": "East Hartford",
+   "state": "CT"
   },
   "UL Monroe": {
    "name": "UL Monroe",
@@ -18567,6 +18927,9 @@
    "defPassSr": 0.4229,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2433.png",
    "color": "#840029",
+   "stadium": "Malone Stadium",
+   "city": "Monroe",
+   "state": "LA",
    "div": "West"
   },
   "UNLV": {
@@ -18719,7 +19082,10 @@
    "defPassEpa": 0.1478,
    "defPassSr": 0.369,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2439.png",
-   "color": "#cf0a2c"
+   "color": "#cf0a2c",
+   "stadium": "Allegiant Stadium",
+   "city": "Las Vegas",
+   "state": "NV"
   },
   "USC": {
    "name": "USC",
@@ -18871,7 +19237,10 @@
    "defPassEpa": 0.2563,
    "defPassSr": 0.4129,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/30.png",
-   "color": "#990000"
+   "color": "#990000",
+   "stadium": "Los Angeles Memorial Coliseum",
+   "city": "Los Angeles",
+   "state": "CA"
   },
   "UTEP": {
    "name": "UTEP",
@@ -19023,7 +19392,10 @@
    "defPassEpa": 0.4793,
    "defPassSr": 0.5168,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2638.png",
-   "color": "#ff8200"
+   "color": "#ff8200",
+   "stadium": "Sun Bowl",
+   "city": "El Paso",
+   "state": "TX"
   },
   "UTSA": {
    "name": "UTSA",
@@ -19185,7 +19557,10 @@
    "defPassEpa": 0.2055,
    "defPassSr": 0.3808,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2636.png",
-   "color": "#0c2340"
+   "color": "#0c2340",
+   "stadium": "Alamodome",
+   "city": "San Antonio",
+   "state": "TX"
   },
   "Utah": {
    "name": "Utah",
@@ -19347,7 +19722,10 @@
    "defPassEpa": -0.0038,
    "defPassSr": 0.3197,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/254.png",
-   "color": "#be0000"
+   "color": "#be0000",
+   "stadium": "Rice-Eccles Stadium",
+   "city": "Salt Lake City",
+   "state": "UT"
   },
   "Utah State": {
    "name": "Utah State",
@@ -19499,7 +19877,10 @@
    "defPassEpa": 0.1434,
    "defPassSr": 0.4233,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/328.png",
-   "color": "#0f2439"
+   "color": "#0f2439",
+   "stadium": "Maverik Stadium",
+   "city": "Logan",
+   "state": "UT"
   },
   "Vanderbilt": {
    "name": "Vanderbilt",
@@ -19651,7 +20032,10 @@
    "defPassEpa": 0.136,
    "defPassSr": 0.4013,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/238.png",
-   "color": "#000000"
+   "color": "#000000",
+   "stadium": "FirstBank Stadium",
+   "city": "Nashville",
+   "state": "TN"
   },
   "Virginia": {
    "name": "Virginia",
@@ -19803,7 +20187,10 @@
    "defPassEpa": 0.1327,
    "defPassSr": 0.3714,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/258.png",
-   "color": "#232d4b"
+   "color": "#232d4b",
+   "stadium": "Scott Stadium",
+   "city": "Charlottesville",
+   "state": "VA"
   },
   "Virginia Tech": {
    "name": "Virginia Tech",
@@ -19955,7 +20342,10 @@
    "defPassEpa": 0.2122,
    "defPassSr": 0.4317,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/259.png",
-   "color": "#861f41"
+   "color": "#861f41",
+   "stadium": "Lane Stadium",
+   "city": "Blacksburg",
+   "state": "VA"
   },
   "Wake Forest": {
    "name": "Wake Forest",
@@ -20117,7 +20507,10 @@
    "defPassEpa": 0.0341,
    "defPassSr": 0.3774,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/154.png",
-   "color": "#ceb888"
+   "color": "#ceb888",
+   "stadium": "Allegacy Federal Credit Union Stadium",
+   "city": "Winston-Salem",
+   "state": "NC"
   },
   "Washington": {
    "name": "Washington",
@@ -20269,7 +20662,10 @@
    "defPassEpa": 0.1188,
    "defPassSr": 0.3855,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/264.png",
-   "color": "#33006f"
+   "color": "#33006f",
+   "stadium": "Husky Stadium",
+   "city": "Seattle",
+   "state": "WA"
   },
   "Washington State": {
    "name": "Washington State",
@@ -20421,7 +20817,10 @@
    "defPassEpa": 0.1245,
    "defPassSr": 0.3849,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/265.png",
-   "color": "#a60f2d"
+   "color": "#a60f2d",
+   "stadium": "Gesa Field",
+   "city": "Pullman",
+   "state": "WA"
   },
   "West Virginia": {
    "name": "West Virginia",
@@ -20573,7 +20972,10 @@
    "defPassEpa": 0.5077,
    "defPassSr": 0.4861,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/277.png",
-   "color": "#eaaa00"
+   "color": "#eaaa00",
+   "stadium": "Milan Puskar Stadium",
+   "city": "Morgantown",
+   "state": "WV"
   },
   "Western Kentucky": {
    "name": "Western Kentucky",
@@ -20725,7 +21127,10 @@
    "defPassEpa": 0.3126,
    "defPassSr": 0.44,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/98.png",
-   "color": "#c60c30"
+   "color": "#c60c30",
+   "stadium": "Houchens Industries-L.T. Smith Stadium",
+   "city": "Bowling Green",
+   "state": "KY"
   },
   "Western Michigan": {
    "name": "Western Michigan",
@@ -20877,7 +21282,10 @@
    "defPassEpa": 0.2449,
    "defPassSr": 0.4604,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2711.png",
-   "color": "#532e1f"
+   "color": "#532e1f",
+   "stadium": "Waldo Stadium",
+   "city": "Kalamazoo",
+   "state": "MI"
   },
   "Wisconsin": {
    "name": "Wisconsin",
@@ -21029,7 +21437,10 @@
    "defPassEpa": -0.0748,
    "defPassSr": 0.3597,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/275.png",
-   "color": "#a00000"
+   "color": "#a00000",
+   "stadium": "Camp Randall Stadium",
+   "city": "Madison",
+   "state": "WI"
   },
   "Wyoming": {
    "name": "Wyoming",
@@ -21181,7 +21592,10 @@
    "defPassEpa": 0.1945,
    "defPassSr": 0.4177,
    "logo": "https://cdn.collegefootballdata.com/logos-dark/64/2751.png",
-   "color": "#492f24"
+   "color": "#492f24",
+   "stadium": "War Memorial Stadium",
+   "city": "Laramie",
+   "state": "WY"
   }
  },
  "schedule": {
@@ -33925,7 +34339,7 @@
  "postseason": [],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-06T19:34:43.413062+00:00",
+  "updatedAt": "2026-12-06T20:07:24.966190+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6304,
