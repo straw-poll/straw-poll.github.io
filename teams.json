@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-06T01:08:05.209221+00:00",
+ "updatedAt": "2026-12-06T04:07:24.504260+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -21148,15 +21148,6 @@
   "week": 14,
   "games": [
    {
-    "id": 401869534,
-    "start": "2026-12-06T01:00:00.000Z",
-    "home": "Indiana",
-    "away": "UCLA",
-    "neutral": true,
-    "line": 14.0,
-    "model": 11.0
-   },
-   {
     "id": 401869532,
     "start": "2026-12-06T01:00:00.000Z",
     "home": "UTSA",
@@ -21164,6 +21155,15 @@
     "neutral": false,
     "line": 4.5,
     "model": 1.6
+   },
+   {
+    "id": 401869534,
+    "start": "2026-12-06T01:00:00.000Z",
+    "home": "Indiana",
+    "away": "UCLA",
+    "neutral": true,
+    "line": 14.0,
+    "model": 11.0
    }
   ]
  },
@@ -33377,7 +33377,7 @@
  "postseason": [],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-06T01:08:05.209221+00:00",
+  "updatedAt": "2026-12-06T04:07:24.504260+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.631,
