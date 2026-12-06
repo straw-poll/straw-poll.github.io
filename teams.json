@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-06T06:07:48.976568+00:00",
+ "updatedAt": "2026-12-06T19:34:43.413062+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -14,8 +14,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -1.133,
-   "fpiRank": 75,
+   "fpi": -1.124,
+   "fpiRank": 74,
    "games": [
     {
      "date": "2026-09-05",
@@ -166,7 +166,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -22.841,
+   "fpi": -22.808,
    "fpiRank": 134,
    "games": [
     {
@@ -318,7 +318,7 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": 9,
-   "fpi": 22.7,
+   "fpi": 22.719,
    "fpiRank": 6,
    "games": [
     {
@@ -470,7 +470,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -11.489,
+   "fpi": -11.385,
    "fpiRank": 108,
    "games": [
     {
@@ -623,7 +623,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": 13.13,
+   "fpi": 13.073,
    "fpiRank": 22,
    "games": [
     {
@@ -775,8 +775,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 3.002,
-   "fpiRank": 54,
+   "fpi": 2.974,
+   "fpiRank": 55,
    "games": [
     {
      "date": "2026-09-05",
@@ -927,7 +927,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": 2.427,
+   "fpi": 2.412,
    "fpiRank": 58,
    "games": [
     {
@@ -1079,7 +1079,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -12.441,
+   "fpi": -12.539,
    "fpiRank": 112,
    "games": [
     {
@@ -1232,7 +1232,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -2.941,
+   "fpi": -3.054,
    "fpiRank": 79,
    "games": [
     {
@@ -1374,7 +1374,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 11.564,
+   "fpi": 11.594,
    "fpiRank": 25,
    "games": [
     {
@@ -1526,7 +1526,7 @@
    "lyW": 11,
    "lyL": 2,
    "lyAp": 11,
-   "fpi": 16.709,
+   "fpi": 16.661,
    "fpiRank": 16,
    "games": [
     {
@@ -1678,7 +1678,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -21.051,
+   "fpi": -21.106,
    "fpiRank": 132,
    "games": [
     {
@@ -1830,7 +1830,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 10.37,
+   "fpi": 10.256,
    "fpiRank": 32,
    "games": [
     {
@@ -1982,8 +1982,8 @@
    "lyW": 9,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 9.396,
-   "fpiRank": 35,
+   "fpi": 9.017,
+   "fpiRank": 37,
    "games": [
     {
      "date": "2026-09-05",
@@ -2144,8 +2144,8 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -4.856,
-   "fpiRank": 88,
+   "fpi": -4.882,
+   "fpiRank": 91,
    "games": [
     {
      "date": "2026-09-05",
@@ -2296,7 +2296,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -18.205,
+   "fpi": -18.154,
    "fpiRank": 129,
    "games": [
     {
@@ -2448,7 +2448,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -10.487,
+   "fpi": -10.345,
    "fpiRank": 106,
    "games": [
     {
@@ -2610,7 +2610,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -6.872,
+   "fpi": -6.838,
    "fpiRank": 97,
    "games": [
     {
@@ -2762,7 +2762,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -13.219,
+   "fpi": -13.273,
    "fpiRank": 114,
    "games": [
     {
@@ -2914,7 +2914,7 @@
    "lyW": 1,
    "lyL": 11,
    "lyAp": null,
-   "fpi": -20.546,
+   "fpi": -20.563,
    "fpiRank": 130,
    "games": [
     {
@@ -3066,7 +3066,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 1.495,
+   "fpi": 1.483,
    "fpiRank": 60,
    "games": [
     {
@@ -3218,8 +3218,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 5.9,
-   "fpiRank": 46,
+   "fpi": 5.917,
+   "fpiRank": 45,
    "games": [
     {
      "date": "2026-09-05",
@@ -3370,7 +3370,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -14.74,
+   "fpi": -14.694,
    "fpiRank": 117,
    "games": [
     {
@@ -3523,7 +3523,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 1.091,
+   "fpi": 1.059,
    "fpiRank": 62,
    "games": [
     {
@@ -3675,7 +3675,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -15.411,
+   "fpi": -15.479,
    "fpiRank": 123,
    "games": [
     {
@@ -3827,8 +3827,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -9.304,
-   "fpiRank": 102,
+   "fpi": -9.251,
+   "fpiRank": 101,
    "games": [
     {
      "date": "2026-09-03",
@@ -4131,8 +4131,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -6.366,
-   "fpiRank": 95,
+   "fpi": -6.386,
+   "fpiRank": 96,
    "games": [
     {
      "date": "2026-09-05",
@@ -4283,7 +4283,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -17.888,
+   "fpi": -17.878,
    "fpiRank": 128,
    "games": [
     {
@@ -4435,7 +4435,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 13.317,
+   "fpi": 13.298,
    "fpiRank": 21,
    "games": [
     {
@@ -4587,8 +4587,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -4.589,
-   "fpiRank": 86,
+   "fpi": -4.625,
+   "fpiRank": 87,
    "games": [
     {
      "date": "2026-09-05",
@@ -4739,7 +4739,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -13.309,
+   "fpi": -13.285,
    "fpiRank": 115,
    "games": [
     {
@@ -4891,8 +4891,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 4.231,
-   "fpiRank": 49,
+   "fpi": 4.209,
+   "fpiRank": 48,
    "games": [
     {
      "date": "2026-08-29",
@@ -5043,7 +5043,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -1.635,
+   "fpi": -1.677,
    "fpiRank": 78,
    "games": [
     {
@@ -5195,7 +5195,7 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 6,
-   "fpi": 30.037,
+   "fpi": 30.756,
    "fpiRank": 1,
    "games": [
     {
@@ -5357,8 +5357,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 2.474,
-   "fpiRank": 56,
+   "fpi": 3.816,
+   "fpiRank": 49,
    "games": [
     {
      "date": "2026-09-05",
@@ -5520,7 +5520,7 @@
    "lyW": 1,
    "lyL": 11,
    "lyAp": null,
-   "fpi": -9.066,
+   "fpi": -8.955,
    "fpiRank": 99,
    "games": [
     {
@@ -5673,8 +5673,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -4.881,
-   "fpiRank": 90,
+   "fpi": -4.72,
+   "fpiRank": 89,
    "games": [
     {
      "date": "2026-09-03",
@@ -5825,8 +5825,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -11.66,
-   "fpiRank": 110,
+   "fpi": -11.638,
+   "fpiRank": 109,
    "games": [
     {
      "date": "2026-08-29",
@@ -5977,7 +5977,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 22,
-   "fpi": 11.431,
+   "fpi": 11.452,
    "fpiRank": 26,
    "games": [
     {
@@ -6129,8 +6129,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 5.93,
-   "fpiRank": 45,
+   "fpi": 5.91,
+   "fpiRank": 46,
    "games": [
     {
      "date": "2026-09-03",
@@ -6281,8 +6281,8 @@
    "lyW": 13,
    "lyL": 0,
    "lyAp": 1,
-   "fpi": 21.092,
-   "fpiRank": 7,
+   "fpi": 21.009,
+   "fpiRank": 8,
    "games": [
     {
      "date": "2026-09-05",
@@ -6443,7 +6443,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": 17,
-   "fpi": 17.294,
+   "fpi": 17.264,
    "fpiRank": 15,
    "games": [
     {
@@ -6595,8 +6595,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 3.425,
-   "fpiRank": 52,
+   "fpi": 3.407,
+   "fpiRank": 53,
    "games": [
     {
      "date": "2026-09-05",
@@ -6747,8 +6747,8 @@
    "lyW": 8,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -5.144,
-   "fpiRank": 93,
+   "fpi": -4.085,
+   "fpiRank": 84,
    "games": [
     {
      "date": "2026-08-29",
@@ -6909,7 +6909,7 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 19,
-   "fpi": 4.961,
+   "fpi": 5.03,
    "fpiRank": 47,
    "games": [
     {
@@ -7062,7 +7062,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 6.944,
+   "fpi": 6.901,
    "fpiRank": 40,
    "games": [
     {
@@ -7214,7 +7214,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 0.818,
+   "fpi": 0.803,
    "fpiRank": 66,
    "games": [
     {
@@ -7366,7 +7366,7 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -10.201,
+   "fpi": -10.153,
    "fpiRank": 105,
    "games": [
     {
@@ -7518,7 +7518,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -24.459,
+   "fpi": -24.445,
    "fpiRank": 136,
    "games": [
     {
@@ -7670,7 +7670,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 9.679,
+   "fpi": 9.642,
    "fpiRank": 34,
    "games": [
     {
@@ -7822,7 +7822,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 20.658,
+   "fpi": 20.517,
    "fpiRank": 9,
    "games": [
     {
@@ -7974,8 +7974,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 4.445,
-   "fpiRank": 48,
+   "fpi": 3.606,
+   "fpiRank": 50,
    "games": [
     {
      "date": "2026-09-05",
@@ -8136,7 +8136,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -3.319,
+   "fpi": -3.438,
    "fpiRank": 82,
    "games": [
     {
@@ -8289,8 +8289,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -0.143,
-   "fpiRank": 71,
+   "fpi": -1.406,
+   "fpiRank": 76,
    "games": [
     {
      "date": "2026-09-05",
@@ -8452,7 +8452,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 15.145,
+   "fpi": 15.17,
    "fpiRank": 18,
    "games": [
     {
@@ -8604,8 +8604,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -15.113,
-   "fpiRank": 121,
+   "fpi": -15,
+   "fpiRank": 119,
    "games": [
     {
      "date": "2026-09-05",
@@ -8757,7 +8757,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -1.607,
+   "fpi": -1.634,
    "fpiRank": 77,
    "games": [
     {
@@ -8909,7 +8909,7 @@
    "lyW": 0,
    "lyL": 12,
    "lyAp": null,
-   "fpi": -16.458,
+   "fpi": -16.449,
    "fpiRank": 126,
    "games": [
     {
@@ -9061,7 +9061,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 1.085,
+   "fpi": 1.031,
    "fpiRank": 63,
    "games": [
     {
@@ -9213,7 +9213,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 2,
-   "fpi": 24.375,
+   "fpi": 23.989,
    "fpiRank": 5,
    "games": [
     {
@@ -9375,7 +9375,7 @@
    "lyW": 7,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -8.034,
+   "fpi": -8.014,
    "fpiRank": 98,
    "games": [
     {
@@ -9527,7 +9527,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 21,
-   "fpi": 6.129,
+   "fpi": 6.114,
    "fpiRank": 44,
    "games": [
     {
@@ -9679,7 +9679,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 0.251,
+   "fpi": 0.22,
    "fpiRank": 67,
    "games": [
     {
@@ -9831,7 +9831,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -14.265,
+   "fpi": -14.232,
    "fpiRank": 116,
    "games": [
     {
@@ -10135,8 +10135,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 3.17,
-   "fpiRank": 53,
+   "fpi": 3.125,
+   "fpiRank": 54,
    "games": [
     {
      "date": "2026-09-05",
@@ -10287,7 +10287,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 12.389,
+   "fpi": 12.346,
    "fpiRank": 23,
    "games": [
     {
@@ -10439,7 +10439,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -16.42,
+   "fpi": -16.376,
    "fpiRank": 125,
    "games": [
     {
@@ -10591,7 +10591,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -0.242,
+   "fpi": -0.204,
    "fpiRank": 72,
    "games": [
     {
@@ -10743,8 +10743,8 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 23,
-   "fpi": -4.297,
-   "fpiRank": 84,
+   "fpi": -4.322,
+   "fpiRank": 85,
    "games": [
     {
      "date": "2026-09-05",
@@ -10885,7 +10885,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 13.663,
+   "fpi": 13.556,
    "fpiRank": 20,
    "games": [
     {
@@ -11037,7 +11037,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -9.232,
+   "fpi": -9.177,
    "fpiRank": 100,
    "games": [
     {
@@ -11189,8 +11189,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": 6.544,
-   "fpiRank": 41,
+   "fpi": 6.135,
+   "fpiRank": 43,
    "games": [
     {
      "date": "2026-09-05",
@@ -11351,7 +11351,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -17.17,
+   "fpi": -17.173,
    "fpiRank": 127,
    "games": [
     {
@@ -11503,7 +11503,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 8.396,
+   "fpi": 8.4,
    "fpiRank": 38,
    "games": [
     {
@@ -11655,8 +11655,8 @@
    "lyW": null,
    "lyL": null,
    "lyAp": null,
-   "fpi": -0.609,
-   "fpiRank": 73,
+   "fpi": -0.021,
+   "fpiRank": 69,
    "games": [
     {
      "date": "2026-08-29",
@@ -11817,7 +11817,7 @@
    "lyW": 11,
    "lyL": 2,
    "lyAp": 24,
-   "fpi": 1.425,
+   "fpi": 1.214,
    "fpiRank": 61,
    "games": [
     {
@@ -11979,7 +11979,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -20.906,
+   "fpi": -20.861,
    "fpiRank": 131,
    "games": [
     {
@@ -12131,7 +12131,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 12.22,
+   "fpi": 12.207,
    "fpiRank": 24,
    "games": [
     {
@@ -12283,7 +12283,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 10,
-   "fpi": 28.068,
+   "fpi": 28.007,
    "fpiRank": 2,
    "games": [
     {
@@ -12435,7 +12435,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -9.792,
+   "fpi": -9.732,
    "fpiRank": 104,
    "games": [
     {
@@ -12587,8 +12587,8 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 5,
-   "fpi": 24.635,
-   "fpiRank": 4,
+   "fpi": 24.534,
+   "fpiRank": 3,
    "games": [
     {
      "date": "2026-09-05",
@@ -12739,7 +12739,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 13,
-   "fpi": 14.917,
+   "fpi": 14.868,
    "fpiRank": 19,
    "games": [
     {
@@ -12891,8 +12891,8 @@
    "lyW": 1,
    "lyL": 11,
    "lyAp": null,
-   "fpi": 11.246,
-   "fpiRank": 27,
+   "fpi": 11.209,
+   "fpiRank": 28,
    "games": [
     {
      "date": "2026-09-05",
@@ -13043,7 +13043,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -16.006,
+   "fpi": -15.996,
    "fpiRank": 124,
    "games": [
     {
@@ -13196,7 +13196,7 @@
    "lyW": 11,
    "lyL": 1,
    "lyAp": 3,
-   "fpi": 18.497,
+   "fpi": 18.481,
    "fpiRank": 13,
    "games": [
     {
@@ -13348,7 +13348,7 @@
    "lyW": 11,
    "lyL": 1,
    "lyAp": 4,
-   "fpi": 19.825,
+   "fpi": 19.754,
    "fpiRank": 11,
    "games": [
     {
@@ -13500,8 +13500,8 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": 3.644,
-   "fpiRank": 50,
+   "fpi": 3.534,
+   "fpiRank": 51,
    "games": [
     {
      "date": "2026-09-05",
@@ -13652,8 +13652,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 11.244,
-   "fpiRank": 28,
+   "fpi": 11.247,
+   "fpiRank": 27,
    "games": [
     {
      "date": "2026-09-05",
@@ -13804,7 +13804,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 2.456,
+   "fpi": 2.419,
    "fpiRank": 57,
    "games": [
     {
@@ -13956,8 +13956,8 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -1.118,
-   "fpiRank": 74,
+   "fpi": -1.102,
+   "fpiRank": 73,
    "games": [
     {
      "date": "2026-09-04",
@@ -14108,8 +14108,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -15.1,
-   "fpiRank": 120,
+   "fpi": -15.132,
+   "fpiRank": 122,
    "games": [
     {
      "date": "2026-09-05",
@@ -14260,8 +14260,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -5.133,
-   "fpiRank": 92,
+   "fpi": -5.155,
+   "fpiRank": 93,
    "games": [
     {
      "date": "2026-09-03",
@@ -14412,7 +14412,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 7.357,
+   "fpi": 7.351,
    "fpiRank": 39,
    "games": [
     {
@@ -14564,7 +14564,7 @@
    "lyW": 0,
    "lyL": 1,
    "lyAp": null,
-   "fpi": -28.239,
+   "fpi": -28.186,
    "fpiRank": 138,
    "games": [
     {
@@ -14716,7 +14716,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -22.279,
+   "fpi": -22.244,
    "fpiRank": 133,
    "games": [
     {
@@ -14868,8 +14868,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -6.59,
-   "fpiRank": 96,
+   "fpi": -6.259,
+   "fpiRank": 95,
    "games": [
     {
      "date": "2026-09-05",
@@ -15030,7 +15030,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -12.714,
+   "fpi": -12.705,
    "fpiRank": 113,
    "games": [
     {
@@ -15192,7 +15192,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -9.325,
+   "fpi": -9.425,
    "fpiRank": 103,
    "games": [
     {
@@ -15345,8 +15345,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 9.161,
-   "fpiRank": 37,
+   "fpi": 9.186,
+   "fpiRank": 36,
    "games": [
     {
      "date": "2026-09-05",
@@ -15497,8 +15497,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -4.859,
-   "fpiRank": 89,
+   "fpi": -4.868,
+   "fpiRank": 90,
    "games": [
     {
      "date": "2026-09-05",
@@ -15649,7 +15649,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -14.777,
+   "fpi": -14.875,
    "fpiRank": 118,
    "games": [
     {
@@ -15802,8 +15802,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -5.087,
-   "fpiRank": 91,
+   "fpi": -5.072,
+   "fpiRank": 92,
    "games": [
     {
      "date": "2026-08-29",
@@ -15954,8 +15954,8 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -0.114,
-   "fpiRank": 70,
+   "fpi": -0.115,
+   "fpiRank": 71,
    "games": [
     {
      "date": "2026-09-05",
@@ -16106,8 +16106,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": 25,
-   "fpi": 6.292,
-   "fpiRank": 43,
+   "fpi": 6.263,
+   "fpiRank": 42,
    "games": [
     {
      "date": "2026-08-29",
@@ -16258,7 +16258,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -11.857,
+   "fpi": -11.885,
    "fpiRank": 111,
    "games": [
     {
@@ -16410,7 +16410,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 18.946,
+   "fpi": 18.901,
    "fpiRank": 12,
    "games": [
     {
@@ -16562,8 +16562,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 12,
-   "fpi": 25.147,
-   "fpiRank": 3,
+   "fpi": 24.383,
+   "fpiRank": 4,
    "games": [
     {
      "date": "2026-09-05",
@@ -16724,7 +16724,7 @@
    "lyW": 11,
    "lyL": 1,
    "lyAp": 8,
-   "fpi": 10.463,
+   "fpi": 10.4,
    "fpiRank": 31,
    "games": [
     {
@@ -16876,8 +16876,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 3.611,
-   "fpiRank": 51,
+   "fpi": 3.515,
+   "fpiRank": 52,
    "games": [
     {
      "date": "2026-09-05",
@@ -17028,7 +17028,7 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 7,
-   "fpi": 17.679,
+   "fpi": 17.724,
    "fpiRank": 14,
    "games": [
     {
@@ -17190,8 +17190,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -3.123,
-   "fpiRank": 80,
+   "fpi": -3.266,
+   "fpiRank": 81,
    "games": [
     {
      "date": "2026-09-04",
@@ -17352,8 +17352,8 @@
    "lyW": 8,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -15.007,
-   "fpiRank": 119,
+   "fpi": -15.049,
+   "fpiRank": 120,
    "games": [
     {
      "date": "2026-09-05",
@@ -17505,8 +17505,8 @@
    "lyW": 11,
    "lyL": 2,
    "lyAp": 18,
-   "fpi": -9.269,
-   "fpiRank": 101,
+   "fpi": -9.312,
+   "fpiRank": 102,
    "games": [
     {
      "date": "2026-09-05",
@@ -17657,8 +17657,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -0.051,
-   "fpiRank": 69,
+   "fpi": -0.077,
+   "fpiRank": 70,
    "games": [
     {
      "date": "2026-09-05",
@@ -17809,8 +17809,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -11.642,
-   "fpiRank": 109,
+   "fpi": -11.665,
+   "fpiRank": 110,
    "games": [
     {
      "date": "2026-09-03",
@@ -17961,8 +17961,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 2.655,
-   "fpiRank": 55,
+   "fpi": 2.637,
+   "fpiRank": 56,
    "games": [
     {
      "date": "2026-09-03",
@@ -18113,7 +18113,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 10.012,
+   "fpi": 10.045,
    "fpiRank": 33,
    "games": [
     {
@@ -18275,7 +18275,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -3.765,
+   "fpi": -3.782,
    "fpiRank": 83,
    "games": [
     {
@@ -18427,7 +18427,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -23.476,
+   "fpi": -23.565,
    "fpiRank": 135,
    "games": [
     {
@@ -18580,8 +18580,8 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -3.259,
-   "fpiRank": 81,
+   "fpi": -3.253,
+   "fpiRank": 80,
    "games": [
     {
      "date": "2026-08-29",
@@ -18732,7 +18732,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 20,
-   "fpi": 15.98,
+   "fpi": 15.925,
    "fpiRank": 17,
    "games": [
     {
@@ -18884,7 +18884,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -26.728,
+   "fpi": -26.718,
    "fpiRank": 137,
    "games": [
     {
@@ -19036,8 +19036,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -1.449,
-   "fpiRank": 76,
+   "fpi": -1.366,
+   "fpiRank": 75,
    "games": [
     {
      "date": "2026-09-05",
@@ -19198,7 +19198,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 14,
-   "fpi": 19.847,
+   "fpi": 19.757,
    "fpiRank": 10,
    "games": [
     {
@@ -19360,8 +19360,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -4.593,
-   "fpiRank": 87,
+   "fpi": -4.649,
+   "fpiRank": 88,
    "games": [
     {
      "date": "2026-09-05",
@@ -19512,7 +19512,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 15,
-   "fpi": 1.566,
+   "fpi": 1.636,
    "fpiRank": 59,
    "games": [
     {
@@ -19664,8 +19664,8 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": 16,
-   "fpi": 6.534,
-   "fpiRank": 42,
+   "fpi": 6.547,
+   "fpiRank": 41,
    "games": [
     {
      "date": "2026-08-29",
@@ -19816,7 +19816,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 0.938,
+   "fpi": 0.93,
    "fpiRank": 65,
    "games": [
     {
@@ -19968,8 +19968,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 20.992,
-   "fpiRank": 8,
+   "fpi": 21.386,
+   "fpiRank": 7,
    "games": [
     {
      "date": "2026-09-03",
@@ -20130,8 +20130,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 9.375,
-   "fpiRank": 36,
+   "fpi": 9.341,
+   "fpiRank": 35,
    "games": [
     {
      "date": "2026-09-06",
@@ -20282,7 +20282,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -5.881,
+   "fpi": -5.896,
    "fpiRank": 94,
    "games": [
     {
@@ -20434,7 +20434,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 1.033,
+   "fpi": 1.03,
    "fpiRank": 64,
    "games": [
     {
@@ -20586,8 +20586,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -15.16,
-   "fpiRank": 122,
+   "fpi": -15.085,
+   "fpiRank": 121,
    "games": [
     {
      "date": "2026-09-05",
@@ -20738,8 +20738,8 @@
    "lyW": 9,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -4.522,
-   "fpiRank": 85,
+   "fpi": -4.543,
+   "fpiRank": 86,
    "games": [
     {
      "date": "2026-09-05",
@@ -20890,7 +20890,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 10.934,
+   "fpi": 10.919,
    "fpiRank": 29,
    "games": [
     {
@@ -21042,7 +21042,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -11.124,
+   "fpi": -11.121,
    "fpiRank": 107,
    "games": [
     {
@@ -21193,24 +21193,24 @@
     "home": "Army",
     "away": "Navy",
     "neutral": true,
-    "line": 1.5,
+    "line": 1.25,
     "model": 3.6
    }
   ]
  },
  "ap": {
-  "week": 14,
+  "week": 15,
   "ranks": {
    "Georgia": 1,
    "Utah": 2,
    "Notre Dame": 3,
-   "Miami": 4,
+   "Wake Forest": 4,
    "Texas": 5,
-   "Tennessee": 6,
-   "Wake Forest": 7,
-   "Texas Tech": 8,
-   "BYU": 9,
-   "Indiana": 10,
+   "Miami": 6,
+   "Tennessee": 7,
+   "Indiana": 8,
+   "Texas Tech": 9,
+   "BYU": 10,
    "Iowa": 11,
    "USC": 12,
    "Alabama": 13,
@@ -21220,12 +21220,12 @@
    "Oklahoma": 17,
    "Florida": 18,
    "Washington": 19,
-   "Ohio State": 20,
-   "Oregon": 21,
-   "Liberty": 22,
-   "Boise State": 23,
+   "Oregon": 20,
+   "Boise State": 21,
+   "Ohio State": 22,
+   "Auburn": 23,
    "Ole Miss": 24,
-   "Auburn": 25
+   "New Mexico": 25
   },
   "weeks": {
    "1": {
@@ -21605,6 +21605,33 @@
     "Boise State": 23,
     "Ole Miss": 24,
     "Auburn": 25
+   },
+   "15": {
+    "Georgia": 1,
+    "Utah": 2,
+    "Notre Dame": 3,
+    "Wake Forest": 4,
+    "Texas": 5,
+    "Miami": 6,
+    "Tennessee": 7,
+    "Indiana": 8,
+    "Texas Tech": 9,
+    "BYU": 10,
+    "Iowa": 11,
+    "USC": 12,
+    "Alabama": 13,
+    "Arizona": 14,
+    "UCLA": 15,
+    "Houston": 16,
+    "Oklahoma": 17,
+    "Florida": 18,
+    "Washington": 19,
+    "Oregon": 20,
+    "Boise State": 21,
+    "Ohio State": 22,
+    "Auburn": 23,
+    "Ole Miss": 24,
+    "New Mexico": 25
    }
   }
  },
@@ -21734,6 +21761,33 @@
     "Alabama": 13,
     "UCLA": 14,
     "Oklahoma": 15,
+    "Arizona": 16,
+    "Oregon": 17,
+    "Houston": 18,
+    "Florida": 19,
+    "Ohio State": 20,
+    "Ole Miss": 21,
+    "Washington": 22,
+    "Auburn": 23,
+    "Kentucky": 24,
+    "Wisconsin": 25
+   },
+   "15": {
+    "Georgia": 1,
+    "Utah": 2,
+    "Notre Dame": 3,
+    "Wake Forest": 4,
+    "Texas": 5,
+    "Tennessee": 6,
+    "Miami": 7,
+    "BYU": 8,
+    "Indiana": 9,
+    "Texas Tech": 10,
+    "Iowa": 11,
+    "USC": 12,
+    "Alabama": 13,
+    "Oklahoma": 14,
+    "UCLA": 15,
     "Arizona": 16,
     "Oregon": 17,
     "Houston": 18,
@@ -33406,22 +33460,48 @@
   },
   {
    "week": 15,
-   "ap": null,
+   "ap": {
+    "Georgia": 1,
+    "Utah": 2,
+    "Notre Dame": 3,
+    "Wake Forest": 4,
+    "Texas": 5,
+    "Miami": 6,
+    "Tennessee": 7,
+    "Indiana": 8,
+    "Texas Tech": 9,
+    "BYU": 10,
+    "Iowa": 11,
+    "USC": 12,
+    "Alabama": 13,
+    "Arizona": 14,
+    "UCLA": 15,
+    "Houston": 16,
+    "Oklahoma": 17,
+    "Florida": 18,
+    "Washington": 19,
+    "Oregon": 20,
+    "Boise State": 21,
+    "Ohio State": 22,
+    "Auburn": 23,
+    "Ole Miss": 24,
+    "New Mexico": 25
+   },
    "wolp": {
     "Air Force": -3.6304,
     "Akron": -21.4646,
     "Alabama": 24.051,
     "App State": -12.2281,
-    "Arizona": 15.4243,
-    "Arizona State": 3.7737,
+    "Arizona": 15.4247,
+    "Arizona State": 3.7738,
     "Arkansas": 6.3267,
     "Arkansas State": -13.5526,
     "Army": -3.7214,
     "Auburn": 14.5945,
-    "BYU": 16.9442,
-    "Ball State": -17.8994,
-    "Baylor": 11.2737,
-    "Boise State": 6.5276,
+    "BYU": 16.9443,
+    "Ball State": -17.8995,
+    "Baylor": 11.2738,
+    "Boise State": 6.527,
     "Boston College": -3.7636,
     "Bowling Green": -16.4207,
     "Buffalo": -8.214,
@@ -33430,8 +33510,8 @@
     "Charlotte": -21.29,
     "Cincinnati": 1.5187,
     "Clemson": 5.8401,
-    "Coastal Carolina": -13.9501,
-    "Colorado": 3.0005,
+    "Coastal Carolina": -13.95,
+    "Colorado": 3.0006,
     "Colorado State": -15.6759,
     "Delaware": -10.2037,
     "Duke": 10.5801,
@@ -33439,23 +33519,23 @@
     "Eastern Michigan": -16.1411,
     "Florida": 13.1651,
     "Florida Atlantic": -0.7207,
-    "Florida International": -12.4799,
+    "Florida International": -12.4798,
     "Florida State": 1.5202,
-    "Fresno State": -3.2961,
+    "Fresno State": -3.2962,
     "Georgia": 34.9012,
-    "Georgia Southern": 5.3911,
+    "Georgia Southern": 5.3912,
     "Georgia State": -9.8886,
     "Georgia Tech": -2.6312,
-    "Hawai'i": -13.6142,
-    "Houston": 11.0856,
-    "Illinois": 7.7341,
+    "Hawai'i": -13.6141,
+    "Houston": 11.0857,
+    "Illinois": 7.734,
     "Indiana": 17.1435,
-    "Iowa": 20.67,
-    "Iowa State": 5.1421,
+    "Iowa": 20.6699,
+    "Iowa State": 5.1422,
     "Jacksonville State": -3.4982,
     "James Madison": 3.5274,
-    "Kansas": 7.0465,
-    "Kansas State": -0.6692,
+    "Kansas": 7.0466,
+    "Kansas State": -0.6691,
     "Kennesaw State": -9.5076,
     "Kent State": -20.558,
     "Kentucky": 11.5126,
@@ -33465,31 +33545,31 @@
     "Louisiana Tech": -1.1766,
     "Louisville": 15.5792,
     "Marshall": -14.2727,
-    "Maryland": -0.7667,
+    "Maryland": -0.7668,
     "Massachusetts": -15.2528,
     "Memphis": -1.2005,
     "Miami": 21.8738,
     "Miami (OH)": -5.4264,
     "Michigan": 3.0613,
-    "Michigan State": -0.1067,
-    "Middle Tennessee": -12.8661,
-    "Minnesota": 0.2464,
+    "Michigan State": -0.1068,
+    "Middle Tennessee": -12.8662,
+    "Minnesota": 0.2463,
     "Mississippi State": 3.053,
     "Missouri": 15.0028,
     "Missouri State": -15.0711,
     "NC State": 0.1354,
     "Navy": -5.5699,
-    "Nebraska": 12.7281,
+    "Nebraska": 12.728,
     "Nevada": -11.8877,
     "New Mexico": 3.8285,
     "New Mexico State": -18.9344,
     "North Carolina": 8.3591,
-    "North Dakota State": -1.6825,
+    "North Dakota State": -1.6824,
     "North Texas": 0.553,
-    "Northern Illinois": -23.6892,
-    "Northwestern": 13.1013,
+    "Northern Illinois": -23.6893,
+    "Northwestern": 13.1012,
     "Notre Dame": 26.241,
-    "Ohio": -9.5501,
+    "Ohio": -9.5502,
     "Ohio State": 21.4005,
     "Oklahoma": 15.0466,
     "Oklahoma State": 10.7491,
@@ -33497,35 +33577,35 @@
     "Ole Miss": 20.3814,
     "Oregon": 18.2631,
     "Oregon State": 3.733,
-    "Penn State": 8.3168,
+    "Penn State": 8.3167,
     "Pittsburgh": -0.3108,
     "Purdue": -1.6021,
     "Rice": -15.4694,
-    "Rutgers": -3.8967,
+    "Rutgers": -3.8968,
     "SMU": 5.8838,
     "Sacramento State": -24.6981,
     "Sam Houston": -22.7264,
-    "San Diego State": -5.3428,
-    "San Jos\u00e9 State": -13.6947,
+    "San Diego State": -5.3429,
+    "San Jos\u00e9 State": -13.6946,
     "South Alabama": -10.2318,
     "South Carolina": 9.6158,
     "South Florida": -5.4631,
     "Southern Miss": -15.7634,
     "Stanford": -0.0181,
     "Syracuse": -0.1899,
-    "TCU": 6.5587,
+    "TCU": 6.5588,
     "Temple": -13.7458,
     "Tennessee": 23.0097,
     "Texas": 23.8564,
     "Texas A&M": 9.1986,
     "Texas State": 5.0713,
-    "Texas Tech": 18.3707,
-    "Toledo": -3.0506,
+    "Texas Tech": 18.3708,
+    "Toledo": -3.0507,
     "Troy": -17.0626,
     "Tulane": -11.1893,
     "Tulsa": 0.67,
     "UAB": -9.1817,
-    "UCF": 2.136,
+    "UCF": 2.1361,
     "UCLA": 10.3451,
     "UConn": -2.7546,
     "UL Monroe": -21.978,
@@ -33533,299 +33613,299 @@
     "USC": 15.4282,
     "UTEP": -26.6578,
     "UTSA": -0.2176,
-    "Utah": 21.7311,
+    "Utah": 21.7312,
     "Utah State": -4.6874,
     "Vanderbilt": 3.9157,
     "Virginia": 7.0215,
     "Virginia Tech": -2.6222,
     "Wake Forest": 24.6858,
-    "Washington": 10.0627,
-    "Washington State": -6.0189,
-    "West Virginia": 1.7822,
+    "Washington": 10.0626,
+    "Washington State": -6.019,
+    "West Virginia": 1.7823,
     "Western Kentucky": -14.4877,
     "Western Michigan": -4.6486,
-    "Wisconsin": 12.7771,
+    "Wisconsin": 12.777,
     "Wyoming": -10.6329
    },
    "fpi": {
-    "UAB": -11.642,
-    "South Alabama": -9.325,
-    "Arkansas": 2.427,
-    "Arizona State": 3.002,
-    "Arizona": 13.13,
-    "San Diego State": -6.59,
-    "California": -6.872,
-    "Colorado": 1.091,
-    "Delaware": -9.304,
-    "Jacksonville State": -5.144,
-    "South Florida": -4.859,
-    "Georgia Tech": -4.881,
-    "Georgia": 30.037,
-    "Boise State": 9.396,
-    "Iowa State": 3.425,
-    "Massachusetts": -16.458,
-    "Maryland": -1.607,
-    "Michigan State": 0.251,
-    "Ole Miss": 18.497,
+    "UAB": -11.665,
+    "South Alabama": -9.425,
+    "Arkansas": 2.412,
+    "Arizona State": 2.974,
+    "Arizona": 13.073,
+    "San Diego State": -6.259,
+    "California": -6.838,
+    "Colorado": 1.059,
+    "Delaware": -9.251,
+    "Jacksonville State": -4.085,
+    "South Florida": -4.868,
+    "Georgia Tech": -4.72,
+    "Georgia": 30.756,
+    "Boise State": 9.017,
+    "Iowa State": 3.407,
+    "Massachusetts": -16.449,
+    "Maryland": -1.634,
+    "Michigan State": 0.22,
+    "Ole Miss": 18.481,
     "Duke": 10.627,
-    "Wake Forest": 20.992,
-    "Rutgers": -5.133,
-    "New Mexico": 6.544,
-    "Bowling Green": -18.205,
-    "Miami (OH)": -8.034,
-    "Oklahoma State": 11.246,
-    "Oregon State": 3.644,
-    "Temple": -11.857,
-    "Pittsburgh": 2.456,
-    "Vanderbilt": 1.566,
-    "Rice": -15.1,
-    "Houston": 11.431,
-    "Utah": 19.847,
-    "James Madison": 4.961,
-    "Washington State": -5.881,
-    "Wisconsin": 10.934,
-    "Marshall": -15.113,
-    "West Virginia": 1.033,
-    "Louisiana": -3.319,
-    "Coastal Carolina": -14.74,
-    "Texas State": 3.611,
-    "Utah State": -4.593,
-    "Alabama": 22.7,
-    "Kennesaw State": -10.201,
-    "Army": -2.941,
-    "Air Force": -1.133,
-    "App State": -11.489,
-    "Arkansas State": -12.441,
-    "Ball State": -21.051,
-    "Buffalo": -10.487,
-    "UCF": 2.655,
-    "Cincinnati": 1.495,
-    "Florida Atlantic": -4.589,
-    "Florida International": -13.309,
-    "Georgia State": -9.066,
-    "Kent State": -24.459,
-    "Liberty": 4.445,
-    "Louisiana Tech": -0.143,
-    "Middle Tennessee": -14.265,
-    "Charlotte": -20.546,
-    "UL Monroe": -23.476,
-    "UNLV": -3.259,
-    "Nevada": -9.232,
-    "Northern Illinois": -20.906,
-    "Purdue": -1.118,
-    "Sam Houston": -22.279,
-    "Southern Miss": -14.777,
-    "South Carolina": 9.161,
-    "Missouri State": -16.42,
-    "TCU": 6.292,
-    "Tennessee": 18.946,
-    "UTSA": -1.449,
-    "Toledo": -3.123,
-    "Troy": -15.007,
-    "Tulane": -9.269,
-    "San Jos\u00e9 State": -12.714,
-    "Western Michigan": -4.522,
-    "USC": 15.98,
-    "Colorado State": -15.411,
-    "UConn": -3.765,
-    "Hawai'i": -11.66,
-    "Northwestern": 12.22,
-    "Indiana": 21.092,
-    "Notre Dame": 28.068,
-    "Louisville": 15.145,
-    "Western Kentucky": -15.16,
-    "LSU": 20.658,
-    "East Carolina": -6.366,
-    "Nebraska": 13.663,
-    "New Mexico State": -17.17,
-    "Syracuse": -0.114,
-    "Ohio State": 24.635,
-    "Kentucky": 9.679,
-    "Ohio": -9.792,
-    "Oklahoma": 14.917,
-    "Penn State": 11.244,
-    "Florida State": 4.231,
-    "Florida": 13.317,
-    "Clemson": 5.9,
-    "North Texas": 1.425,
-    "Texas": 25.147,
-    "BYU": 16.709,
-    "Virginia Tech": 0.938,
-    "Fresno State": -1.635,
-    "Georgia Southern": 2.474,
-    "Old Dominion": -16.006,
-    "Akron": -22.841,
-    "Central Michigan": -13.219,
-    "Eastern Michigan": -17.888,
-    "Iowa": 17.294,
-    "Michigan": 6.129,
-    "Kansas State": 0.818,
-    "Miami": 24.375,
+    "Wake Forest": 21.386,
+    "Rutgers": -5.155,
+    "New Mexico": 6.135,
+    "Bowling Green": -18.154,
+    "Miami (OH)": -8.014,
+    "Oklahoma State": 11.209,
+    "Oregon State": 3.534,
+    "Temple": -11.885,
+    "Pittsburgh": 2.419,
+    "Vanderbilt": 1.636,
+    "Rice": -15.132,
+    "Houston": 11.452,
+    "Utah": 19.757,
+    "James Madison": 5.03,
+    "Washington State": -5.896,
+    "Wisconsin": 10.919,
+    "Marshall": -15,
+    "West Virginia": 1.03,
+    "Louisiana": -3.438,
+    "Coastal Carolina": -14.694,
+    "Texas State": 3.515,
+    "Utah State": -4.649,
+    "Alabama": 22.719,
+    "Kennesaw State": -10.153,
+    "Army": -3.054,
+    "Air Force": -1.124,
+    "App State": -11.385,
+    "Arkansas State": -12.539,
+    "Ball State": -21.106,
+    "Buffalo": -10.345,
+    "UCF": 2.637,
+    "Cincinnati": 1.483,
+    "Florida Atlantic": -4.625,
+    "Florida International": -13.285,
+    "Georgia State": -8.955,
+    "Kent State": -24.445,
+    "Liberty": 3.606,
+    "Louisiana Tech": -1.406,
+    "Middle Tennessee": -14.232,
+    "Charlotte": -20.563,
+    "UL Monroe": -23.565,
+    "UNLV": -3.253,
+    "Nevada": -9.177,
+    "Northern Illinois": -20.861,
+    "Purdue": -1.102,
+    "Sam Houston": -22.244,
+    "Southern Miss": -14.875,
+    "South Carolina": 9.186,
+    "Missouri State": -16.376,
+    "TCU": 6.263,
+    "Tennessee": 18.901,
+    "UTSA": -1.366,
+    "Toledo": -3.266,
+    "Troy": -15.049,
+    "Tulane": -9.312,
+    "San Jos\u00e9 State": -12.705,
+    "Western Michigan": -4.543,
+    "USC": 15.925,
+    "Colorado State": -15.479,
+    "UConn": -3.782,
+    "Hawai'i": -11.638,
+    "Northwestern": 12.207,
+    "Indiana": 21.009,
+    "Notre Dame": 28.007,
+    "Louisville": 15.17,
+    "Western Kentucky": -15.085,
+    "LSU": 20.517,
+    "East Carolina": -6.386,
+    "Nebraska": 13.556,
+    "New Mexico State": -17.173,
+    "Syracuse": -0.115,
+    "Ohio State": 24.534,
+    "Kentucky": 9.642,
+    "Ohio": -9.732,
+    "Oklahoma": 14.868,
+    "Penn State": 11.247,
+    "Florida State": 4.209,
+    "Florida": 13.298,
+    "Clemson": 5.917,
+    "North Texas": 1.214,
+    "Texas": 24.383,
+    "BYU": 16.661,
+    "Virginia Tech": 0.93,
+    "Fresno State": -1.677,
+    "Georgia Southern": 3.816,
+    "Old Dominion": -15.996,
+    "Akron": -22.808,
+    "Central Michigan": -13.273,
+    "Eastern Michigan": -17.878,
+    "Iowa": 17.264,
+    "Michigan": 6.114,
+    "Kansas State": 0.803,
+    "Miami": 23.989,
     "Minnesota": 0.033,
-    "Oregon": 19.825,
-    "SMU": 7.357,
-    "Texas Tech": 17.679,
-    "Missouri": 12.389,
-    "NC State": -0.242,
-    "North Carolina": 8.396,
-    "Tulsa": -0.051,
-    "Texas A&M": 10.463,
-    "Memphis": 1.085,
-    "Virginia": 6.534,
-    "Washington": 9.375,
-    "Mississippi State": 3.17,
-    "Illinois": 5.93,
-    "Kansas": 6.944,
-    "North Dakota State": -0.609,
-    "Auburn": 11.564,
-    "UTEP": -26.728,
-    "Wyoming": -11.124,
-    "Stanford": -5.087,
-    "Baylor": 10.37,
-    "Boston College": -4.856,
-    "Navy": -4.297,
-    "Sacramento State": -28.239,
-    "UCLA": 10.012
+    "Oregon": 19.754,
+    "SMU": 7.351,
+    "Texas Tech": 17.724,
+    "Missouri": 12.346,
+    "NC State": -0.204,
+    "North Carolina": 8.4,
+    "Tulsa": -0.077,
+    "Texas A&M": 10.4,
+    "Memphis": 1.031,
+    "Virginia": 6.547,
+    "Washington": 9.341,
+    "Mississippi State": 3.125,
+    "Illinois": 5.91,
+    "Kansas": 6.901,
+    "North Dakota State": -0.021,
+    "Auburn": 11.594,
+    "UTEP": -26.718,
+    "Wyoming": -11.121,
+    "Stanford": -5.072,
+    "Baylor": 10.256,
+    "Boston College": -4.882,
+    "Navy": -4.322,
+    "Sacramento State": -28.186,
+    "UCLA": 10.045
    },
    "sp": {
-    "Georgia": 35.7,
-    "Miami": 26.4,
-    "Wake Forest": 25.7,
-    "Notre Dame": 25.6,
-    "Texas": 25.3,
-    "Ohio State": 24.7,
-    "Utah": 24.4,
+    "Georgia": 36,
+    "Wake Forest": 25.4,
+    "Notre Dame": 25.4,
+    "Ohio State": 25.1,
+    "Miami": 24.7,
+    "Utah": 23.8,
+    "Alabama": 23.8,
     "Tennessee": 23.7,
-    "Alabama": 23.6,
-    "Indiana": 22.2,
-    "Texas Tech": 22.1,
-    "BYU": 20.2,
-    "Iowa": 20.1,
-    "Liberty": 19.7,
-    "LSU": 19.7,
-    "Oregon": 19,
-    "Arizona": 17.6,
+    "Texas": 23,
+    "Indiana": 22.9,
+    "Texas Tech": 21.1,
+    "BYU": 20.5,
+    "Iowa": 20.3,
+    "LSU": 20,
+    "Oregon": 19.3,
+    "Liberty": 18.6,
+    "Arizona": 17.8,
+    "USC": 17.7,
     "Ole Miss": 17.6,
-    "USC": 17.4,
-    "UCLA": 17.3,
-    "Louisville": 16.7,
-    "New Mexico": 15,
-    "Boise State": 14.4,
+    "Louisville": 17.2,
+    "UCLA": 15.5,
+    "Boise State": 14.7,
+    "New Mexico": 14.5,
+    "Oklahoma State": 14.1,
+    "James Madison": 14.1,
     "Wisconsin": 13.9,
-    "James Madison": 13.8,
-    "Oklahoma State": 13.8,
-    "Houston": 13.1,
-    "Nebraska": 12.8,
-    "North Dakota State": 11.2,
+    "Houston": 13.2,
+    "Nebraska": 12.9,
     "Penn State": 11.1,
-    "Auburn": 10.5,
+    "Auburn": 10.6,
     "Northwestern": 10.5,
-    "Missouri": 10.4,
-    "Washington": 10,
+    "North Dakota State": 10.3,
+    "Missouri": 10.3,
+    "Washington": 10.1,
     "Oklahoma": 10,
-    "Florida": 9.9,
+    "Florida": 10,
+    "Georgia Southern": 9.7,
+    "Virginia": 8.8,
+    "Memphis": 8.8,
     "Baylor": 8.7,
-    "Virginia": 8.5,
-    "Memphis": 8.5,
     "South Carolina": 8.5,
-    "Georgia Southern": 7.8,
-    "SMU": 7.3,
-    "Oregon State": 7.3,
-    "Texas State": 7.2,
-    "Kentucky": 6.7,
-    "Duke": 6.5,
-    "Toledo": 6.2,
-    "Louisiana": 6.1,
-    "Jacksonville State": 5.1,
-    "Texas A&M": 4.3,
-    "Tulsa": 4.2,
-    "UTSA": 3.9,
-    "Louisiana Tech": 3.8,
+    "SMU": 7.7,
+    "Texas State": 7.5,
+    "Oregon State": 7.4,
+    "Kentucky": 6.8,
+    "Duke": 6.6,
+    "Louisiana": 6.2,
+    "Jacksonville State": 5.5,
+    "Toledo": 4.7,
+    "Tulsa": 4.1,
+    "Texas A&M": 4.1,
     "Illinois": 3.7,
+    "Pittsburgh": 3.6,
+    "North Carolina": 3.5,
     "Florida Atlantic": 3.5,
     "Air Force": 3.4,
-    "North Carolina": 3.4,
-    "Pittsburgh": 3.3,
-    "Kansas": 3.1,
-    "Clemson": 2.5,
-    "Western Michigan": 2.4,
-    "Michigan": 2.3,
-    "TCU": 2.2,
-    "Mississippi State": 2.2,
-    "Kansas State": 2.1,
-    "North Texas": 2,
-    "Florida State": 2,
-    "South Florida": 1.4,
-    "Fresno State": 1.1,
+    "Kansas": 3.2,
+    "UTSA": 3.1,
+    "North Texas": 3,
+    "Western Michigan": 2.7,
+    "Clemson": 2.6,
+    "Kansas State": 2.4,
+    "Michigan": 2.4,
+    "TCU": 2.3,
+    "Mississippi State": 2.3,
+    "Florida State": 2.2,
+    "South Florida": 1.2,
+    "Louisiana Tech": 1.1,
+    "Fresno State": 0.9,
     "UNLV": 0.6,
-    "UCF": 0.4,
-    "UConn": 0.1,
+    "UCF": 0.5,
     "Arizona State": -0.3,
     "Virginia Tech": -0.4,
-    "Iowa State": -0.8,
-    "Army": -1.5,
-    "Ohio": -1.8,
-    "Miami (OH)": -2,
-    "Cincinnati": -2.1,
-    "Navy": -2.5,
-    "NC State": -2.6,
-    "Minnesota": -2.8,
+    "UConn": -0.4,
+    "Iowa State": -1,
+    "Ohio": -1.6,
+    "Miami (OH)": -1.8,
+    "Army": -1.8,
+    "Cincinnati": -2.2,
+    "NC State": -2.4,
+    "Navy": -2.4,
+    "Colorado": -2.7,
     "Maryland": -2.9,
-    "Colorado": -3,
     "Vanderbilt": -3,
+    "Minnesota": -3,
     "Nevada": -3.7,
     "Wyoming": -4.1,
-    "Michigan State": -4.4,
-    "San Diego State": -4.8,
-    "East Carolina": -4.8,
-    "App State": -4.9,
-    "UAB": -5.1,
-    "West Virginia": -5.4,
+    "Michigan State": -4.6,
+    "East Carolina": -4.7,
+    "App State": -4.8,
+    "UAB": -5.2,
+    "San Diego State": -5.5,
     "Buffalo": -5.7,
-    "Arkansas": -5.8,
-    "Kennesaw State": -6.1,
+    "West Virginia": -5.9,
+    "Kennesaw State": -5.9,
+    "Arkansas": -6,
+    "Stanford": -7.1,
     "Utah State": -7.1,
-    "Stanford": -7.2,
-    "Syracuse": -7.3,
-    "Delaware": -7.7,
-    "Georgia State": -8.1,
-    "Purdue": -8.2,
-    "South Alabama": -8.7,
-    "Tulane": -8.9,
-    "Arkansas State": -9.1,
-    "Middle Tennessee": -9.3,
+    "Syracuse": -7.2,
+    "Delaware": -7.6,
+    "Georgia State": -8.4,
+    "Purdue": -8.5,
+    "South Alabama": -9,
+    "Arkansas State": -9,
+    "Tulane": -9.1,
+    "Middle Tennessee": -9.4,
+    "Florida International": -9.8,
+    "Marshall": -9.8,
     "Massachusetts": -9.9,
-    "Marshall": -9.9,
-    "Florida International": -9.9,
-    "Coastal Carolina": -10.4,
-    "Temple": -10.5,
-    "Rutgers": -11,
+    "Coastal Carolina": -10.5,
+    "Temple": -10.7,
     "Hawai'i": -11.3,
-    "Georgia Tech": -11.4,
+    "Rutgers": -11.3,
+    "Georgia Tech": -11.3,
     "Boston College": -11.5,
     "Central Michigan": -12.2,
-    "Washington State": -12.7,
-    "San Jos\u00e9 State": -13,
-    "California": -13.8,
-    "Colorado State": -14.3,
+    "Washington State": -13,
+    "San Jos\u00e9 State": -13.3,
+    "California": -13.9,
+    "Colorado State": -14.6,
     "Western Kentucky": -14.6,
-    "Missouri State": -15.2,
-    "Southern Miss": -15.4,
-    "Rice": -16.7,
-    "Eastern Michigan": -17.1,
-    "Old Dominion": -17.2,
-    "Troy": -17.7,
-    "Bowling Green": -17.8,
-    "New Mexico State": -18.5,
+    "Missouri State": -15.4,
+    "Southern Miss": -15.6,
+    "Rice": -16.8,
+    "Old Dominion": -17.1,
+    "Eastern Michigan": -17.3,
+    "Troy": -17.9,
+    "Bowling Green": -17.9,
+    "New Mexico State": -18.6,
     "Ball State": -21.6,
     "Sam Houston": -22.8,
-    "Kent State": -23.1,
-    "UL Monroe": -23.6,
-    "Charlotte": -24.4,
-    "Akron": -24.8,
-    "Sacramento State": -26.2,
-    "Northern Illinois": -27.2,
-    "UTEP": -29.4
+    "Kent State": -23.2,
+    "UL Monroe": -23.7,
+    "Akron": -24.7,
+    "Charlotte": -24.8,
+    "Sacramento State": -26.4,
+    "Northern Illinois": -27.4,
+    "UTEP": -29.6
    },
    "games": [
     {
@@ -33834,7 +33914,7 @@
      "neutral": true,
      "start": "2026-12-12T20:00:00.000Z",
      "model": 3.6,
-     "line": 1.5,
+     "line": 1.25,
      "id": 401862844,
      "hp": null,
      "ap": null
@@ -33845,7 +33925,7 @@
  "postseason": [],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-06T06:07:48.976568+00:00",
+  "updatedAt": "2026-12-06T19:34:43.413062+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6304,
@@ -34384,7 +34464,7 @@
     "upcoming": []
    },
    "Arizona": {
-    "powerRating": 15.4243,
+    "powerRating": 15.4247,
     "powerRank": 19,
     "resumeScore": 0.3203,
     "resumeRank": 27,
@@ -34518,7 +34598,7 @@
     "upcoming": []
    },
    "Arizona State": {
-    "powerRating": 3.7737,
+    "powerRating": 3.7738,
     "powerRank": 51,
     "resumeScore": 0.172,
     "resumeRank": 49,
@@ -35188,7 +35268,7 @@
     "upcoming": []
    },
    "BYU": {
-    "powerRating": 16.9442,
+    "powerRating": 16.9443,
     "powerRank": 16,
     "resumeScore": 0.5079,
     "resumeRank": 8,
@@ -35322,7 +35402,7 @@
     "upcoming": []
    },
    "Ball State": {
-    "powerRating": -17.8994,
+    "powerRating": -17.8995,
     "powerRank": 129,
     "resumeScore": -0.1775,
     "resumeRank": 127,
@@ -35456,7 +35536,7 @@
     "upcoming": []
    },
    "Baylor": {
-    "powerRating": 11.2737,
+    "powerRating": 11.2738,
     "powerRank": 28,
     "resumeScore": 0.2081,
     "resumeRank": 37,
@@ -35590,7 +35670,7 @@
     "upcoming": []
    },
    "Boise State": {
-    "powerRating": 6.5276,
+    "powerRating": 6.527,
     "powerRank": 42,
     "resumeScore": 0.2933,
     "resumeRank": 30,
@@ -35710,14 +35790,14 @@
      2.82,
      5.0,
      5.4,
-     8.46,
+     8.45,
      8.93,
      8.1,
      8.16,
      9.48,
      8.87,
      9.4,
-     8.85,
+     8.84,
      6.59,
      6.86,
      6.53
@@ -36808,7 +36888,7 @@
     "upcoming": []
    },
    "Coastal Carolina": {
-    "powerRating": -13.9501,
+    "powerRating": -13.95,
     "powerRank": 117,
     "resumeScore": -0.1123,
     "resumeRank": 116,
@@ -36942,7 +37022,7 @@
     "upcoming": []
    },
    "Colorado": {
-    "powerRating": 3.0005,
+    "powerRating": 3.0006,
     "powerRank": 56,
     "resumeScore": 0.1339,
     "resumeRank": 52,
@@ -37052,7 +37132,7 @@
     "trend": [
      3.23,
      3.45,
-     5.58,
+     5.59,
      1.91,
      2.1,
      0.79,
@@ -38014,7 +38094,7 @@
     "upcoming": []
    },
    "Florida International": {
-    "powerRating": -12.4799,
+    "powerRating": -12.4798,
     "powerRank": 111,
     "resumeScore": -0.0943,
     "resumeRank": 112,
@@ -38282,7 +38362,7 @@
     "upcoming": []
    },
    "Fresno State": {
-    "powerRating": -3.2961,
+    "powerRating": -3.2962,
     "powerRank": 82,
     "resumeScore": 0.0442,
     "resumeRank": 86,
@@ -38562,7 +38642,7 @@
     "upcoming": []
    },
    "Georgia Southern": {
-    "powerRating": 5.3911,
+    "powerRating": 5.3912,
     "powerRank": 46,
     "resumeScore": 0.1138,
     "resumeRank": 59,
@@ -38972,7 +39052,7 @@
     "upcoming": []
    },
    "Hawai'i": {
-    "powerRating": -13.6142,
+    "powerRating": -13.6141,
     "powerRank": 114,
     "resumeScore": -0.1573,
     "resumeRank": 124,
@@ -39110,7 +39190,7 @@
     "upcoming": []
    },
    "Houston": {
-    "powerRating": 11.0856,
+    "powerRating": 11.0857,
     "powerRank": 29,
     "resumeScore": 0.4075,
     "resumeRank": 18,
@@ -39244,7 +39324,7 @@
     "upcoming": []
    },
    "Illinois": {
-    "powerRating": 7.7341,
+    "powerRating": 7.734,
     "powerRank": 38,
     "resumeScore": 0.2087,
     "resumeRank": 36,
@@ -39520,7 +39600,7 @@
     "upcoming": []
    },
    "Iowa": {
-    "powerRating": 20.67,
+    "powerRating": 20.6699,
     "powerRank": 10,
     "resumeScore": 0.4903,
     "resumeRank": 11,
@@ -39654,7 +39734,7 @@
     "upcoming": []
    },
    "Iowa State": {
-    "powerRating": 5.1421,
+    "powerRating": 5.1422,
     "powerRank": 47,
     "resumeScore": 0.1552,
     "resumeRank": 50,
@@ -40064,7 +40144,7 @@
     "upcoming": []
    },
    "Kansas": {
-    "powerRating": 7.0465,
+    "powerRating": 7.0466,
     "powerRank": 39,
     "resumeScore": 0.0529,
     "resumeRank": 81,
@@ -40198,7 +40278,7 @@
     "upcoming": []
    },
    "Kansas State": {
-    "powerRating": -0.6692,
+    "powerRating": -0.6691,
     "powerRank": 71,
     "resumeScore": 0.0244,
     "resumeRank": 90,
@@ -41554,7 +41634,7 @@
     "upcoming": []
    },
    "Maryland": {
-    "powerRating": -0.7667,
+    "powerRating": -0.7668,
     "powerRank": 73,
     "resumeScore": 0.0521,
     "resumeRank": 83,
@@ -42366,7 +42446,7 @@
     "upcoming": []
    },
    "Michigan State": {
-    "powerRating": -0.1067,
+    "powerRating": -0.1068,
     "powerRank": 67,
     "resumeScore": 0.0638,
     "resumeRank": 78,
@@ -42504,7 +42584,7 @@
     "upcoming": []
    },
    "Middle Tennessee": {
-    "powerRating": -12.8661,
+    "powerRating": -12.8662,
     "powerRank": 112,
     "resumeScore": -0.0227,
     "resumeRank": 103,
@@ -42638,7 +42718,7 @@
     "upcoming": []
    },
    "Minnesota": {
-    "powerRating": 0.2464,
+    "powerRating": 0.2463,
     "powerRank": 64,
     "resumeScore": 0.1906,
     "resumeRank": 42,
@@ -43442,7 +43522,7 @@
     ]
    },
    "Nebraska": {
-    "powerRating": 12.7281,
+    "powerRating": 12.728,
     "powerRank": 26,
     "resumeScore": 0.1855,
     "resumeRank": 43,
@@ -44120,7 +44200,7 @@
     "upcoming": []
    },
    "North Dakota State": {
-    "powerRating": -1.6825,
+    "powerRating": -1.6824,
     "powerRank": 77,
     "resumeScore": 0.1054,
     "resumeRank": 62,
@@ -44404,7 +44484,7 @@
     "upcoming": []
    },
    "Northern Illinois": {
-    "powerRating": -23.6892,
+    "powerRating": -23.6893,
     "powerRank": 136,
     "resumeScore": -0.3696,
     "resumeRank": 138,
@@ -44538,7 +44618,7 @@
     "upcoming": []
    },
    "Northwestern": {
-    "powerRating": 13.1013,
+    "powerRating": 13.1012,
     "powerRank": 24,
     "resumeScore": 0.2216,
     "resumeRank": 34,
@@ -44810,7 +44890,7 @@
     "upcoming": []
    },
    "Ohio": {
-    "powerRating": -9.5501,
+    "powerRating": -9.5502,
     "powerRank": 101,
     "resumeScore": 0.0056,
     "resumeRank": 96,
@@ -45060,7 +45140,7 @@
      30.92,
      28.87,
      29.0,
-     28.84,
+     28.83,
      31.11,
      30.59,
      29.27,
@@ -45890,7 +45970,7 @@
     "upcoming": []
    },
    "Penn State": {
-    "powerRating": 8.3168,
+    "powerRating": 8.3167,
     "powerRank": 37,
     "resumeScore": 0.1929,
     "resumeRank": 41,
@@ -46430,7 +46510,7 @@
     "upcoming": []
    },
    "Rutgers": {
-    "powerRating": -3.8967,
+    "powerRating": -3.8968,
     "powerRank": 87,
     "resumeScore": -0.0145,
     "resumeRank": 101,
@@ -46966,7 +47046,7 @@
     "upcoming": []
    },
    "San Diego State": {
-    "powerRating": -5.3428,
+    "powerRating": -5.3429,
     "powerRank": 91,
     "resumeScore": 0.0913,
     "resumeRank": 69,
@@ -47108,7 +47188,7 @@
     "upcoming": []
    },
    "San Jos\u00e9 State": {
-    "powerRating": -13.6947,
+    "powerRating": -13.6946,
     "powerRank": 115,
     "resumeScore": -0.1271,
     "resumeRank": 120,
@@ -47235,7 +47315,7 @@
      -14.27,
      -13.07,
      -13.45,
-     -14.34,
+     -14.33,
      -14.15,
      -13.7,
      -13.69
@@ -48054,7 +48134,7 @@
     "upcoming": []
    },
    "TCU": {
-    "powerRating": 6.5587,
+    "powerRating": 6.5588,
     "powerRank": 41,
     "resumeScore": 0.1295,
     "resumeRank": 54,
@@ -48870,7 +48950,7 @@
     "upcoming": []
    },
    "Texas Tech": {
-    "powerRating": 18.3707,
+    "powerRating": 18.3708,
     "powerRank": 13,
     "resumeScore": 0.539,
     "resumeRank": 6,
@@ -49012,7 +49092,7 @@
     "upcoming": []
    },
    "Toledo": {
-    "powerRating": -3.0506,
+    "powerRating": -3.0507,
     "powerRank": 81,
     "resumeScore": 0.1025,
     "resumeRank": 64,
@@ -49694,7 +49774,7 @@
     "upcoming": []
    },
    "UCF": {
-    "powerRating": 2.136,
+    "powerRating": 2.1361,
     "powerRank": 58,
     "resumeScore": 0.2063,
     "resumeRank": 38,
@@ -50794,7 +50874,7 @@
     "upcoming": []
    },
    "Utah": {
-    "powerRating": 21.7311,
+    "powerRating": 21.7312,
     "powerRank": 8,
     "resumeScore": 0.7245,
     "resumeRank": 1,
@@ -51614,7 +51694,7 @@
     "upcoming": []
    },
    "Washington": {
-    "powerRating": 10.0627,
+    "powerRating": 10.0626,
     "powerRank": 33,
     "resumeScore": 0.324,
     "resumeRank": 24,
@@ -51748,7 +51828,7 @@
     "upcoming": []
    },
    "Washington State": {
-    "powerRating": -6.0189,
+    "powerRating": -6.019,
     "powerRank": 96,
     "resumeScore": -0.0983,
     "resumeRank": 113,
@@ -51882,7 +51962,7 @@
     "upcoming": []
    },
    "West Virginia": {
-    "powerRating": 1.7822,
+    "powerRating": 1.7823,
     "powerRank": 59,
     "resumeScore": 0.1214,
     "resumeRank": 57,
@@ -52003,7 +52083,7 @@
      4.82,
      1.75,
      1.91,
-     1.79,
+     1.8,
      1.78
     ],
     "proj": {
@@ -52284,7 +52364,7 @@
     "upcoming": []
    },
    "Wisconsin": {
-    "powerRating": 12.7771,
+    "powerRating": 12.777,
     "powerRank": 25,
     "resumeScore": 0.2772,
     "resumeRank": 32,
