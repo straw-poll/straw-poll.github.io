@@ -203,6 +203,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .po-col h3{position:absolute;top:-24px;margin:0;font:700 12px/1 var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 .po-g{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px 0;position:relative}
 .po-col:not(.last) .po-g::after{content:"";position:absolute;right:-14px;top:50%;width:13px;border-top:1px solid var(--line)}
+.po-mx{display:block;margin:2px 10px 4px auto;background:none;border:0;padding:2px 0;color:var(--gold);font:600 12px var(--body);cursor:pointer}
 .po-g .gl{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);padding:3px 10px 2px}
 .po-t{display:grid;grid-template-columns:1.4em 22px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;background:none;border:0;color:var(--ink);padding:6px 10px;text-align:left;cursor:pointer;font:inherit}
 .po-t:hover:not(:disabled){background:var(--panel2)} .po-t:disabled{cursor:default}
@@ -2054,7 +2055,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const game = (id, label) => { const [a,b]=poTeams(F,id), h=id[0]==='f', w=P[id], p = a&&b ? poP(a,b,h) : null;
       const row = (x, px) => !x ? `<div class="po-t tbd"><span class="sd"></span><span></span><b>${id[0]==='f' ? 'TBD' : 'Winner of the earlier game'}</b><span></span></div>`
         : `<button class="po-t${w ? (w===x?' win':' lose') : ''}" type="button" data-pg="${id}" data-pa="${esc(x)}"${a&&b?'':' disabled'} aria-pressed="${w===x}">${'<span class="sd">'+seed(x)+'</span>'}${logo(x)}<b>${esc(nm(x))}</b><span class="p">${px==null?'':poPct(px)}</span></button>`;
-      return `<div class="po-g"><div class="gl"><span>${label}</span><span>${a&&b ? 'Wolp+: '+esc(poSpread(a,b,h)) : ''}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}</div>`; };
+      return `<div class="po-g"><div class="gl"><span>${label}</span><span>${a&&b ? 'Wolp+: '+esc(poSpread(a,b,h)) : ''}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}${a&&b ? `<button type="button" class="po-mx" data-pomx="${id}" aria-label="Matchup: ${esc(nm(a))} vs ${esc(nm(b))}">Matchup ›</button>` : ''}</div>`; };
     const O=S.po.odds, list=F.field.filter(Boolean).sort((a,b)=>O[b].w-O[a].w || seed(a)-seed(b));
     const hc = v => `<td class="h" style="--v:${v.toFixed(3)}"><span>${poPct(v)}</span></td>`, ch=P.c;
     const keepX = $('poScroll') ? $('poScroll').scrollLeft : 0;   // a tap redraws the bracket: stay on the round you were on
@@ -2178,6 +2179,14 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(b && b.dataset.po==='scnreset'){ Object.assign(S.poScn, {champ:{}, order:null}); renderPlayoffs(); return; }
     if(b && b.dataset.po==='all'){ S.poScn.all = !S.poScn.all; renderPlayoffs(); return; }
     if(b && b.dataset.po==='save'){ saveBracket(); return; }
+    const mx=e.target.closest('[data-pomx]');
+    if(mx){   // the matchup card: the real playoff game once it's on CFBD's schedule, else this bracket game on Wolp+ numbers
+      const F2 = (()=>{ let f=poField(); if(f && S.cfpFieldRow) f=Object.assign({}, f, {field:S.cfpFieldRow.seeds.slice()}); return f; })();
+      const id=mx.dataset.pomx, [a,b2]=poTeams(F2,id), first=id[0]==='f';
+      const real=(S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b2) || (g.home===b2 && g.away===a)));
+      const round = {f:'CFP first round', q:'CFP quarterfinal', s:'CFP semifinal', c:'CFP national championship'}[id[0]];
+      const g = real || {id:'po-'+id, home:a, away:b2, neutral:!first, model: Math.round(poMargin(a, b2, first)*10)/10, name: first ? round : round + ', if it happens'};
+      S.gmap[g.id] = g; openGame(g.id); return; }
     if(b && b.dataset.po==='reset'){ S.po.pick={}; renderPlayoffs(); }
     if(b && b.dataset.po==='fav'){ S.po.pick={}; PO_IDS.forEach(id=>{ const [x,y]=poTeams(F,id); S.po.pick[id] = x&&y ? (poP(x,y,id[0]==='f')>=0.5 ? x : y) : (x||y); }); renderPlayoffs(); }
     const c=e.target.closest('[data-pcol]'); if(c){ const col=$('poMain').querySelectorAll('.po-col')[+c.dataset.pcol]; $('poScroll').scrollTo({left: col.offsetLeft-4, behavior:'smooth'}); }
@@ -3588,7 +3597,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const A=g.away, H=g.home, ta=S.teams[A]||{}, th=S.teams[H]||{}, ranks=pubMap();
     const sc=gameScore(g), done=sc.state==='final', live=sc.state==='live';
     $('gTitle').innerHTML = `${logo(A)}${esc(nm(A))} <span class="gat">${g.neutral?'vs':'at'}</span> ${logo(H)}${esc(nm(H))}`;
-    $('gSub').textContent = (done ? `Final: ${nm(A)} ${sc.ap}, ${nm(H)} ${sc.hp}` : live ? `Live · ${sc.detail} · ${sc.ap}-${sc.hp}` : kick(g.start)) + (g.neutral ? ' · neutral site' : '');
+    $('gSub').textContent = [g.name, done ? `Final: ${nm(A)} ${sc.ap}, ${nm(H)} ${sc.hp}` : live ? `Live · ${sc.detail} · ${sc.ap}-${sc.hp}` : g.start && g.name ? etTime(new Date(g.start)) : kick(g.start), g.neutral ? 'neutral site' : ''].filter(Boolean).join(' · ');   // bowls / playoff games show their name
     // win chances (home margin m: positive = home favored)
     const bar = (m, label) => { const ph = m>0 ? winPct(m) : 100-winPct(m), pa = 100-ph;
       return `<div class="wlab"><span><b>${pa}%</b> ${esc(nm(A))}</span><span>${label}</span><span>${esc(nm(H))} <b>${ph}%</b></span></div>
