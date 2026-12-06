@@ -203,6 +203,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .po-col h3{position:absolute;top:-24px;margin:0;font:700 12px/1 var(--body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 .po-g{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px 0;position:relative}
 .po-col:not(.last) .po-g::after{content:"";position:absolute;right:-14px;top:50%;width:13px;border-top:1px solid var(--line)}
+body.postmode .hero .side-col{display:none} body.postmode .hero{grid-template-columns:1fr}   /* postseason: no Fraud Watch / Under the Radar (owner, 2026-12-06) */
 .po-views{margin:0 0 14px} .hpo-g{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--line2);font-size:14px} .hpo-g:first-child{border-top:0} .hpo-g .sd{color:var(--muted);font:700 13px/1.9 var(--cond)} .hpo-ts{display:flex;flex-direction:column;gap:2px;min-width:0} .hpo-t{display:flex;align-items:center;gap:7px;min-width:0} .hpo-t .lg{width:20px;height:20px;flex:none;display:block;margin:0} .hpo-t b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .hpo-st{margin:10px 0 0;font-size:13.5px}
 .po-mx{display:block;margin:2px 10px 4px auto;background:none;border:0;padding:2px 0;color:var(--gold);font:600 12px var(--body);cursor:pointer}
 .po-g .gl{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);padding:3px 10px 2px}
@@ -1650,26 +1651,68 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       : ['hBanner','hJump','hChamp','.hero','hCfpWrap','hBowlWrap','hPoWrap','hUpsWrap','hVsWrap','hBigWrap'];
     ids.map(k=>k[0]==='.' ? v.querySelector(k) : $(k)).filter(Boolean).forEach(el=>v.appendChild(el));
   }
-  // Home playoff card: the first round (real dates once scheduled), the four byes, and the Bracket Challenge status
+  // Home playoff card (#48, owner 2026-12-06: "home page should show full bracket"): the whole real bracket, read-only.
+  // Each slot holds the real teams so far (winners move on as results come in), with the date or final score, Wolp+ win
+  // chance and a Matchup button; then the Bracket Challenge status.
+  S.hpoPick = {}; S.hpoT = {};
+  function homePoField(){ const FR=S.cfpFieldRow, F=poField(); return FR ? FR.seeds : F ? F.field : null; }
   function renderHomePo(){
     const on = postMode(); $('hPoWrap').hidden = !on; if(!on) return;
-    let F = poField(); if(!F && !S.cfpFieldRow){ $('hPoWrap').hidden = true; return; }
-    const seeds = S.cfpFieldRow ? S.cfpFieldRow.seeds : F.field, sd = n => seeds[n-1];
-    const real = (a,b) => (S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b) || (g.home===b && g.away===a)));
-    const tm = n => `<span class="hpo-t">${sd(n) ? `${logo(sd(n))}<b>${esc(nm(sd(n)))}</b>` : '<b>TBD</b>'}</span>`;
-    const fr = PO_FR.map(([x,y])=>{ const a=sd(x), b=sd(y), g=a&&b ? real(a,b) : null, done = g && g.hp!=null && g.ap!=null;
-      const when = done ? `Final ${g.home===a ? g.hp : g.ap}-${g.home===a ? g.ap : g.hp}` : g && g.start ? etTime(new Date(g.start)) : a&&b ? 'Wolp+: '+poSpread(a,b,true) : '';
-      return `<div class="hpo-g"><span class="sd">#${x}<br>#${y}</span><span class="hpo-ts">${tm(x)}${tm(y)}</span><small class="dim" style="text-align:right">${esc(when)}</small></div>`; }).join('');
-    const byes = [1,2,3,4].map(n=>sd(n) ? `#${n} ${esc(nm(sd(n)))}` : '').filter(Boolean).join(' · ');
-    const FR = S.cfpFieldRow, now = serverNow(), lock = FR ? Date.parse(FR.lock_at) : null;
+    const seeds = homePoField(); if(!seeds){ $('hPoWrap').hidden = true; return; }
+    const act = brActual(seeds), seed = a => seeds.indexOf(a)+1, FR = S.cfpFieldRow, P = S.hpoPick;
+    // each slot's teams and winner: a final game's real winner, else the visitor's play-around pick (never saved)
+    const T = {}, W = {}, sd = n => seeds[n-1];
+    const res = (id, a, b) => { T[id] = [a, b]; const realW = act.W[id] && [a,b].includes(act.W[id]) ? act.W[id] : null;
+      if(P[id] && !(a && b && [a,b].includes(P[id]))) delete P[id];   // a pick that no longer fits its game is dropped
+      W[id] = realW || P[id] || null; T[id].real = !!realW; };
+    PO_FR.forEach(([x,y],k)=>res('f'+k, sd(x), sd(y))); PO_QF.forEach(([b,k],i)=>res('q'+i, sd(b), W['f'+k]||null));
+    res('s0', W.q0||null, W.q1||null); res('s1', W.q2||null, W.q3||null); res('c', W.s0||null, W.s1||null);
+    const real = (a,b) => a && b ? (S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b) || (g.home===b && g.away===a))) : null;
+    const game = (id, label) => { const [a,b] = T[id] || [], first = id[0]==='f', g = real(a,b), w = W[id], fixed = T[id] && T[id].real;
+      const done = g && g.hp!=null && g.ap!=null, sc = t => done ? (t===g.home ? g.hp : g.ap) : null;
+      const p = a&&b && !done ? poP(a,b,first) : null;
+      const row = (t, px) => !t ? `<div class="po-t tbd"><span class="sd"></span><span></span><b>${first ? 'TBD' : 'Winner of the earlier game'}</b><span></span></div>`
+        : `<button type="button" class="po-t${w ? (w===t ? ' win' : ' lose') : ''}" data-hpg="${id}" data-pa="${esc(t)}"${a&&b && !fixed ? '' : ' disabled'} aria-pressed="${w===t}"><span class="sd">${seed(t)||''}</span>${logo(t)}<b>${esc(nm(t))}</b><span class="p">${done ? sc(t) : px==null ? '' : poPct(px)}</span></button>`;
+      const top = g && g.name ? esc(g.name.replace(/^College Football Playoff /i, '').replace(/^CFP /i, '')) : label;
+      const when = done ? 'Final' : g && g.start ? esc(etTime(new Date(g.start))) : a&&b ? 'Wolp+: '+esc(poSpread(a,b,first)) : '';
+      return `<div class="po-g"><div class="gl"><span>${top}</span><span>${when}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}${a&&b ? `<button type="button" class="po-mx" data-hmx="${id}" aria-label="Matchup: ${esc(nm(a))} vs ${esc(nm(b))}">Matchup ›</button>` : ''}</div>`; };
+    const ch = W.c, now = serverNow(), lock = FR ? Date.parse(FR.lock_at) : null;
     const st = !FR ? 'The Bracket Challenge opens once the site owner sets the field.'
       : now >= lock ? 'Bracket Challenge locked. Standings are on the Leagues tab.'
       : !FR.open ? 'The Bracket Challenge opens soon.'
-      : S.canWrite ? (S.myBracket ? `Your bracket is saved. You can change it until ${etTime(new Date(lock))}.` : `<b>Bracket Challenge is open</b> until ${etTime(new Date(lock))}. Fill in your bracket.`)
+      : S.canWrite ? (S.myBracket ? `Your bracket is saved. You can change it until ${etTime(new Date(lock))}.` : `<b>Bracket Challenge is open</b> until ${etTime(new Date(lock))}.`)
       : `Bracket Challenge: approved voters fill in a bracket until ${etTime(new Date(lock))}.`;
-    $('hPo').innerHTML = `<p class="dnote" style="margin:0 0 4px">${FR ? 'The 12-team field' : `Projected from the Week ${F.w} CFP rankings`} · first round</p>${fr}
-      <p class="dnote" style="margin:8px 0 0">Byes to the quarterfinals: ${byes}</p><p class="hpo-st">${st}</p>`;
+    const fill = FR && FR.open && now < lock && S.canWrite ? `<button class="btn primary" data-go="playoffs" data-poview="bracket">${S.myBracket ? 'Edit your bracket' : 'Fill in your bracket'}</button>` : '';
+    const keepX = $('hPoScroll') ? $('hPoScroll').scrollLeft : 0;   // a tap redraws: stay on the same round
+    $('hPo').innerHTML = `<div class="po-bar"><button class="btn primary" type="button" data-hpo="fav">Fill with Wolp+ favorites</button><button class="btn" type="button" data-hpo="reset">Reset</button><span class="po-note" style="margin:0">${FR ? 'The 12-team field' : 'Projected from the latest CFP rankings'}. Tap a team to send it to the next round, just for fun: nothing here is saved.</span></div>
+      <div class="po-rounds">${['First round','Quarterfinals','Semifinals','Championship'].map((r,i)=>`<button type="button" data-hcol="${i}">${r}</button>`).join('')}</div>
+      <div class="po-scroll" id="hPoScroll"><div class="po-br">
+        <div class="po-col"><h3>First round</h3>${[0,1,2,3].map(i=>game('f'+i, `at ${esc(nm(seeds[PO_FR[i][0]-1])||'TBD')}`)).join('')}</div>
+        <div class="po-col"><h3>Quarterfinals</h3>${[0,1,2,3].map(i=>game('q'+i, 'Quarterfinal')).join('')}</div>
+        <div class="po-col"><h3>Semifinals</h3>${[0,1].map(i=>game('s'+i, 'Semifinal')).join('')}</div>
+        <div class="po-col"><h3>Championship</h3>${game('c', 'National championship')}</div>
+        <div class="po-col last"><h3>Champion</h3><div class="po-champ"><small>National champion</small>${ch ? `${logo(ch)}<b>${esc(nm(ch))}</b>` : '<span class="po-note">To be decided</span>'}</div></div>
+      </div></div>
+      <div class="row" style="gap:12px;align-items:center;margin-top:10px"><p class="hpo-st" style="margin:0;flex:1">${st}</p>${fill}</div>`;
+    if(keepX && $('hPoScroll')) $('hPoScroll').scrollLeft = keepX;
+    S.hpoT = T;
   }
+  // Home bracket: round buttons scroll across; Matchup opens the game card (the real game once scheduled)
+  document.addEventListener('click', e=>{
+    const c = e.target.closest('[data-hcol]'); if(c){ const col=$('hPo').querySelectorAll('.po-col')[+c.dataset.hcol]; $('hPoScroll').scrollTo({left: col.offsetLeft-4, behavior:'smooth'}); return; }
+    const t = e.target.closest('[data-hpg]');
+    if(t){ if(t.disabled) return; S.hpoPick[t.dataset.hpg] = t.dataset.pa; renderHomePo(); return; }
+    const hb = e.target.closest('[data-hpo]');
+    if(hb){ S.hpoPick = {};
+      if(hb.dataset.hpo==='fav'){ renderHomePo(); PO_IDS.forEach(id=>{ const [a,b]=S.hpoT[id]||[]; if(a&&b && !S.hpoT[id].real) S.hpoPick[id] = poP(a,b,id[0]==='f')>=0.5 ? a : b; renderHomePo(); }); }
+      renderHomePo(); return; }
+    const mx = e.target.closest('[data-hmx]'); if(!mx) return;
+    const id = mx.dataset.hmx, [a,b] = (S.hpoT||{})[id] || [], first = id[0]==='f'; if(!a || !b) return;
+    const real = (S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b) || (g.home===b && g.away===a)));
+    const round = {f:'CFP first round', q:'CFP quarterfinal', s:'CFP semifinal', c:'CFP national championship'}[id[0]];
+    const g = real || {id:'hpo-'+id, home:a, away:b, neutral:!first, model: Math.round(poMargin(a, b, first)*10)/10, name: round};
+    S.gmap[g.id] = g; openGame(g.id);
+  });
   document.addEventListener('click', e=>{ const b=e.target.closest('[data-poview]'); if(!b || b.closest('[data-go]')) return; S.poView=b.dataset.poview; if(S.tab!=='playoffs') showTab('playoffs'); else renderPlayoffs(); });
   function renderHome(){
     homeOrder(); renderHomePo();
@@ -1790,7 +1833,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     }
     // jump links: one per section that is showing
     const J = [['Playoff','#hPoWrap'],['Straw Poll','.hero'],['Fraud Watch','.fraud'],['CFP rankings','#hCfpWrap'],['Bowl games','#hBowlWrap'],["Editor's Picks",'#hUpsWrap'],['Wolp+ vs the Line','#hVsWrap'],['Big games','#hBigWrap']]
-      .filter(([,sel])=>{ const el=document.querySelector('#view-home '+sel); return el && !el.hidden; })
+      .filter(([,sel])=>{ const el=document.querySelector('#view-home '+sel); return el && !el.hidden && getComputedStyle(el.closest('.side-col')||el).display!=='none'; })
       .sort((a,b)=>{ const x=document.querySelector('#view-home '+a[1]), y=document.querySelector('#view-home '+b[1]); return x.compareDocumentPosition(y) & 4 ? -1 : 1; });   // page order
     $('hJump').innerHTML = J.map(([l,sel])=>`<button type="button" data-jump="${sel}">${l}</button>`).join('');
   }
@@ -1981,7 +2024,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   }
   function renderHomeChamp(){
     const box = $('hChamp'); if(!box) return;
-    const C = S.champ; box.hidden = !C || !C.games.length; if(box.hidden) return;
+    const C = S.champ; box.hidden = !C || !C.games.length || postMode(); if(box.hidden) return;   // postseason: not on Home (owner, 2026-12-06)
     const locked = champLocked(), st = locked ? champStandings().slice(0, 5) : [], go = '<button class="more" data-go="work">Championship picks →</button>';
     box.innerHTML = locked
       ? `<div class="ch"><h2>Championship picks</h2>${go}</div>${champTable(st)}`
