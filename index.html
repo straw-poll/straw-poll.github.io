@@ -205,6 +205,7 @@ h2 small{font:400 13px var(--body);color:var(--muted);margin-left:10px}
 .po-col:not(.last) .po-g::after{content:"";position:absolute;right:-14px;top:50%;width:13px;border-top:1px solid var(--line)}
 body.postmode .hero .side-col{display:none} body.postmode .hero{grid-template-columns:1fr}   /* postseason: no Fraud Watch / Under the Radar (owner, 2026-12-06) */
 .po-views{margin:0 0 14px} .hpo-g{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;align-items:center;padding:6px 0;border-top:1px solid var(--line2);font-size:14px} .hpo-g:first-child{border-top:0} .hpo-g .sd{color:var(--muted);font:700 13px/1.9 var(--cond)} .hpo-ts{display:flex;flex-direction:column;gap:2px;min-width:0} .hpo-t{display:flex;align-items:center;gap:7px;min-width:0} .hpo-t .lg{width:20px;height:20px;flex:none;display:block;margin:0} .hpo-t b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .hpo-st{margin:10px 0 0;font-size:13.5px}
+.po-g .gloc{font-size:11.5px;color:var(--muted);padding:0 10px 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .po-mx{display:block;margin:2px 10px 4px auto;background:none;border:0;padding:2px 0;color:var(--gold);font:600 12px var(--body);cursor:pointer}
 .po-g .gl{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted);padding:3px 10px 2px}
 .po-t{display:grid;grid-template-columns:1.4em 22px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;background:none;border:0;color:var(--ink);padding:6px 10px;text-align:left;cursor:pointer;font:inherit}
@@ -1673,9 +1674,9 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       const p = a&&b && !done ? poP(a,b,first) : null;
       const row = (t, px) => !t ? `<div class="po-t tbd"><span class="sd"></span><span></span><b>${first ? 'TBD' : 'Winner of the earlier game'}</b><span></span></div>`
         : `<button type="button" class="po-t${w ? (w===t ? ' win' : ' lose') : ''}" data-hpg="${id}" data-pa="${esc(t)}"${a&&b && !fixed ? '' : ' disabled'} aria-pressed="${w===t}"><span class="sd">${seed(t)||''}</span>${logo(t)}<b>${esc(nm(t))}</b><span class="p">${done ? sc(t) : px==null ? '' : poPct(px)}</span></button>`;
-      const top = g && g.name ? esc(g.name.replace(/^College Football Playoff /i, '').replace(/^CFP /i, '')) : label;
+      const top = g && g.name ? esc(poName(g)) : label, site = poPlace(id, a, b);
       const when = done ? 'Final' : g && g.start ? esc(etTime(new Date(g.start))) : a&&b ? 'Wolp+: '+esc(poSpread(a,b,first)) : '';
-      return `<div class="po-g"><div class="gl"><span>${top}</span><span>${when}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}${a&&b ? `<button type="button" class="po-mx" data-hmx="${id}" aria-label="Matchup: ${esc(nm(a))} vs ${esc(nm(b))}">Matchup ›</button>` : ''}</div>`; };
+      return `<div class="po-g"><div class="gl"><span>${top}</span><span>${when}</span></div>${site ? `<div class="gloc">${esc(site)}</div>` : ''}${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}${a&&b ? `<button type="button" class="po-mx" data-hmx="${id}" aria-label="Matchup: ${esc(nm(a))} vs ${esc(nm(b))}">Matchup ›</button>` : ''}</div>`; };
     const ch = W.c, now = serverNow(), lock = FR ? Date.parse(FR.lock_at) : null;
     const st = !FR ? 'The Bracket Challenge opens once the site owner sets the field.'
       : now >= lock ? 'Bracket Challenge locked. Standings are on the Leagues tab.'
@@ -2157,7 +2158,8 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const game = (id, label) => { const [a,b]=poTeams(F,id), h=id[0]==='f', w=P[id], p = a&&b ? poP(a,b,h) : null;
       const row = (x, px) => !x ? `<div class="po-t tbd"><span class="sd"></span><span></span><b>${id[0]==='f' ? 'TBD' : 'Winner of the earlier game'}</b><span></span></div>`
         : `<button class="po-t${w ? (w===x?' win':' lose') : ''}" type="button" data-pg="${id}" data-pa="${esc(x)}"${a&&b?'':' disabled'} aria-pressed="${w===x}">${'<span class="sd">'+seed(x)+'</span>'}${logo(x)}<b>${esc(nm(x))}</b><span class="p">${px==null?'':poPct(px)}</span></button>`;
-      return `<div class="po-g"><div class="gl"><span>${label}</span><span>${a&&b ? 'Wolp+: '+esc(poSpread(a,b,h)) : ''}</span></div>${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}${a&&b ? `<button type="button" class="po-mx" data-pomx="${id}" aria-label="Matchup: ${esc(nm(a))} vs ${esc(nm(b))}">Matchup ›</button>` : ''}</div>`; };
+      const rg = cfpReal(a,b), site = poPlace(id, a, b);
+      return `<div class="po-g"><div class="gl"><span>${rg ? esc(poName(rg)) : label}</span><span>${rg && rg.start ? esc(etTime(new Date(rg.start))) : a&&b ? 'Wolp+: '+esc(poSpread(a,b,h)) : ''}</span></div>${site ? `<div class="gloc">${esc(site)}</div>` : ''}${row(a,p)}${p!=null?`<div class="bar"><i style="width:${(p*100).toFixed(1)}%"></i></div>`:''}${row(b, p==null?null:1-p)}${a&&b ? `<button type="button" class="po-mx" data-pomx="${id}" aria-label="Matchup: ${esc(nm(a))} vs ${esc(nm(b))}">Matchup ›</button>` : ''}</div>`; };
     const O=S.po.odds, list=F.field.filter(Boolean).sort((a,b)=>O[b].w-O[a].w || seed(a)-seed(b));
     const hc = v => `<td class="h" style="--v:${v.toFixed(3)}"><span>${poPct(v)}</span></td>`, ch=P.c;
     const keepX = $('poScroll') ? $('poScroll').scrollLeft : 0;   // a tap redraws the bracket: stay on the round you were on
@@ -2222,6 +2224,15 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(error){ toast(sbErr(error, 'Couldn’t save your bracket. If the challenge has locked, it can’t change any more.')); return; }
     S.myBracket = data; renderPlayoffs(); toast(`Bracket saved ✓ (champion: ${nm(picks.c)})`);
   }
+  // a playoff game's site line: the real game's stadium + city once CFBD lists it; first round before that = the higher seed's campus
+  const cfpReal = (a, b) => a && b ? (S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b) || (g.home===b && g.away===a))) : null;
+  function poPlace(id, a, b){
+    const g = cfpReal(a, b), cs = (c, st) => [c, st].filter(Boolean).join(', ');
+    if(g) return [g.venue, cs(g.city, g.state)].filter(Boolean).join(' · ');
+    if(id[0]==='f' && a){ const t = S.teams[a] || {}; return [t.stadium, cs(t.city, t.state)].filter(Boolean).join(' · '); }
+    return '';
+  }
+  const poName = g => g && g.name ? g.name.replace(/^College Football Playoff /i, 'CFP ').replace(/ presented by .*$/i, '') : '';
   // the bracket field everyone plays: the site owner's saved field once set, else the projection from the CFP rankings
   function poFieldReal(){ const f = poField(); return f && S.cfpFieldRow ? Object.assign({}, f, {field: S.cfpFieldRow.seeds.slice()}) : f; }
   function poScnHtml(F){
