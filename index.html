@@ -798,7 +798,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     <div class="hsec" id="hCfpWrap" hidden>
       <div class="card"><div class="ch"><h2 id="hCfpT">CFP rankings</h2><button class="more" data-go="playoffs">Playoff bracket →</button></div><div class="t25" id="hCfp"></div></div>
     </div>
-    <div class="hsec" id="hPoWrap" hidden><div class="card"><div class="ch"><h2>College Football Playoff</h2><button class="more" data-go="playoffs" data-poview="bracket">Full bracket →</button></div><div id="hPo"></div></div></div>
+    <div class="hsec" id="hPoWrap" hidden><div class="card"><div class="ch"><h2>College Football Playoff</h2><button class="more" id="hPoGo" data-go="playoffs" data-poview="bracket">Bracket Challenge →</button></div><div id="hPo"></div></div></div>
     <div class="hsec" id="hBowlWrap" hidden><div class="ch"><h2 id="hBowlT">Bowl games</h2><span><button class="more" id="hBowlPick" data-go="playoffs" data-poview="bowls" hidden>Bowl Pick'em →</button> <button class="more" id="hBowlAllBtn">All bowl games →</button></span></div>
       <div class="games" id="hBowl"></div><div class="glist card" id="hBowlAll" hidden></div></div>
     <div class="hsec" id="hUpsWrap" hidden><div class="ch"><h2>Editor's Picks<small id="hUpsSub"></small></h2></div><div class="games" id="hUps"></div></div>
@@ -1682,7 +1682,8 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       : !FR.open ? 'The Bracket Challenge opens soon.'
       : S.canWrite ? (S.myBracket ? `Your bracket is saved. You can change it until ${etTime(new Date(lock))}.` : `<b>Bracket Challenge is open</b> until ${etTime(new Date(lock))}.`)
       : `Bracket Challenge: approved voters fill in a bracket until ${etTime(new Date(lock))}.`;
-    const fill = FR && FR.open && now < lock && S.canWrite ? `<button class="btn primary" data-go="playoffs" data-poview="bracket">${S.myBracket ? 'Edit your bracket' : 'Fill in your bracket'}</button>` : '';
+    // the header button: submit / edit while voters can, else the challenge page (owner, 2026-12-06: "it's already a full bracket")
+    $('hPoGo').textContent = FR && FR.open && now < lock && S.canWrite ? (S.myBracket ? 'Edit your bracket →' : 'Submit your bracket →') : 'Bracket Challenge →';
     const keepX = $('hPoScroll') ? $('hPoScroll').scrollLeft : 0;   // a tap redraws: stay on the same round
     $('hPo').innerHTML = `<div class="po-bar"><button class="btn primary" type="button" data-hpo="fav">Fill with Wolp+ favorites</button><button class="btn" type="button" data-hpo="reset">Reset</button><span class="po-note" style="margin:0">${FR ? 'The 12-team field' : 'Projected from the latest CFP rankings'}. Tap a team to send it to the next round, just for fun: nothing here is saved.</span></div>
       <div class="po-rounds">${['First round','Quarterfinals','Semifinals','Championship'].map((r,i)=>`<button type="button" data-hcol="${i}">${r}</button>`).join('')}</div>
@@ -1693,7 +1694,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         <div class="po-col"><h3>Championship</h3>${game('c', 'National championship')}</div>
         <div class="po-col last"><h3>Champion</h3><div class="po-champ"><small>National champion</small>${ch ? `${logo(ch)}<b>${esc(nm(ch))}</b>` : '<span class="po-note">To be decided</span>'}</div></div>
       </div></div>
-      <div class="row" style="gap:12px;align-items:center;margin-top:10px"><p class="hpo-st" style="margin:0;flex:1">${st}</p>${fill}</div>`;
+      <p class="hpo-st">${st}</p>`;
     if(keepX && $('hPoScroll')) $('hPoScroll').scrollLeft = keepX;
     S.hpoT = T;
   }
@@ -2221,6 +2222,8 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(error){ toast(sbErr(error, 'Couldn’t save your bracket. If the challenge has locked, it can’t change any more.')); return; }
     S.myBracket = data; renderPlayoffs(); toast(`Bracket saved ✓ (champion: ${nm(picks.c)})`);
   }
+  // the bracket field everyone plays: the site owner's saved field once set, else the projection from the CFP rankings
+  function poFieldReal(){ const f = poField(); return f && S.cfpFieldRow ? Object.assign({}, f, {field: S.cfpFieldRow.seeds.slice()}) : f; }
   function poScnHtml(F){
     const sc=S.poScn, race=F.race, champOf = c => c==='G6' ? Object.entries(F.why).find(([,w])=>w.startsWith('top Group of Six'))?.[0] : Object.entries(F.why).find(([,w])=>w===c+' champ')?.[0];
     const byRank = (a,b)=>(F.ranks[a]||99)-(F.ranks[b]||99) || (S.teams[a].powerRank||999)-(S.teams[b].powerRank||999);
@@ -2268,7 +2271,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   $('poMain').addEventListener('toggle', e=>{ if(e.target.id==='poScn') S.poScn.open = e.target.open; }, true);
 
   $('poMain').addEventListener('click', e=>{
-    const F=poField(); if(!F) return; const P=S.po.pick;
+    const F=poFieldReal(); if(!F) return; const P=S.po.pick;   // the SAVED field once set (Fill / taps used the projected one: impossible brackets, Dec 6)
     const t=e.target.closest('[data-pg]');
     if(t){ const id=t.dataset.pg; P[id]=t.dataset.pa;
       // a changed pick clears later picks that no longer have that team
@@ -2282,7 +2285,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     if(b && b.dataset.po==='save'){ saveBracket(); return; }
     const mx=e.target.closest('[data-pomx]');
     if(mx){   // the matchup card: the real playoff game once it's on CFBD's schedule, else this bracket game on Wolp+ numbers
-      const F2 = (()=>{ let f=poField(); if(f && S.cfpFieldRow) f=Object.assign({}, f, {field:S.cfpFieldRow.seeds.slice()}); return f; })();
+      const F2 = poFieldReal();
       const id=mx.dataset.pomx, [a,b2]=poTeams(F2,id), first=id[0]==='f';
       const real=(S.post||[]).find(g=>isCfpGame(g) && ((g.home===a && g.away===b2) || (g.home===b2 && g.away===a)));
       const round = {f:'CFP first round', q:'CFP quarterfinal', s:'CFP semifinal', c:'CFP national championship'}[id[0]];
