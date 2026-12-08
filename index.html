@@ -989,10 +989,10 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         </div>
 
         <h2 id="m-post">Bowl Pick'em and Bracket Challenge</h2>
-        <p>Two postseason contests for approved voters, each with its own standings on the Leagues tab, plus a <b>Postseason</b> total that adds them up. Neither changes the season's Ballot Score.</p>
+        <p>Two postseason contests for approved voters, each with its own standings on the Leagues tab, plus a <b>Postseason</b> total that adds them up for one overall winner. The bracket is the main event: its points count double. Neither changes the season's Ballot Score.</p>
         <ul>
           <li><b>Bowl Pick'em:</b> pick the winner of each bowl on the slate (the site owner chooses which bowls count; playoff games are in the Bracket Challenge instead). 1 point for each right winner. Each bowl locks at its own kickoff, and its picks are shown then.</li>
-          <li><b>Bracket Challenge:</b> fill in the whole 12-team playoff bracket before the first playoff game. 1 point for each first-round winner, 2 per quarterfinal, 4 per semifinal and 8 for the national champion, plus 1 more for each right pick of the lower seed. Ties go to the closest guess at the title game's total points. Brackets lock at the first playoff kickoff and are shown then. A <b>Wolp+ bracket</b> (the Wolp+ favorite in every game) is listed for comparison and doesn't place.</li>
+          <li><b>Bracket Challenge:</b> fill in the whole 12-team playoff bracket before the first playoff game. 2 points for each first-round winner, 4 per quarterfinal, 8 per semifinal and 16 for the national champion, plus 2 more for each right pick of the lower seed. Ties go to the closest guess at the title game's total points. Brackets lock at the first playoff kickoff and are shown then. A <b>Wolp+ bracket</b> (the Wolp+ favorite in every game) is listed for comparison and doesn't place.</li>
         </ul>
 
         <h2 id="m-faq">FAQ</h2>
@@ -4143,7 +4143,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     rows.forEach(x=>B.mine[x.game_id]=x.team); bwSaveDraft(); renderBowls(); toast(`Bowl picks submitted ✓ (${rows.length})`);
   });
   // ---------- BRACKET CHALLENGE scoring (results from the postseason games) ----------
-  const BR_PTS = {f:1, q:2, s:4, c:8};
+  const BR_PTS = {f:2, q:4, s:8, c:16}, BR_UPSET = 2;   // the bracket counts double vs bowls (owner, 2026-12-08)
   // the real bracket so far: each slot's two teams and winner, from the field + final CFP games
   function brActual(seeds){
     const s = n => seeds[n-1], W = {}, T = {};
@@ -4157,7 +4157,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   function brScore(picks, seeds, act){
     const seed = a => seeds.indexOf(a)+1; let pts=0, right=0, wrong=0, ups=0;
     for(const id of PO_IDS){ const w = act.W[id]; if(!w) continue;
-      if(picks[id]===w){ pts += BR_PTS[id[0]]; right++; const lo = act.T[id].find(x=>x!==w); if(lo && seed(w) > seed(lo)){ pts += 1; ups++; } } else wrong++; }
+      if(picks[id]===w){ pts += BR_PTS[id[0]]; right++; const lo = act.T[id].find(x=>x!==w); if(lo && seed(w) > seed(lo)){ pts += BR_UPSET; ups++; } } else wrong++; }
     return {pts, right, wrong, ups};
   }
   function wolpBracket(seeds){   // favorite every game (Wolp+), first round at the higher seed
@@ -4203,11 +4203,11 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
       head = '<th>#</th><th style="text-align:left">Voter</th><th>Points</th><th>Record</th><th>Upsets</th><th style="text-align:left">Champion</th><th>Tiebreaker</th>';
       body = r.map((o,i)=>tr(o, pl[i], `<td class="strong">${o.pts}</td><td>${o.right}-${o.wrong}</td><td>${o.ups}</td><td style="text-align:left">${esc(nm(o.champ||''))}</td><td>${o.tb}</td>`)).join('')
         + (st.wolp && r.length ? tr(st.wolp, '', `<td>${st.wolp.pts}</td><td>${st.wolp.right}-${st.wolp.wrong}</td><td>${st.wolp.ups}</td><td style="text-align:left">${esc(nm(st.wolp.champ||''))}</td><td>–</td>`) : '');
-      note = 'Bracket Challenge: 1 point per first-round win, 2 per quarterfinal, 4 per semifinal, 8 for the champion, +1 for each right pick of the lower seed. Ties: closest to the title game\'s total points. The Wolp+ bracket (the favorite every game) is for reference.'; }
+      note = 'Bracket Challenge: 2 points per first-round win, 4 per quarterfinal, 8 per semifinal, 16 for the champion, +2 for each right pick of the lower seed. Ties: closest to the title game\'s total points. The Wolp+ bracket (the favorite every game) is for reference.'; }
     else { const r=st.post, pl=place(r,'pts');
       head = '<th>#</th><th style="text-align:left">Voter</th><th>Total</th><th>Bowl Pick\'em</th><th>Bracket</th>';
       body = r.map((o,i)=>tr(o, pl[i], `<td class="strong">${o.pts}</td><td>${o.bowls}</td><td>${o.bracket}</td>`)).join('');
-      note = 'Postseason = Bowl Pick\'em points + Bracket Challenge points. Separate from the season\'s Ballot Score.'; }
+      note = 'Postseason = Bowl Pick\'em points + Bracket Challenge points (the bracket counts double). Separate from the season\'s Ballot Score.'; }
     $('lgPost').innerHTML = `<thead><tr class="cols">${head}</tr></thead><tbody>${body || `<tr><td colspan="7" class="dim">${S.postTab==='bracket' ? 'Brackets are shown once the first playoff game kicks off.' : 'No picks to show yet: they appear as games kick off.'}</td></tr>`}</tbody>`;
     $('lgPostNote').textContent = note; $('lgPostSub').textContent = l && !l.everyone ? l.name : 'All voters';
   }
