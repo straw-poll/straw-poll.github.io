@@ -1816,15 +1816,23 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const known = g => knownTeam(g.home) && knownTeam(g.away), slate = new Set(S.bowls.games.map(c=>String(c.game_id)));
     let featured = post.filter(g=>known(g) && (isCfpGame(g) || slate.has(String(g.id))));
     if(!featured.length) featured = post.filter(g=>known(g) && (headRank(g.home)<=TOP || headRank(g.away)<=TOP));   // before the slate: ranked teams
+    // only this week's games as cards (Mon-Sun, Eastern); before the first one, the next week that has games (owner, 2026-12-08)
+    const etDay = t => new Date(new Date(t).toLocaleString('en-US', {timeZone:'America/New_York'})).setHours(0,0,0,0);
+    const monOf = t => { const d = new Date(etDay(t)); d.setDate(d.getDate() - (d.getDay()+6)%7); return d.getTime(); };
+    let bwk = monOf(Date.now() + (S.clockSkew||0));
+    if(!featured.some(g=>monOf(g.start)===bwk)){ const nx = featured.map(g=>monOf(g.start)).filter(m=>m>bwk).sort((a,b)=>a-b)[0]; if(nx) bwk = nx; }
+    const thisWk = monOf(Date.now() + (S.clockSkew||0)) === bwk, wkGames = featured.filter(g=>monOf(g.start)===bwk);
+    const wkLab = (()=>{ const a = new Date(bwk), b = new Date(bwk + 6*864e5), f = (d, o) => d.toLocaleDateString('en-US', o); return a.getMonth()===b.getMonth() ? `${f(a, {month:'short', day:'numeric'})}–${b.getDate()}` : `${f(a, {month:'short', day:'numeric'})}–${f(b, {month:'short', day:'numeric'})}`; })();
+    featured = wkGames;
     $('hBowlWrap').hidden = !post.length;
     if(post.length){
-      const fin = post.filter(g=>g.hp!=null).length;
-      $('hBowlT').innerHTML = `Bowl games<small>${post.length} games${fin ? ` · ${fin} final` : ''}</small>`;
+      $('hBowlT').innerHTML = `Bowl games<small>${S.showAllBowls ? `All ${post.length} games` : `${thisWk ? 'This week' : 'Next week'} · ${wkLab}`}</small>`;
       $('hBowlPick').hidden = !(S.bowls.contest && S.bowls.games.length);
       $('hBowl').innerHTML = featured.map(g=>card(g, null).replace(/(<\/span>)(<\/div>\s*<div class="side)/, `$1${isCfpGame(g) ? '<span class="tag up">Playoff</span>' : slate.has(String(g.id)) ? '<span class="tag up">Bowl Pick\'em</span>' : ''}$2`)).join('')
         || '<p class="lead">Matchups appear here as they are set.</p>';
-      $('hBowlAllBtn').textContent = S.showAllBowls ? 'Hide all bowl games' : `All ${post.length} bowl games →`;
+      $('hBowlAllBtn').textContent = S.showAllBowls ? 'Hide all bowl games' : 'View all bowl games →';
       $('hBowlAll').hidden = !S.showAllBowls;
+      $('hBowl').hidden = !!S.showAllBowls;   // the full list takes the place of this week's cards
       if(S.showAllBowls) $('hBowlAll').innerHTML = `<div class="tblw"><table class="bowltbl"><thead><tr class="cols"><th style="text-align:left">Kickoff</th><th style="text-align:left">Bowl</th><th style="text-align:left">Line<br><small>Wolp+</small></th></tr></thead><tbody>${
         post.map(g=>{ const sc=gameScore(g), ok=known(g), d=new Date(g.start), et=o=>d.toLocaleString('en-US', Object.assign({timeZone:'America/New_York'}, o));
           const st = sc.state==='final' ? `Final ${sc.ap}-${sc.hp}` : sc.state==='live' ? `${sc.detail} · ${sc.ap}-${sc.hp}` : `${et({weekday:'short', month:'short', day:'numeric'})}\n${et({hour:'numeric', minute:'2-digit'})} ET`;
