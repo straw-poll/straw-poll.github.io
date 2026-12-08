@@ -1449,7 +1449,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     return {field, why, g6missing: !g6, out: order.filter(a=>!field.includes(a)).slice(0,4)};
   }
   function renderCfp(){
-    const ws=cfpWeeks(); $('hCfpWrap').hidden = !ws.length; if(!ws.length) return;
+    const ws=cfpWeeks(); $('hCfpWrap').hidden = !ws.length || postMode(); if($('hCfpWrap').hidden) return;   // postseason: the bracket replaces it (owner, 2026-12-08)
     const w=ws[ws.length-1], ranks=cfpWeek(w), prev = ws.length>1 ? cfpWeek(ws[ws.length-2]) : null;
     $('hCfpT').innerHTML = `CFP rankings<small>Week ${w}</small>`;
     const B = pollBlocks(Object.keys(ranks).sort((a,b)=>ranks[a]-ranks[b]).filter(a=>ranks[a]<=TOP), prev, true, null);   // rows can be selected for Compare, like the Straw Poll card
@@ -1648,7 +1648,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   // Home section order: postseason vs regular season
   function homeOrder(){
     const v=$('view-home'), ids = postMode()
-      ? ['hBanner','hJump','hChamp','hPoWrap','hBowlWrap','hCfpWrap','.hero','hUpsWrap','hVsWrap','hBigWrap']
+      ? ['hBanner','hJump','hChamp','hPoWrap','hVsWrap','hBowlWrap','.hero','hCfpWrap','hUpsWrap','hBigWrap']   // owner 2026-12-08: bracket, Wolp+ vs the Line, big games, Straw Poll
       : ['hBanner','hJump','hChamp','.hero','hCfpWrap','hBowlWrap','hPoWrap','hUpsWrap','hVsWrap','hBigWrap'];
     ids.map(k=>k[0]==='.' ? v.querySelector(k) : $(k)).filter(Boolean).forEach(el=>v.appendChild(el));
   }
@@ -1771,7 +1771,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         : !done || !lFav || !up ? '' : won!==lFav ? '<span class="tag hit">Upset!</span>' : '';   // Upset! only on Editor's Picks cards; big games get no result tag
       const hm = !up || !done ? '' : pick ? (ok ? ' hit' : ' miss') : result ? (won!==lFav ? ' hit' : ' miss') : '';
       const score = a => done || live ? `<span class="sc${done && a!==won ? ' lost' : ''}">${a===g.home ? sc.hp : sc.ap}</span>` : '';
-      const side = a => `<div class="side${done||live?' scored':''}">${logo(a)}<div><b><button class="tname" data-open="${esc(a)}">${rkBadge(headRank(a), headLab())}${esc(nm(a))}</button></b><small>${S.teams[a]?rec(S.teams[a].w,S.teams[a].l):'FCS'}${ranks[a] && ranks[a]<=TOP?' · Straw #'+ranks[a]:''}${headLab()==='CFP' && apRank(a)?' · AP #'+apRank(a):''}</small></div>${score(a)}</div>`;
+      const side = a => `<div class="side${done||live?' scored':''}">${logo(a)}<div><b><button class="tname" data-open="${esc(a)}">${rkBadge(headRank(a), headLab())}${esc(nm(a))}</button></b><small>${S.teams[a]?rec(S.teams[a].w,S.teams[a].l):'FCS'}${ranks[a] && ranks[a]<=TOP?' · Straw #'+ranks[a]:''}${headLab()==='CFP' && apRank(a) && !postMode()?' · AP #'+apRank(a):''}</small></div>${score(a)}</div>`;
       S.gmap[g.id] = g;
       return `<div class="game${up?' hot':''}${hm}" data-game="${esc(g.id)}"><div class="gtop"><span class="when${live?' live':''}">${g.name ? esc(g.name) + ' · ' : ''}${done ? 'Final' : live ? `Live · ${esc(sc.detail)}` : esc(g.name ? etTime(new Date(g.start)) : kick(g.start))}</span>${result || (up && !inUps?'<span class="tag up">Editor\'s Pick</span>':'')}</div>
         ${side(g.away)}<div class="at">${g.neutral?'vs':'at'}</div>${side(g.home)}
@@ -1790,10 +1790,17 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const nCand = S.isOwner ? upsetCands().filter(x=>x.cand).length : 0;
     const review = S.isOwner ? `<div class="game" style="display:flex;flex-direction:column;justify-content:center;gap:8px;border-style:dashed"><b style="font:700 18px var(--cond)">${Object.keys(upNext).length ? `Edit Week ${sch.week} Editor's Picks` : `No Week ${sch.week} Editor's Picks published yet`}</b>${held ? `<span class="lead" style="margin:0">It shows on Home once the Week ${sch.week} Straw Poll is out.</span>` : ''}<span class="lead" style="margin:0">${nCand} candidate${nCand===1?'':'s'} this week. Only you see this box.</span><button class="btn primary" data-go="admin" style="align-self:flex-start">Review and publish →</button></div>` : '';
     $('hUps').innerHTML = ups.map(g=>card(g, upNow[g.id], true)).join('') + review;
+    // postseason weeks (Mon-Sun, Eastern): this week, or the next week with games before the first one (owner, 2026-12-08)
+    const PM = postMode(), post = (S.post||[]).filter(g=>g.start).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
+    const etDay = t => new Date(new Date(t).toLocaleString('en-US', {timeZone:'America/New_York'})).setHours(0,0,0,0);
+    const monOf = t => { const d = new Date(etDay(t)); d.setDate(d.getDate() - (d.getDay()+6)%7); return d.getTime(); };
+    const nowWk = monOf(Date.now() + (S.clockSkew||0));
     // Wolp+ vs the Line (#38): the same week's games in kickoff order, and Wolp+'s season record against the line
-    const vsG = games.filter(vsLine), vr = vsRecord();   // kickoff order, like every game list
+    // (postseason: that week's postseason games)
+    const vsBase = PM ? (()=>{ const k = post.filter(g=>vsLine(g)); let w = nowWk; if(!k.some(g=>monOf(g.start)===w)){ const nx=k.map(g=>monOf(g.start)).filter(m=>m>w).sort((a,b)=>a-b)[0]; if(nx) w=nx; } return k.filter(g=>monOf(g.start)===w); })() : games;
+    const vsG = vsBase.filter(vsLine), vr = vsRecord();   // kickoff order, like every game list
     $('hVsWrap').hidden = !vsG.length && !(vr.w+vr.l);
-    $('hVsSub').textContent = hw!=null ? `Week ${hw}${held?' results':''}` : '';
+    $('hVsSub').textContent = PM ? (vsG.length ? (monOf(vsG[0].start)===nowWk ? 'This week' : 'Next week') : '') : hw!=null ? `Week ${hw}${held?' results':''}` : '';
     $('hVsRec').textContent = vr.w+vr.l ? `Wolp+ this season: ${vr.w}-${vr.l}${vr.p ? `-${vr.p}` : ''} against the line in these games${vr.p ? ' (wins-losses-pushes)' : ''}.` : '';
     $('hVs').innerHTML = vsG.map(g=>card(g, null, false, true)).join('') || '<p class="lead">No games where Wolp+ and the line disagree this week.</p>';
     const top = r => r && r<=TOP ? r : 99;   // Straw Poll Top 25 only
@@ -1802,7 +1809,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     const fav = g => typeof g.line==='number' ? Math.abs(g.line) : typeof g.model==='number' ? Math.abs(g.model) : 0;  // spread: line, else model
     const rkd = a => top(ranks[a])<99 || !!apG[a] || cfpR(a)<99, both = g => rkd(g.home) && rkd(g.away);  // a game between two ranked teams is always big
     const big = games.filter(g=>imp(g)<99 && (both(g) || fav(g)<=BIG || Math.min(cfpR(g.home), cfpR(g.away))<=CFP_BIG));   // CFP top 16: any spread (user, 2026-11-24)   // already in kickoff order (games is sorted by start)
-    $('hBigWrap').hidden = !games.length;
+    $('hBigWrap').hidden = !games.length || PM;   // postseason: the big games come from the postseason list above
     $('hBigT').innerHTML = `${held ? 'Big games' : "This week's big games"}${hw!=null?`<small>Week ${hw}${held?' results':''}</small>`:''}`;
     $('hBig').innerHTML = big.map(g=>card(g, upW[g.id])).join('') || '<p class="lead">No close-looking ranked games this week.</p>';
     $('hAllBtn').textContent = S.showAll ? 'Hide all games' : `All ${games.length} games →`;
@@ -1812,25 +1819,22 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
         S.gmap[g.id] = g;
         return `<tr data-game="${esc(g.id)}"><td class="dim${sc.state==='live'?' live':''}"><button class="gov" data-game="${esc(g.id)}" aria-label="Game overview: ${esc(nm(g.away))} ${g.neutral?'vs':'at'} ${esc(nm(g.home))}">${esc(st)}</button></td><td><button class="gl-n tname linkbtn" style="color:inherit;text-decoration:none" data-open="${esc(g.away)}">${logo(g.away)}${rkBadge(headRank(g.away), headLab())}${esc(nm(g.away))}</button></td><td class="dim">${g.neutral?'vs':'at'}</td><td><button class="gl-n tname linkbtn" style="color:inherit;text-decoration:none" data-open="${esc(g.home)}">${logo(g.home)}${rkBadge(headRank(g.home), headLab())}${esc(nm(g.home))}</button></td><td style="text-align:center">${spread(g.line,g.home,g.away)}</td><td style="text-align:center">${spread(g.model,g.home,g.away)}</td></tr>`; }).join('')}</tbody></table></div>`;
     // bowl season (plans/bowls-and-bracket.md): playoff games + the Bowl Pick'em slate as cards, every bowl in the table
-    const post = (S.post||[]).filter(g=>g.start).sort((a,b)=>String(a.start).localeCompare(String(b.start)));
     const known = g => knownTeam(g.home) && knownTeam(g.away), slate = new Set(S.bowls.games.map(c=>String(c.game_id)));
     let featured = post.filter(g=>known(g) && (isCfpGame(g) || slate.has(String(g.id))));
     if(!featured.length) featured = post.filter(g=>known(g) && (headRank(g.home)<=TOP || headRank(g.away)<=TOP));   // before the slate: ranked teams
     // only this week's games as cards (Mon-Sun, Eastern); before the first one, the next week that has games (owner, 2026-12-08)
-    const etDay = t => new Date(new Date(t).toLocaleString('en-US', {timeZone:'America/New_York'})).setHours(0,0,0,0);
-    const monOf = t => { const d = new Date(etDay(t)); d.setDate(d.getDate() - (d.getDay()+6)%7); return d.getTime(); };
-    let bwk = monOf(Date.now() + (S.clockSkew||0));
+    let bwk = nowWk;
     if(!featured.some(g=>monOf(g.start)===bwk)){ const nx = featured.map(g=>monOf(g.start)).filter(m=>m>bwk).sort((a,b)=>a-b)[0]; if(nx) bwk = nx; }
-    const thisWk = monOf(Date.now() + (S.clockSkew||0)) === bwk, wkGames = featured.filter(g=>monOf(g.start)===bwk);
+    const thisWk = nowWk === bwk, wkGames = featured.filter(g=>monOf(g.start)===bwk);
     const wkLab = (()=>{ const a = new Date(bwk), b = new Date(bwk + 6*864e5), f = (d, o) => d.toLocaleDateString('en-US', o); return a.getMonth()===b.getMonth() ? `${f(a, {month:'short', day:'numeric'})}–${b.getDate()}` : `${f(a, {month:'short', day:'numeric'})}–${f(b, {month:'short', day:'numeric'})}`; })();
     featured = wkGames;
     $('hBowlWrap').hidden = !post.length;
     if(post.length){
-      $('hBowlT').innerHTML = `Bowl games<small>${S.showAllBowls ? `All ${post.length} games` : `${thisWk ? 'This week' : 'Next week'} · ${wkLab}`}</small>`;
+      $('hBowlT').innerHTML = S.showAllBowls ? `All postseason games<small>${post.length} games</small>` : `${thisWk ? "This week's big games" : "Next week's big games"}<small>${wkLab}</small>`;
       $('hBowlPick').hidden = !(S.bowls.contest && S.bowls.games.length);
       $('hBowl').innerHTML = featured.map(g=>card(g, null).replace(/(<\/span>)(<\/div>\s*<div class="side)/, `$1${isCfpGame(g) ? '<span class="tag up">Playoff</span>' : slate.has(String(g.id)) ? '<span class="tag up">Bowl Pick\'em</span>' : ''}$2`)).join('')
         || '<p class="lead">Matchups appear here as they are set.</p>';
-      $('hBowlAllBtn').textContent = S.showAllBowls ? 'Hide all bowl games' : 'View all bowl games →';
+      $('hBowlAllBtn').textContent = S.showAllBowls ? 'Show this week only' : 'All postseason games →';
       $('hBowlAll').hidden = !S.showAllBowls;
       $('hBowl').hidden = !!S.showAllBowls;   // the full list takes the place of this week's cards
       if(S.showAllBowls) $('hBowlAll').innerHTML = `<div class="tblw"><table class="bowltbl"><thead><tr class="cols"><th style="text-align:left">Kickoff</th><th style="text-align:left">Bowl</th><th style="text-align:left">Line<br><small>Wolp+</small></th></tr></thead><tbody>${
@@ -1842,7 +1846,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
             <td style="text-align:left">${esc(g.name||'Bowl')}${slate.has(String(g.id)) ? ' <small class="dim">· Bowl Pick\'em</small>' : ''}<br><small>${tm(g.away)} vs ${tm(g.home)}</small></td><td style="text-align:left">${ok ? `${spread(g.line,g.home,g.away)}<br><small class="dim">${spread(g.model,g.home,g.away)}</small>` : '–'}</td></tr>`; }).join('')}</tbody></table></div>`;
     }
     // jump links: one per section that is showing
-    const J = [['Playoff','#hPoWrap'],['Straw Poll','.hero'],['Fraud Watch','.fraud'],['CFP rankings','#hCfpWrap'],['Bowl games','#hBowlWrap'],["Editor's Picks",'#hUpsWrap'],['Wolp+ vs the Line','#hVsWrap'],['Big games','#hBigWrap']]
+    const J = [['Playoff','#hPoWrap'],['Straw Poll','.hero'],['Fraud Watch','.fraud'],['CFP rankings','#hCfpWrap'],['Big games','#hBowlWrap'],["Editor's Picks",'#hUpsWrap'],['Wolp+ vs the Line','#hVsWrap'],['Big games','#hBigWrap']]
       .filter(([,sel])=>{ const el=document.querySelector('#view-home '+sel); return el && !el.hidden && getComputedStyle(el.closest('.side-col')||el).display!=='none'; })
       .sort((a,b)=>{ const x=document.querySelector('#view-home '+a[1]), y=document.querySelector('#view-home '+b[1]); return x.compareDocumentPosition(y) & 4 ? -1 : 1; });   // page order
     $('hJump').innerHTML = J.map(([l,sel])=>`<button type="button" data-jump="${sel}">${l}</button>`).join('');
@@ -3337,7 +3341,9 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
   // season record of those games (spreads saved before kickoff, final scores from picks)
   function vsRecord(){
     const r={w:0, l:0, p:0};
-    (S.picks||[]).forEach(w=>w.games.forEach(g=>{ if(g.hp==null || g.hp===g.ap || !vsLine(g)) return; const x=vsResult(g); r[x>0?'w':x<0?'l':'p']++; }));
+    const add = g=>{ if(g.hp==null || g.ap==null || g.hp===g.ap || !vsLine(g)) return; const x=vsResult(g); r[x>0?'w':x<0?'l':'p']++; };
+    (S.picks||[]).forEach(w=>w.games.forEach(add));
+    (S.post||[]).forEach(add);   // bowls and playoff games keep counting (plans/bowls-and-bracket.md)
     return r;
   }
   function upsetCands(){
