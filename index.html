@@ -2011,7 +2011,7 @@ body:not(.see-ep) .ep-only{display:none!important}  /* Editor's Picks while swit
     return rows.length ? `<table class="ch-st"><thead><tr><th>#</th><th>Voter</th><th>Points</th><th>Record</th></tr></thead><tbody>${rows.map((o,i)=>`<tr class="${o.name===me?'me':''}"><td>${i && o.pts===rows[i-1].pts && o.right===rows[i-1].right ? '' : i+1}</td><td>${esc(o.name)}</td><td>${o.pts}</td><td>${o.right}-${o.wrong}</td></tr>`).join('')}</tbody></table>` : '<p class="note">No picks were made.</p>'; };
   function renderChamp(){
     const box = $('champCard'); if(!box) return;
-    const C = S.champ; box.hidden = !C || !C.games.length; if(box.hidden) return;
+    const C = S.champ; box.hidden = !C || !C.games.length || C.games.every(g=>champResult(g).winner); if(box.hidden) return;   // over once every title game is final (owner, 2026-12-08)
     const locked = champLocked(), can = S.canWrite, N = C.games.length, n = C.games.filter(g=>C.draft[g.game_id]).length;
     const dirty = champDirty(), nSaved = C.games.filter(g=>C.mine[g.game_id]).length;
     const status = dirty ? `<span class="ch-st-msg warn">Not submitted yet</span>` : nSaved ? `<span class="ch-st-msg ok">Submitted ✓</span>` : '';
