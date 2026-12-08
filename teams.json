@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-07T12:07:33.925164+00:00",
+ "updatedAt": "2026-12-08T12:07:39.392031+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -21607,7 +21607,7 @@
     "home": "Army",
     "away": "Navy",
     "neutral": true,
-    "line": 1.25,
+    "line": -2.0,
     "model": 3.6
    }
   ]
@@ -34328,7 +34328,7 @@
      "neutral": true,
      "start": "2026-12-12T20:00:00.000Z",
      "model": 3.6,
-     "line": 1.25,
+     "line": -2.0,
      "id": 401862844,
      "hp": null,
      "ap": null
@@ -34347,7 +34347,7 @@
    "venue": "Cramton Bowl",
    "city": "Montgomery",
    "state": "AL",
-   "line": null,
+   "line": 6.75,
    "model": 8.2,
    "hp": null,
    "ap": null
@@ -34362,7 +34362,7 @@
    "venue": "Ford Center At The Star",
    "city": "Frisco",
    "state": "TX",
-   "line": null,
+   "line": -11.75,
    "model": -8.8,
    "hp": null,
    "ap": null
@@ -34377,7 +34377,7 @@
    "venue": "Hiram Bithorn Stadium",
    "city": null,
    "state": null,
-   "line": null,
+   "line": 6.0,
    "model": 6.9,
    "hp": null,
    "ap": null
@@ -34392,7 +34392,7 @@
    "venue": "FAU Stadium",
    "city": "Boca Raton",
    "state": "FL",
-   "line": null,
+   "line": -3.0,
    "model": 5.7,
    "hp": null,
    "ap": null
@@ -34407,7 +34407,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": null,
+   "line": 11.75,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34422,7 +34422,7 @@
    "venue": "LaVell Edwards Stadium",
    "city": "Provo",
    "state": "UT",
-   "line": -0.25,
+   "line": 1.5,
    "model": 3.6,
    "hp": null,
    "ap": null
@@ -34452,7 +34452,7 @@
    "venue": "DKR-Texas Memorial Stadium",
    "city": "Austin",
    "state": "TX",
-   "line": 20.25,
+   "line": 20.75,
    "model": 21.2,
    "hp": null,
    "ap": null
@@ -34482,7 +34482,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": null,
+   "line": -3.25,
    "model": -1.7,
    "hp": null,
    "ap": null
@@ -34497,7 +34497,7 @@
    "venue": "Albertsons Stadium",
    "city": "Boise",
    "state": "ID",
-   "line": null,
+   "line": 9.75,
    "model": 10.0,
    "hp": null,
    "ap": null
@@ -34512,7 +34512,7 @@
    "venue": "Juan Ram\u00f3n Loubriel Stadium",
    "city": null,
    "state": null,
-   "line": null,
+   "line": 2.25,
    "model": 4.8,
    "hp": null,
    "ap": null
@@ -34527,7 +34527,7 @@
    "venue": "FBC Mortgage Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": null,
+   "line": 7.5,
    "model": 10.5,
    "hp": null,
    "ap": null
@@ -34542,7 +34542,7 @@
    "venue": "Independence Stadium",
    "city": "Shreveport",
    "state": "FL",
-   "line": null,
+   "line": 4.75,
    "model": 4.9,
    "hp": null,
    "ap": null
@@ -34557,7 +34557,7 @@
    "venue": "Caesars Superdome",
    "city": "New Orleans",
    "state": "LA",
-   "line": null,
+   "line": 1.25,
    "model": -1.0,
    "hp": null,
    "ap": null
@@ -34572,7 +34572,7 @@
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth",
    "state": "TX",
-   "line": null,
+   "line": 7.25,
    "model": -4.9,
    "hp": null,
    "ap": null
@@ -34587,7 +34587,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": null,
+   "line": 1.75,
    "model": 2.4,
    "hp": null,
    "ap": null
@@ -34602,7 +34602,7 @@
    "venue": "Ford Center At The Star",
    "city": "Frisco",
    "state": "TX",
-   "line": null,
+   "line": -3.0,
    "model": 1.0,
    "hp": null,
    "ap": null
@@ -34617,7 +34617,7 @@
    "venue": "University Stadium (NM)",
    "city": "Albuquerque",
    "state": "NM",
-   "line": null,
+   "line": -2.5,
    "model": -2.2,
    "hp": null,
    "ap": null
@@ -34632,7 +34632,7 @@
    "venue": "Clarence T.C. Ching Athletics Complex",
    "city": "Honolulu",
    "state": "HI",
-   "line": null,
+   "line": 1.75,
    "model": -0.4,
    "hp": null,
    "ap": null
@@ -34647,7 +34647,7 @@
    "venue": "Yankee Stadium",
    "city": "New York",
    "state": "NY",
-   "line": null,
+   "line": 0.25,
    "model": 4.7,
    "hp": null,
    "ap": null
@@ -34662,7 +34662,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": null,
+   "line": -2.5,
    "model": -3.8,
    "hp": null,
    "ap": null
@@ -34677,7 +34677,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte",
    "state": "NC",
-   "line": null,
+   "line": 3.75,
    "model": 2.7,
    "hp": null,
    "ap": null
@@ -34692,7 +34692,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": null,
+   "line": -2.25,
    "model": 2.0,
    "hp": null,
    "ap": null
@@ -34707,7 +34707,7 @@
    "venue": "Mountain America Stadium",
    "city": "Tempe",
    "state": "AZ",
-   "line": null,
+   "line": 3.5,
    "model": 0.9,
    "hp": null,
    "ap": null
@@ -34722,7 +34722,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": null,
+   "line": 3.5,
    "model": 0.9,
    "hp": null,
    "ap": null
@@ -34737,7 +34737,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": null,
+   "line": 5.0,
    "model": 8.4,
    "hp": null,
    "ap": null
@@ -34752,7 +34752,7 @@
    "venue": "Protective Stadium",
    "city": "Birmingham",
    "state": "AL",
-   "line": null,
+   "line": 11.5,
    "model": 20.2,
    "hp": null,
    "ap": null
@@ -34767,7 +34767,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": null,
+   "line": -2.25,
    "model": -3.2,
    "hp": null,
    "ap": null
@@ -34782,7 +34782,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": null,
+   "line": 4.0,
    "model": 3.7,
    "hp": null,
    "ap": null
@@ -34797,7 +34797,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": null,
+   "line": 7.0,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34812,7 +34812,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": null,
+   "line": 3.0,
    "model": 4.9,
    "hp": null,
    "ap": null
@@ -34827,7 +34827,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": null,
+   "line": -3.0,
    "model": -3.6,
    "hp": null,
    "ap": null
@@ -34842,7 +34842,7 @@
    "venue": "Sun Bowl",
    "city": "El Paso",
    "state": "TX",
-   "line": null,
+   "line": 4.25,
    "model": 4.1,
    "hp": null,
    "ap": null
@@ -34857,7 +34857,7 @@
    "venue": "Allegiant Stadium",
    "city": "Las Vegas",
    "state": "NV",
-   "line": null,
+   "line": 1.25,
    "model": 1.9,
    "hp": null,
    "ap": null
@@ -34872,7 +34872,7 @@
    "venue": "NRG Stadium",
    "city": "Houston",
    "state": "TX",
-   "line": null,
+   "line": 2.5,
    "model": 1.7,
    "hp": null,
    "ap": null
@@ -34887,7 +34887,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": null,
+   "line": -4.25,
    "model": -2.4,
    "hp": null,
    "ap": null
@@ -34902,7 +34902,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": null,
+   "line": 2.5,
    "model": 0.9,
    "hp": null,
    "ap": null
@@ -34917,7 +34917,7 @@
    "venue": "Arizona Stadium",
    "city": "Tucson",
    "state": "AZ",
-   "line": null,
+   "line": 10.5,
    "model": 8.6,
    "hp": null,
    "ap": null
@@ -34932,7 +34932,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": null,
+   "line": 6.25,
    "model": 15.8,
    "hp": null,
    "ap": null
@@ -34940,7 +34940,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-07T12:07:33.925164+00:00",
+  "updatedAt": "2026-12-08T12:07:39.392031+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6304,
