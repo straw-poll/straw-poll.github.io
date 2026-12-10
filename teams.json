@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-09T12:07:27.976888+00:00",
+ "updatedAt": "2026-12-10T12:07:32.442290+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -34347,7 +34347,7 @@
    "venue": "Cramton Bowl",
    "city": "Montgomery",
    "state": "AL",
-   "line": 7.0,
+   "line": 7.25,
    "model": 8.2,
    "hp": null,
    "ap": null
@@ -34377,7 +34377,7 @@
    "venue": "Hiram Bithorn Stadium",
    "city": null,
    "state": null,
-   "line": 5.25,
+   "line": 4.75,
    "model": 6.9,
    "hp": null,
    "ap": null
@@ -34407,7 +34407,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": 13.5,
+   "line": 13.75,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34482,7 +34482,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": -3.25,
+   "line": -3.0,
    "model": -1.7,
    "hp": null,
    "ap": null
@@ -34497,7 +34497,7 @@
    "venue": "Albertsons Stadium",
    "city": "Boise",
    "state": "ID",
-   "line": 10.0,
+   "line": 12.5,
    "model": 10.0,
    "hp": null,
    "ap": null
@@ -34527,7 +34527,7 @@
    "venue": "FBC Mortgage Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 7.75,
+   "line": 7.5,
    "model": 10.5,
    "hp": null,
    "ap": null
@@ -34542,7 +34542,7 @@
    "venue": "Independence Stadium",
    "city": "Shreveport",
    "state": "FL",
-   "line": 4.75,
+   "line": 5.0,
    "model": 4.9,
    "hp": null,
    "ap": null
@@ -34662,7 +34662,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -2.5,
+   "line": -3.0,
    "model": -3.8,
    "hp": null,
    "ap": null
@@ -34677,7 +34677,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte",
    "state": "NC",
-   "line": 3.75,
+   "line": 6.25,
    "model": 2.7,
    "hp": null,
    "ap": null
@@ -34737,7 +34737,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 4.5,
+   "line": 4.75,
    "model": 8.4,
    "hp": null,
    "ap": null
@@ -34797,7 +34797,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 7.25,
+   "line": 7.0,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34872,7 +34872,7 @@
    "venue": "NRG Stadium",
    "city": "Houston",
    "state": "TX",
-   "line": 2.0,
+   "line": 1.75,
    "model": 1.7,
    "hp": null,
    "ap": null
@@ -34917,7 +34917,7 @@
    "venue": "Arizona Stadium",
    "city": "Tucson",
    "state": "AZ",
-   "line": 10.5,
+   "line": 10.75,
    "model": 8.6,
    "hp": null,
    "ap": null
@@ -34932,7 +34932,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 6.25,
+   "line": 6.5,
    "model": 15.8,
    "hp": null,
    "ap": null
@@ -34940,7 +34940,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-09T12:07:27.976888+00:00",
+  "updatedAt": "2026-12-10T12:07:32.442290+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6304,
