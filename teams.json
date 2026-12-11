@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-11T04:37:27.973986+00:00",
+ "updatedAt": "2026-12-11T12:07:29.415990+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -34767,7 +34767,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -0.25,
+   "line": -1.75,
    "model": -3.2,
    "hp": null,
    "ap": null
@@ -34940,7 +34940,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-11T04:37:27.973986+00:00",
+  "updatedAt": "2026-12-11T12:07:29.415990+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6304,
