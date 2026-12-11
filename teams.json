@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-10T12:07:32.442290+00:00",
+ "updatedAt": "2026-12-11T04:37:27.973986+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -21607,7 +21607,7 @@
     "home": "Army",
     "away": "Navy",
     "neutral": true,
-    "line": -2.5,
+    "line": -3.0,
     "model": 3.6
    }
   ]
@@ -34328,7 +34328,7 @@
      "neutral": true,
      "start": "2026-12-12T20:00:00.000Z",
      "model": 3.6,
-     "line": -2.5,
+     "line": -3.0,
      "id": 401862844,
      "hp": null,
      "ap": null
@@ -34347,7 +34347,7 @@
    "venue": "Cramton Bowl",
    "city": "Montgomery",
    "state": "AL",
-   "line": 7.25,
+   "line": 7.0,
    "model": 8.2,
    "hp": null,
    "ap": null
@@ -34392,7 +34392,7 @@
    "venue": "FAU Stadium",
    "city": "Boca Raton",
    "state": "FL",
-   "line": -2.75,
+   "line": -3.0,
    "model": 5.7,
    "hp": null,
    "ap": null
@@ -34407,7 +34407,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": 13.75,
+   "line": 13.5,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34422,7 +34422,7 @@
    "venue": "LaVell Edwards Stadium",
    "city": "Provo",
    "state": "UT",
-   "line": 1.5,
+   "line": 1.25,
    "model": 3.6,
    "hp": null,
    "ap": null
@@ -34542,7 +34542,7 @@
    "venue": "Independence Stadium",
    "city": "Shreveport",
    "state": "FL",
-   "line": 5.0,
+   "line": 5.5,
    "model": 4.9,
    "hp": null,
    "ap": null
@@ -34557,7 +34557,7 @@
    "venue": "Caesars Superdome",
    "city": "New Orleans",
    "state": "LA",
-   "line": 1.25,
+   "line": -2.5,
    "model": -1.0,
    "hp": null,
    "ap": null
@@ -34572,7 +34572,7 @@
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth",
    "state": "TX",
-   "line": 7.5,
+   "line": 7.75,
    "model": -4.9,
    "hp": null,
    "ap": null
@@ -34767,7 +34767,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -2.25,
+   "line": -0.25,
    "model": -3.2,
    "hp": null,
    "ap": null
@@ -34797,7 +34797,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 7.0,
+   "line": 7.25,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34842,7 +34842,7 @@
    "venue": "Sun Bowl",
    "city": "El Paso",
    "state": "TX",
-   "line": 4.25,
+   "line": 4.75,
    "model": 4.1,
    "hp": null,
    "ap": null
@@ -34872,7 +34872,7 @@
    "venue": "NRG Stadium",
    "city": "Houston",
    "state": "TX",
-   "line": 1.75,
+   "line": 3.5,
    "model": 1.7,
    "hp": null,
    "ap": null
@@ -34887,7 +34887,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -4.0,
+   "line": -3.75,
    "model": -2.4,
    "hp": null,
    "ap": null
@@ -34902,7 +34902,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": 2.5,
+   "line": 1.25,
    "model": 0.9,
    "hp": null,
    "ap": null
@@ -34940,7 +34940,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-10T12:07:32.442290+00:00",
+  "updatedAt": "2026-12-11T04:37:27.973986+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6304,
