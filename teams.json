@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-12T19:07:26.281093+00:00",
+ "updatedAt": "2026-12-12T22:07:25.874102+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -2297,7 +2297,7 @@
      "pa": 15,
      "result": "W",
      "ot": false,
-     "impact": 1.76
+     "impact": 1.75
     },
     {
      "date": "2026-11-28",
@@ -3623,7 +3623,7 @@
      "pa": 41,
      "result": "L",
      "ot": false,
-     "impact": -3.68
+     "impact": -3.67
     },
     {
      "date": "2026-09-26",
@@ -4688,7 +4688,7 @@
      "pa": 66,
      "result": "L",
      "ot": false,
-     "impact": -1.75
+     "impact": -1.76
     },
     {
      "date": "2026-09-12",
@@ -6620,7 +6620,7 @@
      "pa": 31,
      "result": "L",
      "ot": false,
-     "impact": -2.31
+     "impact": -2.3
     },
     {
      "date": "2026-10-09",
@@ -6735,7 +6735,7 @@
      "pa": 10,
      "result": "W",
      "ot": false,
-     "impact": 0.12
+     "impact": 0.13
     },
     {
      "date": "2026-09-12",
@@ -7065,7 +7065,7 @@
      "pa": 3,
      "result": "W",
      "ot": false,
-     "impact": 3.04
+     "impact": 3.03
     },
     {
      "date": "2026-09-19",
@@ -7521,7 +7521,7 @@
      "pa": 0,
      "result": "W",
      "ot": false,
-     "impact": 3.89
+     "impact": 3.88
     },
     {
      "date": "2026-09-12",
@@ -7831,7 +7831,7 @@
      "pa": 13,
      "result": "W",
      "ot": false,
-     "impact": 3.47
+     "impact": 3.42
     },
     {
      "date": "2026-09-12",
@@ -7841,7 +7841,7 @@
      "pa": 45,
      "result": "L",
      "ot": false,
-     "impact": -3.52
+     "impact": -3.51
     },
     {
      "date": "2026-09-19",
@@ -7851,7 +7851,7 @@
      "pa": 21,
      "result": "W",
      "ot": false,
-     "impact": 2.87
+     "impact": 2.88
     },
     {
      "date": "2026-09-26",
@@ -7871,7 +7871,7 @@
      "pa": 34,
      "result": "W",
      "ot": true,
-     "impact": 0.85
+     "impact": 0.86
     },
     {
      "date": "2026-10-10",
@@ -7901,7 +7901,7 @@
      "pa": 17,
      "result": "W",
      "ot": false,
-     "impact": 0.55
+     "impact": 0.56
     },
     {
      "date": "2026-11-07",
@@ -7911,7 +7911,7 @@
      "pa": 34,
      "result": "L",
      "ot": false,
-     "impact": -1.88
+     "impact": -1.87
     },
     {
      "date": "2026-11-14",
@@ -9114,7 +9114,7 @@
      "pa": 14,
      "result": "W",
      "ot": false,
-     "impact": 1.58
+     "impact": 1.57
     },
     {
      "date": "2026-09-26",
@@ -10289,7 +10289,7 @@
      "pa": 17,
      "result": "W",
      "ot": false,
-     "impact": 1.61
+     "impact": 1.62
     },
     {
      "date": "2026-11-27",
@@ -11354,7 +11354,7 @@
      "pa": 7,
      "result": "W",
      "ot": false,
-     "impact": 1.43
+     "impact": 1.44
     },
     {
      "date": "2026-11-21",
@@ -12379,7 +12379,7 @@
      "pa": 18,
      "result": "W",
      "ot": false,
-     "impact": 1.96
+     "impact": 2.0
     },
     {
      "date": "2026-09-19",
@@ -12389,7 +12389,7 @@
      "pa": 7,
      "result": "W",
      "ot": false,
-     "impact": 4.72
+     "impact": 4.7
     },
     {
      "date": "2026-09-25",
@@ -12419,7 +12419,7 @@
      "pa": 14,
      "result": "W",
      "ot": false,
-     "impact": -0.31
+     "impact": -0.32
     },
     {
      "date": "2026-10-17",
@@ -14610,7 +14610,7 @@
      "pa": 42,
      "result": "L",
      "ot": false,
-     "impact": -1.42
+     "impact": -1.41
     },
     {
      "date": "2026-10-31",
@@ -15075,7 +15075,7 @@
      "pa": 30,
      "result": "L",
      "ot": false,
-     "impact": -1.37
+     "impact": -1.38
     },
     {
      "date": "2026-10-27",
@@ -15355,7 +15355,7 @@
      "pa": 20,
      "result": "W",
      "ot": false,
-     "impact": -0.48
+     "impact": -0.47
     },
     {
      "date": "2026-09-19",
@@ -19614,7 +19614,7 @@
      "pa": 17,
      "result": "W",
      "ot": false,
-     "impact": 0.02
+     "impact": 0.03
     },
     {
      "date": "2026-10-10",
@@ -20564,7 +20564,7 @@
      "pa": 27,
      "result": "L",
      "ot": false,
-     "impact": -3.46
+     "impact": -3.45
     },
     {
      "date": "2026-10-03",
@@ -20709,7 +20709,7 @@
      "pa": 7,
      "result": "W",
      "ot": false,
-     "impact": 3.66
+     "impact": 3.65
     },
     {
      "date": "2026-09-26",
@@ -34902,7 +34902,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -3.25,
+   "line": -3.5,
    "model": 0.9,
    "hp": null,
    "ap": null
@@ -34940,10 +34940,10 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-12T19:07:26.281093+00:00",
+  "updatedAt": "2026-12-12T22:07:25.874102+00:00",
   "teams": {
    "Air Force": {
-    "powerRating": -3.6043,
+    "powerRating": -3.6052,
     "powerRank": 84,
     "resumeScore": 0.0888,
     "resumeRank": 71,
@@ -35052,9 +35052,9 @@
     ],
     "trend": [
      -7.22,
-     -3.66,
+     -3.67,
      -5.99,
-     -5.98,
+     -5.99,
      -5.84,
      -5.93,
      -5.02,
@@ -35065,7 +35065,7 @@
      -3.48,
      -2.21,
      -3.66,
-     -3.6
+     -3.61
     ],
     "proj": {
      "w": 9.0,
@@ -35211,7 +35211,7 @@
     "upcoming": []
    },
    "Alabama": {
-    "powerRating": 24.026,
+    "powerRating": 24.0238,
     "powerRank": 4,
     "resumeScore": 0.4556,
     "resumeRank": 12,
@@ -35323,9 +35323,9 @@
      22.26,
      26.5,
      24.46,
-     26.41,
-     27.94,
-     27.94,
+     26.4,
+     27.93,
+     27.93,
      25.03,
      24.15,
      24.16,
@@ -35333,7 +35333,7 @@
      26.06,
      26.33,
      24.01,
-     24.03
+     24.02
     ],
     "proj": {
      "w": 9.0,
@@ -35479,7 +35479,7 @@
     "upcoming": []
    },
    "Arizona": {
-    "powerRating": 15.4316,
+    "powerRating": 15.432,
     "powerRank": 19,
     "resumeScore": 0.3209,
     "resumeRank": 26,
@@ -35613,7 +35613,7 @@
     "upcoming": []
    },
    "Arizona State": {
-    "powerRating": 3.7763,
+    "powerRating": 3.7767,
     "powerRank": 51,
     "resumeScore": 0.172,
     "resumeRank": 48,
@@ -35723,7 +35723,7 @@
     "trend": [
      8.74,
      10.51,
-     4.75,
+     4.74,
      6.05,
      6.03,
      0.54,
@@ -35747,7 +35747,7 @@
     "upcoming": []
    },
    "Arkansas": {
-    "powerRating": 6.3137,
+    "powerRating": 6.3123,
     "powerRank": 43,
     "resumeScore": 0.1075,
     "resumeRank": 61,
@@ -36149,7 +36149,7 @@
     ]
    },
    "Auburn": {
-    "powerRating": 14.5713,
+    "powerRating": 14.5697,
     "powerRank": 22,
     "resumeScore": 0.3775,
     "resumeRank": 21,
@@ -36269,7 +36269,7 @@
      9.57,
      9.08,
      12.29,
-     12.53,
+     12.52,
      14.57,
      14.57
     ],
@@ -36283,7 +36283,7 @@
     "upcoming": []
    },
    "BYU": {
-    "powerRating": 16.9478,
+    "powerRating": 16.9482,
     "powerRank": 16,
     "resumeScore": 0.5086,
     "resumeRank": 8,
@@ -36417,7 +36417,7 @@
     "upcoming": []
    },
    "Ball State": {
-    "powerRating": -17.8944,
+    "powerRating": -17.8939,
     "powerRank": 129,
     "resumeScore": -0.1775,
     "resumeRank": 127,
@@ -36551,7 +36551,7 @@
     "upcoming": []
    },
    "Baylor": {
-    "powerRating": 11.2742,
+    "powerRating": 11.2746,
     "powerRank": 28,
     "resumeScore": 0.2081,
     "resumeRank": 37,
@@ -36827,7 +36827,7 @@
     "upcoming": []
    },
    "Boston College": {
-    "powerRating": -3.786,
+    "powerRating": -3.7859,
     "powerRank": 86,
     "resumeScore": 0.0736,
     "resumeRank": 74,
@@ -36961,7 +36961,7 @@
     "upcoming": []
    },
    "Bowling Green": {
-    "powerRating": -16.4167,
+    "powerRating": -16.4165,
     "powerRank": 126,
     "resumeScore": -0.2437,
     "resumeRank": 132,
@@ -37077,7 +37077,7 @@
      -14.6,
      -12.98,
      -14.63,
-     -13.99,
+     -13.98,
      -14.24,
      -14.22,
      -14.93,
@@ -37095,7 +37095,7 @@
     "upcoming": []
    },
    "Buffalo": {
-    "powerRating": -8.2079,
+    "powerRating": -8.2078,
     "powerRank": 98,
     "resumeScore": 0.0367,
     "resumeRank": 87,
@@ -37216,7 +37216,7 @@
      -13.06,
      -13.3,
      -13.64,
-     -13.61,
+     -13.62,
      -11.73,
      -9.56,
      -7.87,
@@ -37233,7 +37233,7 @@
     "upcoming": []
    },
    "California": {
-    "powerRating": -7.1831,
+    "powerRating": -7.1833,
     "powerRank": 97,
     "resumeScore": 0.012,
     "resumeRank": 93,
@@ -37367,7 +37367,7 @@
     "upcoming": []
    },
    "Central Michigan": {
-    "powerRating": -11.474,
+    "powerRating": -11.4739,
     "powerRank": 108,
     "resumeScore": -0.0877,
     "resumeRank": 110,
@@ -37610,7 +37610,7 @@
     ],
     "trend": [
      -21.58,
-     -23.77,
+     -23.78,
      -22.75,
      -20.82,
      -23.21,
@@ -37635,7 +37635,7 @@
     "upcoming": []
    },
    "Cincinnati": {
-    "powerRating": 1.5087,
+    "powerRating": 1.5091,
     "powerRank": 60,
     "resumeScore": 0.1777,
     "resumeRank": 44,
@@ -37769,7 +37769,7 @@
     "upcoming": []
    },
    "Clemson": {
-    "powerRating": 5.8182,
+    "powerRating": 5.8179,
     "powerRank": 45,
     "resumeScore": 0.32,
     "resumeRank": 27,
@@ -38037,7 +38037,7 @@
     "upcoming": []
    },
    "Colorado": {
-    "powerRating": 3.0028,
+    "powerRating": 3.0045,
     "powerRank": 56,
     "resumeScore": 0.1334,
     "resumeRank": 53,
@@ -38148,14 +38148,14 @@
      3.23,
      3.42,
      5.59,
-     1.91,
+     1.92,
      2.11,
      0.79,
      0.78,
-     2.63,
+     2.64,
      -0.05,
      -0.14,
-     -0.72,
+     -0.71,
      1.48,
      1.38,
      3.01,
@@ -38171,7 +38171,7 @@
     "upcoming": []
    },
    "Colorado State": {
-    "powerRating": -15.6571,
+    "powerRating": -15.657,
     "powerRank": 123,
     "resumeScore": -0.1027,
     "resumeRank": 115,
@@ -38280,9 +38280,9 @@
     ],
     "trend": [
      -11.94,
-     -7.72,
+     -7.73,
      -2.74,
-     -3.12,
+     -3.11,
      -4.57,
      -8.12,
      -8.09,
@@ -38305,7 +38305,7 @@
     "upcoming": []
    },
    "Delaware": {
-    "powerRating": -10.2006,
+    "powerRating": -10.2012,
     "powerRank": 104,
     "resumeScore": -0.0484,
     "resumeRank": 107,
@@ -38425,7 +38425,7 @@
      -9.64,
      -9.69,
      -9.96,
-     -9.04,
+     -9.05,
      -10.31,
      -10.2
     ],
@@ -38573,7 +38573,7 @@
     "upcoming": []
    },
    "East Carolina": {
-    "powerRating": -9.7111,
+    "powerRating": -9.711,
     "powerRank": 102,
     "resumeScore": 0.001,
     "resumeRank": 98,
@@ -38707,7 +38707,7 @@
     "upcoming": []
    },
    "Eastern Michigan": {
-    "powerRating": -16.1344,
+    "powerRating": -16.1341,
     "powerRank": 125,
     "resumeScore": -0.1213,
     "resumeRank": 117,
@@ -38841,7 +38841,7 @@
     "upcoming": []
    },
    "Florida": {
-    "powerRating": 13.1516,
+    "powerRating": 13.1494,
     "powerRank": 23,
     "resumeScore": 0.4189,
     "resumeRank": 16,
@@ -38955,7 +38955,7 @@
      18.62,
      22.58,
      17.49,
-     13.14,
+     13.13,
      15.41,
      15.43,
      15.56,
@@ -38975,7 +38975,7 @@
     "upcoming": []
    },
    "Florida Atlantic": {
-    "powerRating": -0.7215,
+    "powerRating": -0.7216,
     "powerRank": 72,
     "resumeScore": 0.0899,
     "resumeRank": 70,
@@ -39109,7 +39109,7 @@
     "upcoming": []
    },
    "Florida International": {
-    "powerRating": -12.4751,
+    "powerRating": -12.4756,
     "powerRank": 111,
     "resumeScore": -0.0943,
     "resumeRank": 112,
@@ -39227,7 +39227,7 @@
      -6.66,
      -8.58,
      -10.97,
-     -11.52,
+     -11.53,
      -11.46,
      -12.28,
      -12.46,
@@ -39243,7 +39243,7 @@
     "upcoming": []
    },
    "Florida State": {
-    "powerRating": 1.5045,
+    "powerRating": 1.504,
     "powerRank": 61,
     "resumeScore": 0.0671,
     "resumeRank": 77,
@@ -39357,7 +39357,7 @@
      7.09,
      6.95,
      11.55,
-     8.83,
+     8.82,
      10.41,
      10.4,
      7.23,
@@ -39377,7 +39377,7 @@
     "upcoming": []
    },
    "Fresno State": {
-    "powerRating": -3.2795,
+    "powerRating": -3.2794,
     "powerRank": 82,
     "resumeScore": 0.0442,
     "resumeRank": 86,
@@ -39515,7 +39515,7 @@
     "upcoming": []
    },
    "Georgia": {
-    "powerRating": 34.8803,
+    "powerRating": 34.8788,
     "powerRank": 1,
     "resumeScore": 0.7209,
     "resumeRank": 2,
@@ -39639,7 +39639,7 @@
      29.81,
      29.84,
      26.45,
-     26.44,
+     26.43,
      26.97,
      31.25,
      32.19,
@@ -39933,7 +39933,7 @@
     "upcoming": []
    },
    "Georgia Tech": {
-    "powerRating": -2.7609,
+    "powerRating": -2.7613,
     "powerRank": 80,
     "resumeScore": 0.0022,
     "resumeRank": 97,
@@ -40067,7 +40067,7 @@
     "upcoming": []
    },
    "Hawai'i": {
-    "powerRating": -13.5832,
+    "powerRating": -13.5834,
     "powerRank": 114,
     "resumeScore": -0.1573,
     "resumeRank": 124,
@@ -40205,7 +40205,7 @@
     "upcoming": []
    },
    "Houston": {
-    "powerRating": 11.0871,
+    "powerRating": 11.0876,
     "powerRank": 29,
     "resumeScore": 0.4081,
     "resumeRank": 18,
@@ -40339,7 +40339,7 @@
     "upcoming": []
    },
    "Illinois": {
-    "powerRating": 7.7344,
+    "powerRating": 7.7371,
     "powerRank": 38,
     "resumeScore": 0.2087,
     "resumeRank": 36,
@@ -40455,13 +40455,13 @@
      5.72,
      5.71,
      5.67,
-     8.52,
+     8.53,
      8.08,
      9.77,
      9.82,
      8.69,
-     7.77,
-     7.73
+     7.78,
+     7.74
     ],
     "proj": {
      "w": 6.0,
@@ -40473,7 +40473,7 @@
     "upcoming": []
    },
    "Indiana": {
-    "powerRating": 17.1478,
+    "powerRating": 17.1498,
     "powerRank": 15,
     "resumeScore": 0.5009,
     "resumeRank": 9,
@@ -40615,7 +40615,7 @@
     "upcoming": []
    },
    "Iowa": {
-    "powerRating": 20.6729,
+    "powerRating": 20.6756,
     "powerRank": 10,
     "resumeScore": 0.4903,
     "resumeRank": 11,
@@ -40728,16 +40728,16 @@
      13.07,
      15.03,
      13.85,
-     11.54,
+     11.55,
      14.57,
      14.55,
-     12.13,
+     12.14,
      15.76,
-     17.71,
-     17.64,
+     17.72,
+     17.65,
      18.88,
      20.6,
-     20.67
+     20.68
     ],
     "proj": {
      "w": 10.0,
@@ -40749,7 +40749,7 @@
     "upcoming": []
    },
    "Iowa State": {
-    "powerRating": 5.1431,
+    "powerRating": 5.1436,
     "powerRank": 47,
     "resumeScore": 0.1559,
     "resumeRank": 50,
@@ -40859,7 +40859,7 @@
     "trend": [
      7.88,
      8.01,
-     10.48,
+     10.49,
      12.2,
      10.48,
      9.04,
@@ -40883,7 +40883,7 @@
     "upcoming": []
    },
    "Jacksonville State": {
-    "powerRating": -3.4954,
+    "powerRating": -3.4959,
     "powerRank": 83,
     "resumeScore": 0.1283,
     "resumeRank": 55,
@@ -41009,10 +41009,10 @@
      -6.48,
      -6.44,
      -4.56,
-     -3.49,
+     -3.5,
      -5.81,
      -6.75,
-     -5.12,
+     -5.13,
      -3.5
     ],
     "proj": {
@@ -41025,7 +41025,7 @@
     "upcoming": []
    },
    "James Madison": {
-    "powerRating": 3.5304,
+    "powerRating": 3.5303,
     "powerRank": 53,
     "resumeScore": 0.1335,
     "resumeRank": 52,
@@ -41159,7 +41159,7 @@
     "upcoming": []
    },
    "Kansas": {
-    "powerRating": 7.0486,
+    "powerRating": 7.0487,
     "powerRank": 39,
     "resumeScore": 0.0529,
     "resumeRank": 82,
@@ -41293,7 +41293,7 @@
     "upcoming": []
    },
    "Kansas State": {
-    "powerRating": -0.6672,
+    "powerRating": -0.6668,
     "powerRank": 71,
     "resumeScore": 0.0246,
     "resumeRank": 89,
@@ -41427,7 +41427,7 @@
     "upcoming": []
    },
    "Kennesaw State": {
-    "powerRating": -9.5058,
+    "powerRating": -9.5063,
     "powerRank": 100,
     "resumeScore": -0.047,
     "resumeRank": 106,
@@ -41561,7 +41561,7 @@
     "upcoming": []
    },
    "Kent State": {
-    "powerRating": -20.5599,
+    "powerRating": -20.5598,
     "powerRank": 131,
     "resumeScore": -0.192,
     "resumeRank": 129,
@@ -41695,7 +41695,7 @@
     "upcoming": []
    },
    "Kentucky": {
-    "powerRating": 11.4979,
+    "powerRating": 11.4883,
     "powerRank": 27,
     "resumeScore": 0.4016,
     "resumeRank": 19,
@@ -41804,20 +41804,20 @@
     ],
     "trend": [
      7.52,
-     10.99,
-     7.47,
-     10.34,
-     10.41,
-     11.26,
-     12.6,
-     13.85,
-     14.4,
-     14.46,
+     10.95,
+     7.44,
+     10.32,
+     10.39,
+     11.24,
      12.59,
-     11.79,
-     10.81,
-     11.45,
-     11.5
+     13.83,
+     14.39,
+     14.45,
+     12.57,
+     11.78,
+     10.8,
+     11.44,
+     11.49
     ],
     "proj": {
      "w": 8.0,
@@ -41829,7 +41829,7 @@
     "upcoming": []
    },
    "LSU": {
-    "powerRating": 20.2289,
+    "powerRating": 20.2269,
     "powerRank": 12,
     "resumeScore": 0.3215,
     "resumeRank": 25,
@@ -41950,7 +41950,7 @@
      21.32,
      20.76,
      19.64,
-     20.18,
+     20.17,
      20.23
     ],
     "proj": {
@@ -41963,7 +41963,7 @@
     "upcoming": []
    },
    "Liberty": {
-    "powerRating": 2.8796,
+    "powerRating": 2.8792,
     "powerRank": 57,
     "resumeScore": 0.1023,
     "resumeRank": 65,
@@ -42105,7 +42105,7 @@
     "upcoming": []
    },
    "Louisiana": {
-    "powerRating": -4.0799,
+    "powerRating": -4.0798,
     "powerRank": 88,
     "resumeScore": 0.0637,
     "resumeRank": 79,
@@ -42381,7 +42381,7 @@
     "upcoming": []
    },
    "Louisville": {
-    "powerRating": 15.5539,
+    "powerRating": 15.5525,
     "powerRank": 17,
     "resumeScore": 0.3082,
     "resumeRank": 29,
@@ -42501,7 +42501,7 @@
      13.35,
      14.9,
      14.89,
-     16.18,
+     16.17,
      15.47,
      15.55
     ],
@@ -42515,7 +42515,7 @@
     "upcoming": []
    },
    "Marshall": {
-    "powerRating": -14.2721,
+    "powerRating": -14.272,
     "powerRank": 118,
     "resumeScore": -0.0186,
     "resumeRank": 102,
@@ -42649,7 +42649,7 @@
     "upcoming": []
    },
    "Maryland": {
-    "powerRating": -0.7655,
+    "powerRating": -0.764,
     "powerRank": 73,
     "resumeScore": 0.0528,
     "resumeRank": 83,
@@ -42763,15 +42763,15 @@
      3.92,
      -2.91,
      -3.77,
-     -4.02,
+     -4.01,
      -5.07,
      -5.15,
      -4.47,
      -3.32,
      -1.45,
-     -0.92,
+     -0.91,
      -0.7,
-     -0.77
+     -0.76
     ],
     "proj": {
      "w": 4.0,
@@ -42913,7 +42913,7 @@
     "upcoming": []
    },
    "Memphis": {
-    "powerRating": -1.1999,
+    "powerRating": -1.1998,
     "powerRank": 75,
     "resumeScore": 0.0743,
     "resumeRank": 73,
@@ -43189,7 +43189,7 @@
     "upcoming": []
    },
    "Miami (OH)": {
-    "powerRating": -5.4238,
+    "powerRating": -5.4237,
     "powerRank": 92,
     "resumeScore": 0.0533,
     "resumeRank": 81,
@@ -43323,7 +43323,7 @@
     "upcoming": []
    },
    "Michigan": {
-    "powerRating": 3.0654,
+    "powerRating": 3.067,
     "powerRank": 54,
     "resumeScore": 0.1938,
     "resumeRank": 40,
@@ -43445,9 +43445,9 @@
      10.43,
      10.3,
      9.11,
-     6.1,
+     6.11,
      5.09,
-     5.42,
+     5.43,
      3.3,
      3.07
     ],
@@ -43461,7 +43461,7 @@
     "upcoming": []
    },
    "Michigan State": {
-    "powerRating": -0.1024,
+    "powerRating": -0.1002,
     "powerRank": 67,
     "resumeScore": 0.0638,
     "resumeRank": 78,
@@ -43585,7 +43585,7 @@
      0.34,
      2.25,
      2.14,
-     -0.34,
+     -0.33,
      -0.06,
      -0.1
     ],
@@ -43599,7 +43599,7 @@
     "upcoming": []
    },
    "Middle Tennessee": {
-    "powerRating": -12.856,
+    "powerRating": -12.8566,
     "powerRank": 112,
     "resumeScore": -0.0227,
     "resumeRank": 103,
@@ -43718,7 +43718,7 @@
      -13.87,
      -15.84,
      -14.83,
-     -13.17,
+     -13.18,
      -13.5,
      -12.92,
      -12.86
@@ -43733,7 +43733,7 @@
     "upcoming": []
    },
    "Minnesota": {
-    "powerRating": 0.2484,
+    "powerRating": 0.2508,
     "powerRank": 64,
     "resumeScore": 0.1906,
     "resumeRank": 42,
@@ -43847,7 +43847,7 @@
      0.75,
      3.68,
      3.6,
-     -0.89,
+     -0.88,
      -0.93,
      2.01,
      3.8,
@@ -43867,7 +43867,7 @@
     "upcoming": []
    },
    "Mississippi State": {
-    "powerRating": 3.0231,
+    "powerRating": 3.0206,
     "powerRank": 55,
     "resumeScore": 0.1273,
     "resumeRank": 56,
@@ -43988,7 +43988,7 @@
      6.07,
      3.14,
      3.7,
-     3.12,
+     3.11,
      3.02
     ],
     "proj": {
@@ -44001,7 +44001,7 @@
     "upcoming": []
    },
    "Missouri": {
-    "powerRating": 14.9903,
+    "powerRating": 14.988,
     "powerRank": 21,
     "resumeScore": 0.3085,
     "resumeRank": 28,
@@ -44116,13 +44116,13 @@
      11.88,
      16.23,
      17.88,
-     14.67,
      14.66,
-     17.12,
-     15.57,
+     14.65,
+     17.11,
+     15.56,
      15.05,
-     15.96,
-     15.0,
+     15.95,
+     14.99,
      14.99
     ],
     "proj": {
@@ -44135,7 +44135,7 @@
     "upcoming": []
    },
    "Missouri State": {
-    "powerRating": -15.0683,
+    "powerRating": -15.0687,
     "powerRank": 120,
     "resumeScore": -0.1299,
     "resumeRank": 121,
@@ -44269,7 +44269,7 @@
     "upcoming": []
    },
    "NC State": {
-    "powerRating": 0.1213,
+    "powerRating": 0.121,
     "powerRank": 65,
     "resumeScore": 0.0954,
     "resumeRank": 66,
@@ -44384,10 +44384,10 @@
      4.58,
      6.39,
      5.22,
-     5.2,
+     5.19,
      4.46,
      4.94,
-     1.0,
+     0.99,
      -0.13,
      2.36,
      0.23,
@@ -44537,7 +44537,7 @@
     ]
    },
    "Nebraska": {
-    "powerRating": 12.7271,
+    "powerRating": 12.7289,
     "powerRank": 26,
     "resumeScore": 0.1855,
     "resumeRank": 43,
@@ -44658,7 +44658,7 @@
      11.17,
      13.19,
      14.25,
-     12.67,
+     12.68,
      12.73
     ],
     "proj": {
@@ -44671,7 +44671,7 @@
     "upcoming": []
    },
    "Nevada": {
-    "powerRating": -11.7833,
+    "powerRating": -11.7834,
     "powerRank": 109,
     "resumeScore": -0.1918,
     "resumeRank": 128,
@@ -44805,7 +44805,7 @@
     "upcoming": []
    },
    "New Mexico": {
-    "powerRating": 3.8591,
+    "powerRating": 3.8582,
     "powerRank": 50,
     "resumeScore": 0.174,
     "resumeRank": 47,
@@ -44923,13 +44923,13 @@
     "trend": [
      -5.2,
      -1.54,
-     1.78,
+     1.77,
      4.04,
      4.61,
      5.91,
      5.99,
      5.65,
-     4.56,
+     4.55,
      3.04,
      5.08,
      2.91,
@@ -44947,7 +44947,7 @@
     "upcoming": []
    },
    "New Mexico State": {
-    "powerRating": -18.9266,
+    "powerRating": -18.928,
     "powerRank": 130,
     "resumeScore": -0.2135,
     "resumeRank": 130,
@@ -45058,9 +45058,9 @@
      -19.3,
      -13.55,
      -14.58,
-     -14.56,
-     -15.89,
-     -13.03,
+     -14.57,
+     -15.9,
+     -13.04,
      -15.11,
      -15.07,
      -15.21,
@@ -45081,7 +45081,7 @@
     "upcoming": []
    },
    "North Carolina": {
-    "powerRating": 8.339,
+    "powerRating": 8.3388,
     "powerRank": 36,
     "resumeScore": 0.1957,
     "resumeRank": 39,
@@ -45193,7 +45193,7 @@
      2.4,
      4.89,
      4.76,
-     4.78,
+     4.77,
      5.74,
      5.76,
      7.41,
@@ -45215,7 +45215,7 @@
     "upcoming": []
    },
    "North Dakota State": {
-    "powerRating": -1.652,
+    "powerRating": -1.6522,
     "powerRank": 77,
     "resumeScore": 0.1054,
     "resumeRank": 63,
@@ -45357,7 +45357,7 @@
     "upcoming": []
    },
    "North Texas": {
-    "powerRating": 0.5536,
+    "powerRating": 0.5537,
     "powerRank": 63,
     "resumeScore": 0.1086,
     "resumeRank": 60,
@@ -45483,7 +45483,7 @@
      4.59,
      5.17,
      4.36,
-     4.97,
+     4.98,
      2.26,
      0.6,
      0.83,
@@ -45499,7 +45499,7 @@
     "upcoming": []
    },
    "Northern Illinois": {
-    "powerRating": -23.6561,
+    "powerRating": -23.656,
     "powerRank": 136,
     "resumeScore": -0.3696,
     "resumeRank": 138,
@@ -45633,7 +45633,7 @@
     "upcoming": []
    },
    "Northwestern": {
-    "powerRating": 13.1043,
+    "powerRating": 13.1143,
     "powerRank": 24,
     "resumeScore": 0.2216,
     "resumeRank": 34,
@@ -45742,20 +45742,20 @@
     ],
     "trend": [
      6.43,
-     8.39,
-     8.38,
-     13.1,
-     13.6,
-     15.68,
-     15.36,
-     13.96,
-     14.76,
-     15.33,
-     13.75,
-     13.84,
-     12.17,
-     13.01,
-     13.1
+     8.43,
+     8.42,
+     13.13,
+     13.62,
+     15.7,
+     15.38,
+     13.98,
+     14.78,
+     15.34,
+     13.77,
+     13.85,
+     12.18,
+     13.02,
+     13.11
     ],
     "proj": {
      "w": 7.0,
@@ -45767,7 +45767,7 @@
     "upcoming": []
    },
    "Notre Dame": {
-    "powerRating": 26.2337,
+    "powerRating": 26.234,
     "powerRank": 2,
     "resumeScore": 0.5229,
     "resumeRank": 7,
@@ -45905,7 +45905,7 @@
     "upcoming": []
    },
    "Ohio": {
-    "powerRating": -9.5446,
+    "powerRating": -9.5447,
     "powerRank": 101,
     "resumeScore": 0.0056,
     "resumeRank": 96,
@@ -46039,7 +46039,7 @@
     "upcoming": []
    },
    "Ohio State": {
-    "powerRating": 21.4027,
+    "powerRating": 21.405,
     "powerRank": 9,
     "resumeScore": 0.3756,
     "resumeRank": 22,
@@ -46165,7 +46165,7 @@
      21.26,
      19.88,
      21.57,
-     21.4
+     21.41
     ],
     "proj": {
      "w": 8.0,
@@ -46177,7 +46177,7 @@
     "upcoming": []
    },
    "Oklahoma": {
-    "powerRating": 15.0359,
+    "powerRating": 15.0338,
     "powerRank": 20,
     "resumeScore": 0.4449,
     "resumeRank": 13,
@@ -46300,10 +46300,10 @@
      12.07,
      8.53,
      11.67,
-     12.76,
-     14.36,
+     12.75,
+     14.35,
      15.1,
-     15.04
+     15.03
     ],
     "proj": {
      "w": 8.0,
@@ -46315,7 +46315,7 @@
     "upcoming": []
    },
    "Oklahoma State": {
-    "powerRating": 10.7507,
+    "powerRating": 10.7512,
     "powerRank": 30,
     "resumeScore": 0.3468,
     "resumeRank": 23,
@@ -46583,7 +46583,7 @@
     "upcoming": []
    },
    "Ole Miss": {
-    "powerRating": 20.3622,
+    "powerRating": 20.3606,
     "powerRank": 11,
     "resumeScore": 0.3874,
     "resumeRank": 20,
@@ -46701,7 +46701,7 @@
      20.76,
      21.03,
      23.47,
-     20.62,
+     20.61,
      19.78,
      19.94,
      20.35,
@@ -46717,7 +46717,7 @@
     "upcoming": []
    },
    "Oregon": {
-    "powerRating": 18.2695,
+    "powerRating": 18.2719,
     "powerRank": 14,
     "resumeScore": 0.4293,
     "resumeRank": 15,
@@ -46831,14 +46831,14 @@
      22.63,
      24.65,
      24.6,
-     20.66,
+     20.67,
      19.15,
      16.06,
      15.36,
-     18.32,
-     18.61,
+     18.33,
+     18.62,
      20.66,
-     18.45,
+     18.46,
      18.27
     ],
     "proj": {
@@ -46851,7 +46851,7 @@
     "upcoming": []
    },
    "Oregon State": {
-    "powerRating": 3.7572,
+    "powerRating": 3.7573,
     "powerRank": 52,
     "resumeScore": 0.0673,
     "resumeRank": 76,
@@ -46985,7 +46985,7 @@
     "upcoming": []
    },
    "Penn State": {
-    "powerRating": 8.3202,
+    "powerRating": 8.3223,
     "powerRank": 37,
     "resumeScore": 0.1929,
     "resumeRank": 41,
@@ -47104,12 +47104,12 @@
      13.74,
      10.53,
      9.88,
-     8.7,
+     8.71,
      8.66,
      8.72,
      9.87,
      11.34,
-     8.91,
+     8.92,
      8.41,
      8.32
     ],
@@ -47123,7 +47123,7 @@
     "upcoming": []
    },
    "Pittsburgh": {
-    "powerRating": -0.3351,
+    "powerRating": -0.3353,
     "powerRank": 70,
     "resumeScore": 0.1174,
     "resumeRank": 58,
@@ -47257,7 +47257,7 @@
     "upcoming": []
    },
    "Purdue": {
-    "powerRating": -1.5999,
+    "powerRating": -1.5983,
     "powerRank": 76,
     "resumeScore": 0.0244,
     "resumeRank": 90,
@@ -47391,7 +47391,7 @@
     "upcoming": []
    },
    "Rice": {
-    "powerRating": -15.4687,
+    "powerRating": -15.4686,
     "powerRank": 122,
     "resumeScore": -0.174,
     "resumeRank": 125,
@@ -47525,7 +47525,7 @@
     "upcoming": []
    },
    "Rutgers": {
-    "powerRating": -3.8955,
+    "powerRating": -3.8935,
     "powerRank": 87,
     "resumeScore": -0.0145,
     "resumeRank": 101,
@@ -47642,12 +47642,12 @@
      -1.92,
      -0.83,
      -2.24,
-     -2.6,
+     -2.59,
      -3.05,
-     -5.19,
+     -5.18,
      -3.13,
      -3.76,
-     -3.9
+     -3.89
     ],
     "proj": {
      "w": 3.0,
@@ -47793,7 +47793,7 @@
     "upcoming": []
    },
    "Sacramento State": {
-    "powerRating": -24.6894,
+    "powerRating": -24.6893,
     "powerRank": 137,
     "resumeScore": -0.2884,
     "resumeRank": 135,
@@ -47927,7 +47927,7 @@
     "upcoming": []
    },
    "Sam Houston": {
-    "powerRating": -22.7226,
+    "powerRating": -22.7231,
     "powerRank": 135,
     "resumeScore": -0.2634,
     "resumeRank": 133,
@@ -48203,7 +48203,7 @@
     "upcoming": []
    },
    "San Jos\u00e9 State": {
-    "powerRating": -13.655,
+    "powerRating": -13.6551,
     "powerRank": 115,
     "resumeScore": -0.1271,
     "resumeRank": 120,
@@ -48345,7 +48345,7 @@
     "upcoming": []
    },
    "South Alabama": {
-    "powerRating": -10.2327,
+    "powerRating": -10.233,
     "powerRank": 105,
     "resumeScore": -0.0131,
     "resumeRank": 100,
@@ -48479,7 +48479,7 @@
     "upcoming": []
    },
    "South Carolina": {
-    "powerRating": 9.6006,
+    "powerRating": 9.5986,
     "powerRank": 34,
     "resumeScore": 0.2483,
     "resumeRank": 33,
@@ -48595,12 +48595,12 @@
      6.99,
      11.25,
      11.23,
-     13.14,
+     13.13,
      16.42,
-     15.46,
+     15.45,
      11.18,
      10.45,
-     9.65,
+     9.64,
      9.6
     ],
     "proj": {
@@ -48733,7 +48733,7 @@
      0.33,
      -1.3,
      -3.35,
-     -5.31,
+     -5.3,
      -5.3,
      -5.46
     ],
@@ -48747,7 +48747,7 @@
     "upcoming": []
    },
    "Southern Miss": {
-    "powerRating": -15.764,
+    "powerRating": -15.7641,
     "powerRank": 124,
     "resumeScore": -0.1419,
     "resumeRank": 123,
@@ -48881,7 +48881,7 @@
     "upcoming": []
    },
    "Stanford": {
-    "powerRating": -0.0381,
+    "powerRating": -0.0382,
     "powerRank": 66,
     "resumeScore": 0.1748,
     "resumeRank": 46,
@@ -49015,7 +49015,7 @@
     "upcoming": []
    },
    "Syracuse": {
-    "powerRating": -0.2022,
+    "powerRating": -0.2023,
     "powerRank": 68,
     "resumeScore": 0.106,
     "resumeRank": 62,
@@ -49134,8 +49134,8 @@
      1.98,
      2.47,
      1.98,
-     2.56,
-     0.68,
+     2.55,
+     0.67,
      -0.23,
      -0.2
     ],
@@ -49149,7 +49149,7 @@
     "upcoming": []
    },
    "TCU": {
-    "powerRating": 6.56,
+    "powerRating": 6.5603,
     "powerRank": 41,
     "resumeScore": 0.1295,
     "resumeRank": 54,
@@ -49283,7 +49283,7 @@
     "upcoming": []
    },
    "Temple": {
-    "powerRating": -13.7461,
+    "powerRating": -13.7459,
     "powerRank": 116,
     "resumeScore": -0.1236,
     "resumeRank": 119,
@@ -49417,7 +49417,7 @@
     "upcoming": []
    },
    "Tennessee": {
-    "powerRating": 22.9887,
+    "powerRating": 22.9864,
     "powerRank": 6,
     "resumeScore": 0.5537,
     "resumeRank": 4,
@@ -49535,8 +49535,8 @@
      20.39,
      18.69,
      18.71,
-     20.89,
-     21.79,
+     20.88,
+     21.78,
      23.04,
      22.89,
      22.99
@@ -49551,7 +49551,7 @@
     "upcoming": []
    },
    "Texas": {
-    "powerRating": 23.8439,
+    "powerRating": 23.8426,
     "powerRank": 5,
     "resumeScore": 0.6561,
     "resumeRank": 3,
@@ -49679,7 +49679,7 @@
      25.38,
      22.88,
      20.22,
-     20.24,
+     20.23,
      20.96,
      22.41,
      22.9,
@@ -49697,7 +49697,7 @@
     "upcoming": []
    },
    "Texas A&M": {
-    "powerRating": 9.1827,
+    "powerRating": 9.1807,
     "powerRank": 35,
     "resumeScore": 0.0625,
     "resumeRank": 80,
@@ -49809,16 +49809,16 @@
      23.66,
      24.47,
      18.66,
-     14.42,
+     14.41,
      16.53,
-     13.62,
+     13.61,
      13.51,
      13.58,
      13.47,
-     12.7,
+     12.69,
      11.44,
      9.53,
-     9.4,
+     9.39,
      9.18
     ],
     "proj": {
@@ -49965,7 +49965,7 @@
     "upcoming": []
    },
    "Texas Tech": {
-    "powerRating": 18.372,
+    "powerRating": 18.3725,
     "powerRank": 13,
     "resumeScore": 0.5393,
     "resumeRank": 6,
@@ -50249,7 +50249,7 @@
     "upcoming": []
    },
    "Troy": {
-    "powerRating": -17.0619,
+    "powerRating": -17.062,
     "powerRank": 128,
     "resumeScore": -0.1216,
     "resumeRank": 118,
@@ -50655,7 +50655,7 @@
     "upcoming": []
    },
    "UAB": {
-    "powerRating": -9.1934,
+    "powerRating": -9.1933,
     "powerRank": 99,
     "resumeScore": -0.0361,
     "resumeRank": 105,
@@ -50789,7 +50789,7 @@
     "upcoming": []
    },
    "UCF": {
-    "powerRating": 2.1364,
+    "powerRating": 2.1369,
     "powerRank": 58,
     "resumeScore": 0.2063,
     "resumeRank": 38,
@@ -50923,7 +50923,7 @@
     "upcoming": []
    },
    "UCLA": {
-    "powerRating": 10.354,
+    "powerRating": 10.3555,
     "powerRank": 32,
     "resumeScore": 0.4356,
     "resumeRank": 14,
@@ -51057,7 +51057,7 @@
      15.53,
      14.08,
      10.33,
-     10.35
+     10.36
     ],
     "proj": {
      "w": 10.0,
@@ -51203,7 +51203,7 @@
     "upcoming": []
    },
    "UL Monroe": {
-    "powerRating": -21.9802,
+    "powerRating": -21.9803,
     "powerRank": 134,
     "resumeScore": -0.3352,
     "resumeRank": 137,
@@ -51337,7 +51337,7 @@
     "upcoming": []
    },
    "UNLV": {
-    "powerRating": -5.5199,
+    "powerRating": -5.52,
     "powerRank": 94,
     "resumeScore": 0.0922,
     "resumeRank": 67,
@@ -51475,7 +51475,7 @@
     "upcoming": []
    },
    "USC": {
-    "powerRating": 15.4338,
+    "powerRating": 15.4353,
     "powerRank": 18,
     "resumeScore": 0.4125,
     "resumeRank": 17,
@@ -51597,11 +51597,11 @@
      13.07,
      11.09,
      13.31,
-     13.22,
-     12.25,
+     13.23,
+     12.26,
      11.77,
      15.53,
-     15.43
+     15.44
     ],
     "proj": {
      "w": 9.0,
@@ -51613,7 +51613,7 @@
     "upcoming": []
    },
    "UTEP": {
-    "powerRating": -26.6273,
+    "powerRating": -26.6274,
     "powerRank": 138,
     "resumeScore": -0.2651,
     "resumeRank": 134,
@@ -51722,7 +51722,7 @@
     ],
     "trend": [
      -16.99,
-     -18.33,
+     -18.34,
      -13.23,
      -15.34,
      -17.04,
@@ -51889,7 +51889,7 @@
     "upcoming": []
    },
    "Utah": {
-    "powerRating": 21.7354,
+    "powerRating": 21.7358,
     "powerRank": 8,
     "resumeScore": 0.7252,
     "resumeRank": 1,
@@ -52031,7 +52031,7 @@
     "upcoming": []
    },
    "Utah State": {
-    "powerRating": -4.6683,
+    "powerRating": -4.6682,
     "powerRank": 90,
     "resumeScore": -0.067,
     "resumeRank": 108,
@@ -52142,7 +52142,7 @@
      -7.56,
      -11.39,
      -7.57,
-     -7.84,
+     -7.83,
      -8.22,
      -8.63,
      -8.15,
@@ -52165,7 +52165,7 @@
     "upcoming": []
    },
    "Vanderbilt": {
-    "powerRating": 3.8996,
+    "powerRating": 3.8974,
     "powerRank": 49,
     "resumeScore": 0.0453,
     "resumeRank": 84,
@@ -52299,7 +52299,7 @@
     "upcoming": []
    },
    "Virginia": {
-    "powerRating": 7.009,
+    "powerRating": 7.0089,
     "powerRank": 40,
     "resumeScore": 0.1777,
     "resumeRank": 45,
@@ -52567,7 +52567,7 @@
     "upcoming": []
    },
    "Wake Forest": {
-    "powerRating": 24.6647,
+    "powerRating": 24.6646,
     "powerRank": 3,
     "resumeScore": 0.5426,
     "resumeRank": 5,
@@ -52709,7 +52709,7 @@
     "upcoming": []
    },
    "Washington": {
-    "powerRating": 10.072,
+    "powerRating": 10.0737,
     "powerRank": 33,
     "resumeScore": 0.324,
     "resumeRank": 24,
@@ -52818,13 +52818,13 @@
     ],
     "trend": [
      15.28,
-     13.64,
+     13.63,
      9.83,
      9.72,
      6.27,
      7.64,
      6.18,
-     7.38,
+     7.39,
      7.31,
      9.05,
      7.6,
@@ -52843,7 +52843,7 @@
     "upcoming": []
    },
    "Washington State": {
-    "powerRating": -6.0049,
+    "powerRating": -6.006,
     "powerRank": 96,
     "resumeScore": -0.0983,
     "resumeRank": 113,
@@ -52953,19 +52953,19 @@
     "trend": [
      -1.39,
      -1.6,
-     -6.41,
+     -6.4,
      -2.75,
      -2.24,
      -6.18,
      -6.18,
      -6.99,
-     -8.32,
+     -8.33,
      -8.12,
-     -8.18,
+     -8.19,
      -4.49,
      -5.93,
      -5.94,
-     -6.0
+     -6.01
     ],
     "proj": {
      "w": 3.0,
@@ -52977,7 +52977,7 @@
     "upcoming": []
    },
    "West Virginia": {
-    "powerRating": 1.7825,
+    "powerRating": 1.7829,
     "powerRank": 59,
     "resumeScore": 0.122,
     "resumeRank": 57,
@@ -53111,7 +53111,7 @@
     "upcoming": []
    },
    "Western Kentucky": {
-    "powerRating": -14.4779,
+    "powerRating": -14.4793,
     "powerRank": 119,
     "resumeScore": -0.1375,
     "resumeRank": 122,
@@ -53223,13 +53223,13 @@
      -15.74,
      -15.64,
      -16.02,
-     -11.03,
+     -11.04,
      -15.62,
      -12.79,
      -11.91,
      -11.92,
      -14.32,
-     -15.19,
+     -15.2,
      -12.87,
      -14.07,
      -14.41,
@@ -53245,7 +53245,7 @@
     "upcoming": []
    },
    "Western Michigan": {
-    "powerRating": -4.6436,
+    "powerRating": -4.6435,
     "powerRank": 89,
     "resumeScore": 0.0228,
     "resumeRank": 91,
@@ -53379,7 +53379,7 @@
     "upcoming": []
    },
    "Wisconsin": {
-    "powerRating": 12.7802,
+    "powerRating": 12.7819,
     "powerRank": 25,
     "resumeScore": 0.2772,
     "resumeRank": 32,
@@ -53493,9 +53493,9 @@
      8.16,
      9.4,
      11.59,
-     11.61,
+     11.62,
      10.28,
-     12.95,
+     12.96,
      10.63,
      11.0,
      9.46,
@@ -53513,7 +53513,7 @@
     "upcoming": []
    },
    "Wyoming": {
-    "powerRating": -10.6029,
+    "powerRating": -10.603,
     "powerRank": 106,
     "resumeScore": -0.0269,
     "resumeRank": 104,
