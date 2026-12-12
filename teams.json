@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-12T12:07:29.602533+00:00",
+ "updatedAt": "2026-12-12T19:07:26.281093+00:00",
  "through": "games through Sat, Dec 5",
  "teams": {
   "Air Force": {
@@ -21607,7 +21607,7 @@
     "home": "Army",
     "away": "Navy",
     "neutral": true,
-    "line": -2.75,
+    "line": -3.0,
     "model": 3.6
    }
   ]
@@ -34328,7 +34328,7 @@
      "neutral": true,
      "start": "2026-12-12T20:00:00.000Z",
      "model": 3.6,
-     "line": -2.75,
+     "line": -3.0,
      "id": 401862844,
      "hp": null,
      "ap": null
@@ -34482,7 +34482,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": -4.5,
+   "line": -4.25,
    "model": -1.7,
    "hp": null,
    "ap": null
@@ -34692,7 +34692,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": -2.25,
+   "line": -3.0,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34767,7 +34767,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 1.25,
+   "line": 2.5,
    "model": -3.3,
    "hp": null,
    "ap": null
@@ -34902,7 +34902,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -3.0,
+   "line": -3.25,
    "model": 0.9,
    "hp": null,
    "ap": null
@@ -34940,7 +34940,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-12T12:07:29.602533+00:00",
+  "updatedAt": "2026-12-12T19:07:26.281093+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.6043,
