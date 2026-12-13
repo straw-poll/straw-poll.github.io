@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-13T06:07:32.205690+00:00",
+ "updatedAt": "2026-12-13T20:07:24.934044+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34417,7 +34417,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": 13.75,
+   "line": 14.0,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34462,7 +34462,7 @@
    "venue": "DKR-Texas Memorial Stadium",
    "city": "Austin",
    "state": "TX",
-   "line": 20.5,
+   "line": 18.75,
    "model": 20.8,
    "hp": null,
    "ap": null
@@ -34492,7 +34492,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": -4.25,
+   "line": -4.5,
    "model": -1.5,
    "hp": null,
    "ap": null
@@ -34582,7 +34582,7 @@
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth",
    "state": "TX",
-   "line": 7.75,
+   "line": 8.25,
    "model": -4.8,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-13T06:07:32.205690+00:00",
+  "updatedAt": "2026-12-13T20:07:24.934044+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
