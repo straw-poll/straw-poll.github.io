@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-13T01:07:50.769453+00:00",
+ "updatedAt": "2026-12-13T04:07:23.915718+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34417,7 +34417,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": 13.5,
+   "line": 13.75,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34942,7 +34942,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 6.5,
+   "line": 6.25,
    "model": 15.9,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-13T01:07:50.769453+00:00",
+  "updatedAt": "2026-12-13T04:07:23.915718+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.472,
