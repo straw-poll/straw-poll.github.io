@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-14T12:07:29.666682+00:00",
+ "updatedAt": "2026-12-15T12:07:40.311601+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34357,7 +34357,7 @@
    "venue": "Cramton Bowl",
    "city": "Montgomery",
    "state": "AL",
-   "line": 6.0,
+   "line": 3.75,
    "model": 8.3,
    "hp": null,
    "ap": null
@@ -34372,7 +34372,7 @@
    "venue": "Ford Center At The Star",
    "city": "Frisco",
    "state": "TX",
-   "line": 11.75,
+   "line": 13.0,
    "model": 8.7,
    "hp": null,
    "ap": null
@@ -34402,7 +34402,7 @@
    "venue": "FAU Stadium",
    "city": "Boca Raton",
    "state": "FL",
-   "line": -2.5,
+   "line": -2.25,
    "model": 5.8,
    "hp": null,
    "ap": null
@@ -34432,7 +34432,7 @@
    "venue": "LaVell Edwards Stadium",
    "city": "Provo",
    "state": "UT",
-   "line": 1.5,
+   "line": 0.25,
    "model": 4.0,
    "hp": null,
    "ap": null
@@ -34447,7 +34447,7 @@
    "venue": "Neyland Stadium",
    "city": "Knoxville",
    "state": "TN",
-   "line": 4.0,
+   "line": 4.5,
    "model": 5.5,
    "hp": null,
    "ap": null
@@ -34492,7 +34492,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": -4.5,
+   "line": -6.25,
    "model": -1.5,
    "hp": null,
    "ap": null
@@ -34507,7 +34507,7 @@
    "venue": "Albertsons Stadium",
    "city": "Boise",
    "state": "ID",
-   "line": 12.5,
+   "line": 13.5,
    "model": 10.3,
    "hp": null,
    "ap": null
@@ -34762,7 +34762,7 @@
    "venue": "Protective Stadium",
    "city": "Birmingham",
    "state": "AL",
-   "line": 12.0,
+   "line": 14.5,
    "model": 20.1,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 4.0,
+   "line": 3.5,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-14T12:07:29.666682+00:00",
+  "updatedAt": "2026-12-15T12:07:40.311601+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
