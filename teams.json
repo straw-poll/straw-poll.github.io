@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-15T12:07:40.311601+00:00",
+ "updatedAt": "2026-12-16T02:07:28.364689+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34357,10 +34357,10 @@
    "venue": "Cramton Bowl",
    "city": "Montgomery",
    "state": "AL",
-   "line": 3.75,
+   "line": 3.5,
    "model": 8.3,
-   "hp": null,
-   "ap": null
+   "hp": 29,
+   "ap": 23
   },
   {
    "id": 401874404,
@@ -34372,7 +34372,7 @@
    "venue": "Ford Center At The Star",
    "city": "Frisco",
    "state": "TX",
-   "line": 13.0,
+   "line": 13.5,
    "model": 8.7,
    "hp": null,
    "ap": null
@@ -34432,7 +34432,7 @@
    "venue": "LaVell Edwards Stadium",
    "city": "Provo",
    "state": "UT",
-   "line": 0.25,
+   "line": -1.25,
    "model": 4.0,
    "hp": null,
    "ap": null
@@ -34447,7 +34447,7 @@
    "venue": "Neyland Stadium",
    "city": "Knoxville",
    "state": "TN",
-   "line": 4.5,
+   "line": 4.75,
    "model": 5.5,
    "hp": null,
    "ap": null
@@ -34477,7 +34477,7 @@
    "venue": "Hard Rock Stadium",
    "city": "Miami Gardens",
    "state": "FL",
-   "line": 7.0,
+   "line": 7.5,
    "model": 7.4,
    "hp": null,
    "ap": null
@@ -34552,7 +34552,7 @@
    "venue": "Independence Stadium",
    "city": "Shreveport",
    "state": "FL",
-   "line": 6.0,
+   "line": 6.25,
    "model": 4.6,
    "hp": null,
    "ap": null
@@ -34582,7 +34582,7 @@
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth",
    "state": "TX",
-   "line": 8.25,
+   "line": 8.5,
    "model": -4.8,
    "hp": null,
    "ap": null
@@ -34672,7 +34672,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -3.75,
+   "line": -3.5,
    "model": -4.3,
    "hp": null,
    "ap": null
@@ -34777,7 +34777,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 2.5,
+   "line": 2.25,
    "model": -3.7,
    "hp": null,
    "ap": null
@@ -34807,7 +34807,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 7.5,
+   "line": 7.25,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 3.0,
+   "line": 2.75,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34837,7 +34837,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": -3.0,
+   "line": -2.5,
    "model": -3.6,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -4.0,
+   "line": -7.0,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -34942,7 +34942,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 6.25,
+   "line": 6.5,
    "model": 15.9,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-15T12:07:40.311601+00:00",
+  "updatedAt": "2026-12-16T02:07:28.364689+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
