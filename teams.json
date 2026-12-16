@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-16T02:07:28.364689+00:00",
+ "updatedAt": "2026-12-16T12:07:36.511245+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34374,8 +34374,8 @@
    "state": "TX",
    "line": 13.5,
    "model": 8.7,
-   "hp": null,
-   "ap": null
+   "hp": 44,
+   "ap": 35
   },
   {
    "id": 401932016,
@@ -34447,7 +34447,7 @@
    "venue": "Neyland Stadium",
    "city": "Knoxville",
    "state": "TN",
-   "line": 4.75,
+   "line": 4.5,
    "model": 5.5,
    "hp": null,
    "ap": null
@@ -34777,7 +34777,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 2.25,
+   "line": 2.5,
    "model": -3.7,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 2.75,
+   "line": 3.0,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-16T02:07:28.364689+00:00",
+  "updatedAt": "2026-12-16T12:07:36.511245+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
