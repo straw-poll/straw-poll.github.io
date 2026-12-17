@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-16T12:07:36.511245+00:00",
+ "updatedAt": "2026-12-17T12:07:34.363014+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34387,10 +34387,10 @@
    "venue": "Hiram Bithorn Stadium",
    "city": null,
    "state": null,
-   "line": 4.0,
+   "line": 2.75,
    "model": 7.1,
-   "hp": null,
-   "ap": null
+   "hp": 38,
+   "ap": 7
   },
   {
    "id": 401874405,
@@ -34417,7 +34417,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": 14.0,
+   "line": 15.25,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34477,7 +34477,7 @@
    "venue": "Hard Rock Stadium",
    "city": "Miami Gardens",
    "state": "FL",
-   "line": 7.5,
+   "line": 8.0,
    "model": 7.4,
    "hp": null,
    "ap": null
@@ -34537,7 +34537,7 @@
    "venue": "FBC Mortgage Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 7.25,
+   "line": 8.75,
    "model": 10.8,
    "hp": null,
    "ap": null
@@ -34567,7 +34567,7 @@
    "venue": "Caesars Superdome",
    "city": "New Orleans",
    "state": "LA",
-   "line": -2.5,
+   "line": -2.75,
    "model": -0.9,
    "hp": null,
    "ap": null
@@ -34702,7 +34702,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": -3.0,
+   "line": -3.25,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 3.0,
+   "line": 2.75,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34897,7 +34897,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -3.75,
+   "line": -3.5,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -7.0,
+   "line": -7.25,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -34927,7 +34927,7 @@
    "venue": "Arizona Stadium",
    "city": "Tucson",
    "state": "AZ",
-   "line": 10.25,
+   "line": 10.5,
    "model": 8.9,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-16T12:07:36.511245+00:00",
+  "updatedAt": "2026-12-17T12:07:34.363014+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
