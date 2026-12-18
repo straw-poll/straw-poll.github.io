@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-18T04:37:33.491846+00:00",
+ "updatedAt": "2026-12-18T12:07:38.144359+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34462,7 +34462,7 @@
    "venue": "DKR-Texas Memorial Stadium",
    "city": "Austin",
    "state": "TX",
-   "line": 18.0,
+   "line": 17.75,
    "model": 20.8,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-18T04:37:33.491846+00:00",
+  "updatedAt": "2026-12-18T12:07:38.144359+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
