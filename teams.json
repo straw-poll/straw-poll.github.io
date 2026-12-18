@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-17T12:07:34.363014+00:00",
+ "updatedAt": "2026-12-18T04:37:33.491846+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34402,7 +34402,7 @@
    "venue": "FAU Stadium",
    "city": "Boca Raton",
    "state": "FL",
-   "line": -2.25,
+   "line": -1.5,
    "model": 5.8,
    "hp": null,
    "ap": null
@@ -34417,7 +34417,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": 15.25,
+   "line": 16.0,
    "model": 23.5,
    "hp": null,
    "ap": null
@@ -34447,7 +34447,7 @@
    "venue": "Neyland Stadium",
    "city": "Knoxville",
    "state": "TN",
-   "line": 4.5,
+   "line": 4.0,
    "model": 5.5,
    "hp": null,
    "ap": null
@@ -34462,7 +34462,7 @@
    "venue": "DKR-Texas Memorial Stadium",
    "city": "Austin",
    "state": "TX",
-   "line": 18.75,
+   "line": 18.0,
    "model": 20.8,
    "hp": null,
    "ap": null
@@ -34477,7 +34477,7 @@
    "venue": "Hard Rock Stadium",
    "city": "Miami Gardens",
    "state": "FL",
-   "line": 8.0,
+   "line": 7.0,
    "model": 7.4,
    "hp": null,
    "ap": null
@@ -34492,7 +34492,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": -6.25,
+   "line": -6.5,
    "model": -1.5,
    "hp": null,
    "ap": null
@@ -34537,7 +34537,7 @@
    "venue": "FBC Mortgage Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 8.75,
+   "line": 10.75,
    "model": 10.8,
    "hp": null,
    "ap": null
@@ -34552,7 +34552,7 @@
    "venue": "Independence Stadium",
    "city": "Shreveport",
    "state": "FL",
-   "line": 6.25,
+   "line": 8.25,
    "model": 4.6,
    "hp": null,
    "ap": null
@@ -34582,7 +34582,7 @@
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth",
    "state": "TX",
-   "line": 8.5,
+   "line": 9.5,
    "model": -4.8,
    "hp": null,
    "ap": null
@@ -34657,7 +34657,7 @@
    "venue": "Yankee Stadium",
    "city": "New York",
    "state": "NY",
-   "line": 1.5,
+   "line": 1.75,
    "model": 4.7,
    "hp": null,
    "ap": null
@@ -34672,7 +34672,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -3.5,
+   "line": -5.25,
    "model": -4.3,
    "hp": null,
    "ap": null
@@ -34702,7 +34702,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": -3.25,
+   "line": -3.75,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34717,7 +34717,7 @@
    "venue": "Mountain America Stadium",
    "city": "Tempe",
    "state": "AZ",
-   "line": 3.25,
+   "line": 3.0,
    "model": 1.1,
    "hp": null,
    "ap": null
@@ -34732,7 +34732,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": 3.5,
+   "line": 2.5,
    "model": 0.6,
    "hp": null,
    "ap": null
@@ -34747,7 +34747,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 4.5,
+   "line": 5.0,
    "model": 8.5,
    "hp": null,
    "ap": null
@@ -34807,7 +34807,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 7.25,
+   "line": 7.5,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34897,7 +34897,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -3.5,
+   "line": -3.25,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -7.25,
+   "line": -7.5,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -34942,7 +34942,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 6.5,
+   "line": 7.0,
    "model": 15.9,
    "hp": null,
    "ap": null
@@ -34950,7 +34950,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-17T12:07:34.363014+00:00",
+  "updatedAt": "2026-12-18T04:37:33.491846+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
