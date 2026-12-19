@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-19T19:07:39.715823+00:00",
+ "updatedAt": "2026-12-19T22:07:37.747453+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34449,8 +34449,8 @@
    "state": "TN",
    "line": 3.5,
    "model": 5.5,
-   "hp": null,
-   "ap": null
+   "hp": 24,
+   "ap": 25
   },
   {
    "id": 401874297,
@@ -34462,7 +34462,7 @@
    "venue": "DKR-Texas Memorial Stadium",
    "city": "Austin",
    "state": "TX",
-   "line": 18.5,
+   "line": 18.75,
    "model": 20.8,
    "hp": null,
    "ap": null
@@ -34477,7 +34477,7 @@
    "venue": "Hard Rock Stadium",
    "city": "Miami Gardens",
    "state": "FL",
-   "line": 7.75,
+   "line": 8.25,
    "model": 7.4,
    "hp": null,
    "ap": null
@@ -34965,7 +34965,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-19T19:07:39.715823+00:00",
+  "updatedAt": "2026-12-19T22:07:37.747453+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
