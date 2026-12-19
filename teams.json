@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-19T04:37:31.095144+00:00",
+ "updatedAt": "2026-12-19T12:07:37.615963+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34627,7 +34627,7 @@
    "venue": "University Stadium (NM)",
    "city": "Albuquerque",
    "state": "NM",
-   "line": -2.5,
+   "line": -2.0,
    "model": -2.4,
    "hp": null,
    "ap": null
@@ -34888,6 +34888,21 @@
    "ap": null
   },
   {
+   "id": 401874342,
+   "name": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
+   "start": "2027-01-01T21:00:00.000Z",
+   "home": "Georgia",
+   "away": "BYU",
+   "neutral": true,
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta",
+   "state": "GA",
+   "line": 17.5,
+   "model": 21.8,
+   "hp": null,
+   "ap": null
+  },
+  {
    "id": 401874432,
    "name": "Ethos Citrus Bowl",
    "start": "2027-01-02T17:00:00.000Z",
@@ -34950,7 +34965,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-19T04:37:31.095144+00:00",
+  "updatedAt": "2026-12-19T12:07:37.615963+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
