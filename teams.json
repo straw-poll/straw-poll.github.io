@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-19T12:07:37.615963+00:00",
+ "updatedAt": "2026-12-19T19:07:39.715823+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34447,7 +34447,7 @@
    "venue": "Neyland Stadium",
    "city": "Knoxville",
    "state": "TN",
-   "line": 3.75,
+   "line": 3.5,
    "model": 5.5,
    "hp": null,
    "ap": null
@@ -34462,7 +34462,7 @@
    "venue": "DKR-Texas Memorial Stadium",
    "city": "Austin",
    "state": "TX",
-   "line": 17.5,
+   "line": 18.5,
    "model": 20.8,
    "hp": null,
    "ap": null
@@ -34492,7 +34492,7 @@
    "venue": "Brooks Stadium (SC)",
    "city": "Conway",
    "state": "SC",
-   "line": -6.75,
+   "line": -7.0,
    "model": -1.5,
    "hp": null,
    "ap": null
@@ -34612,7 +34612,7 @@
    "venue": "Ford Center At The Star",
    "city": "Frisco",
    "state": "TX",
-   "line": -3.0,
+   "line": -3.25,
    "model": 0.8,
    "hp": null,
    "ap": null
@@ -34627,7 +34627,7 @@
    "venue": "University Stadium (NM)",
    "city": "Albuquerque",
    "state": "NM",
-   "line": -2.0,
+   "line": -2.5,
    "model": -2.4,
    "hp": null,
    "ap": null
@@ -34965,7 +34965,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-19T12:07:37.615963+00:00",
+  "updatedAt": "2026-12-19T19:07:39.715823+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
