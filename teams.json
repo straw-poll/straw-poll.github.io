@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-20T04:07:45.358888+00:00",
+ "updatedAt": "2026-12-20T06:07:46.599897+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34479,8 +34479,8 @@
    "state": "FL",
    "line": 8.5,
    "model": 7.4,
-   "hp": null,
-   "ap": null
+   "hp": 35,
+   "ap": 33
   },
   {
    "id": 401874407,
@@ -34597,7 +34597,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 1.75,
+   "line": 1.5,
    "model": 3.1,
    "hp": null,
    "ap": null
@@ -34965,7 +34965,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-20T04:07:45.358888+00:00",
+  "updatedAt": "2026-12-20T06:07:46.599897+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
