@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-20T01:07:51.069858+00:00",
+ "updatedAt": "2026-12-20T04:07:45.358888+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34897,7 +34897,7 @@
    "venue": "Mercedes-Benz Stadium",
    "city": "Atlanta",
    "state": "GA",
-   "line": 17.5,
+   "line": 17.25,
    "model": 21.8,
    "hp": null,
    "ap": null
@@ -34965,7 +34965,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-20T01:07:51.069858+00:00",
+  "updatedAt": "2026-12-20T04:07:45.358888+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
