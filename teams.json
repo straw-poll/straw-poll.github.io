@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-20T20:07:37.617820+00:00",
+ "updatedAt": "2026-12-21T12:07:41.289416+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34507,7 +34507,7 @@
    "venue": "Albertsons Stadium",
    "city": "Boise",
    "state": "ID",
-   "line": 13.75,
+   "line": 14.0,
    "model": 10.3,
    "hp": null,
    "ap": null
@@ -34552,7 +34552,7 @@
    "venue": "Independence Stadium",
    "city": "Shreveport",
    "state": "FL",
-   "line": 8.75,
+   "line": 9.75,
    "model": 4.6,
    "hp": null,
    "ap": null
@@ -34627,7 +34627,7 @@
    "venue": "University Stadium (NM)",
    "city": "Albuquerque",
    "state": "NM",
-   "line": -2.5,
+   "line": -1.75,
    "model": -2.4,
    "hp": null,
    "ap": null
@@ -34642,7 +34642,7 @@
    "venue": "Clarence T.C. Ching Athletics Complex",
    "city": "Honolulu",
    "state": "HI",
-   "line": 2.25,
+   "line": 2.5,
    "model": -0.6,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 2.75,
+   "line": 3.0,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34837,7 +34837,7 @@
    "venue": "State Farm Stadium",
    "city": "Glendale",
    "state": "AZ",
-   "line": null,
+   "line": -1,
    "model": 2.9,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "AT&T Stadium",
    "city": "Arlington",
    "state": "TX",
-   "line": 10.0,
+   "line": 9.25,
    "model": 5.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-20T20:07:37.617820+00:00",
+  "updatedAt": "2026-12-21T12:07:41.289416+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
