@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-23T02:07:41.582979+00:00",
+ "updatedAt": "2026-12-23T12:07:41.690549+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34554,8 +34554,8 @@
    "state": "FL",
    "line": 9.75,
    "model": 4.6,
-   "hp": null,
-   "ap": null
+   "hp": 41,
+   "ap": 23
   },
   {
    "id": 401874412,
@@ -34567,7 +34567,7 @@
    "venue": "Caesars Superdome",
    "city": "New Orleans",
    "state": "LA",
-   "line": -3.0,
+   "line": -3.5,
    "model": -0.9,
    "hp": null,
    "ap": null
@@ -34732,7 +34732,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": 2.25,
+   "line": 1.75,
    "model": 0.6,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 3.0,
+   "line": 3.25,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "AT&T Stadium",
    "city": "Arlington",
    "state": "TX",
-   "line": 9.25,
+   "line": 9.5,
    "model": 5.1,
    "hp": null,
    "ap": null
@@ -34927,7 +34927,7 @@
    "venue": "Mercedes-Benz Stadium",
    "city": "Atlanta",
    "state": "GA",
-   "line": 17.25,
+   "line": 17.5,
    "model": 21.8,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-23T02:07:41.582979+00:00",
+  "updatedAt": "2026-12-23T12:07:41.690549+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
