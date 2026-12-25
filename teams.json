@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-24T12:07:35.085201+00:00",
+ "updatedAt": "2026-12-25T04:37:34.283960+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34627,10 +34627,10 @@
    "venue": "University Stadium (NM)",
    "city": "Albuquerque",
    "state": "NM",
-   "line": -1.25,
+   "line": -1.5,
    "model": -2.4,
-   "hp": null,
-   "ap": null
+   "hp": 26,
+   "ap": 34
   },
   {
    "id": 401874416,
@@ -34642,10 +34642,10 @@
    "venue": "Clarence T.C. Ching Athletics Complex",
    "city": "Honolulu",
    "state": "HI",
-   "line": 3.0,
+   "line": 7.0,
    "model": -0.6,
-   "hp": null,
-   "ap": null
+   "hp": 47,
+   "ap": 25
   },
   {
    "id": 401874417,
@@ -34672,7 +34672,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -4.75,
+   "line": -5.5,
    "model": -4.3,
    "hp": null,
    "ap": null
@@ -34687,7 +34687,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte",
    "state": "NC",
-   "line": 6.75,
+   "line": 7.0,
    "model": 2.9,
    "hp": null,
    "ap": null
@@ -34747,7 +34747,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 5.5,
+   "line": 5.75,
    "model": 8.5,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 3.25,
+   "line": 3.0,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "AT&T Stadium",
    "city": "Arlington",
    "state": "TX",
-   "line": 9.75,
+   "line": 10.0,
    "model": 5.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-24T12:07:35.085201+00:00",
+  "updatedAt": "2026-12-25T04:37:34.283960+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
