@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-25T12:07:40.942345+00:00",
+ "updatedAt": "2026-12-26T04:37:30.776578+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34672,7 +34672,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -5.75,
+   "line": -6.5,
    "model": -4.3,
    "hp": null,
    "ap": null
@@ -34687,7 +34687,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte",
    "state": "NC",
-   "line": 7.0,
+   "line": 7.5,
    "model": 2.9,
    "hp": null,
    "ap": null
@@ -34702,7 +34702,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": -3.5,
+   "line": -4.0,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34732,7 +34732,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": 1.75,
+   "line": 1.5,
    "model": 0.6,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 3.0,
+   "line": 3.25,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 3.0,
+   "line": 3.25,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-25T12:07:40.942345+00:00",
+  "updatedAt": "2026-12-26T04:37:30.776578+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
