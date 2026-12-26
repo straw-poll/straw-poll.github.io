@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-26T12:07:56.378904+00:00",
+ "updatedAt": "2026-12-26T19:07:56.313777+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34657,7 +34657,7 @@
    "venue": "Yankee Stadium",
    "city": "New York",
    "state": "NY",
-   "line": 3.0,
+   "line": -1.25,
    "model": 4.7,
    "hp": null,
    "ap": null
@@ -34672,7 +34672,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -7.25,
+   "line": -11.25,
    "model": -4.3,
    "hp": null,
    "ap": null
@@ -34687,7 +34687,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte",
    "state": "NC",
-   "line": 7.5,
+   "line": 7.75,
    "model": 2.9,
    "hp": null,
    "ap": null
@@ -34702,7 +34702,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": -4.25,
+   "line": -6.25,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34747,7 +34747,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 5.75,
+   "line": 6.5,
    "model": 8.5,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 3.25,
+   "line": 3.5,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34867,7 +34867,7 @@
    "venue": "Sun Bowl",
    "city": "El Paso",
    "state": "TX",
-   "line": 4.5,
+   "line": 6.25,
    "model": 4.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-26T12:07:56.378904+00:00",
+  "updatedAt": "2026-12-26T19:07:56.313777+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
