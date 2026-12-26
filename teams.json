@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-26T04:37:30.776578+00:00",
+ "updatedAt": "2026-12-26T12:07:56.378904+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34657,7 +34657,7 @@
    "venue": "Yankee Stadium",
    "city": "New York",
    "state": "NY",
-   "line": 2.5,
+   "line": 3.0,
    "model": 4.7,
    "hp": null,
    "ap": null
@@ -34672,7 +34672,7 @@
    "venue": "Fenway Park",
    "city": "Boston",
    "state": "MA",
-   "line": -6.5,
+   "line": -7.25,
    "model": -4.3,
    "hp": null,
    "ap": null
@@ -34702,7 +34702,7 @@
    "venue": "Hancock Whitney Stadium",
    "city": "Mobile",
    "state": "AL",
-   "line": -4.0,
+   "line": -4.25,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-26T04:37:30.776578+00:00",
+  "updatedAt": "2026-12-26T12:07:56.378904+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
