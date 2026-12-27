@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-27T12:07:38.943738+00:00",
+ "updatedAt": "2026-12-27T20:07:33.075202+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34732,7 +34732,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": 1.25,
+   "line": -2.5,
    "model": 0.6,
    "hp": null,
    "ap": null
@@ -34747,7 +34747,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 7.0,
+   "line": 9.5,
    "model": 8.5,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 3.25,
+   "line": 3.5,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -34807,7 +34807,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 7.5,
+   "line": 7.75,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 3.5,
+   "line": 3.75,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34852,7 +34852,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": -3.0,
+   "line": -2.5,
    "model": -3.6,
    "hp": null,
    "ap": null
@@ -34882,7 +34882,7 @@
    "venue": "Allegiant Stadium",
    "city": "Las Vegas",
    "state": "NV",
-   "line": -1.25,
+   "line": -1.5,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34972,7 +34972,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -8.25,
+   "line": -8.75,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-27T12:07:38.943738+00:00",
+  "updatedAt": "2026-12-27T20:07:33.075202+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
