@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-27T06:07:39.023430+00:00",
+ "updatedAt": "2026-12-27T12:07:38.943738+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -14,8 +14,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -1.005,
-   "fpiRank": 74,
+   "fpi": 0.731,
+   "fpiRank": 66,
    "games": [
     {
      "date": "2026-09-05",
@@ -169,7 +169,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -22.786,
+   "fpi": -23.071,
    "fpiRank": 134,
    "games": [
     {
@@ -324,7 +324,7 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": 9,
-   "fpi": 22.002,
+   "fpi": 21.99,
    "fpiRank": 6,
    "games": [
     {
@@ -479,8 +479,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -11.552,
-   "fpiRank": 108,
+   "fpi": -9.179,
+   "fpiRank": 101,
    "games": [
     {
      "date": "2026-09-05",
@@ -635,7 +635,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": 13.34,
+   "fpi": 13.313,
    "fpiRank": 21,
    "games": [
     {
@@ -790,8 +790,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 3.148,
-   "fpiRank": 54,
+   "fpi": 2.549,
+   "fpiRank": 55,
    "games": [
     {
      "date": "2026-09-05",
@@ -945,7 +945,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": 2.373,
+   "fpi": 2.346,
    "fpiRank": 58,
    "games": [
     {
@@ -1100,7 +1100,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -12.669,
+   "fpi": -12.529,
    "fpiRank": 113,
    "games": [
     {
@@ -1256,7 +1256,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -2.707,
+   "fpi": -2.647,
    "fpiRank": 80,
    "games": [
     {
@@ -1411,7 +1411,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 11.506,
+   "fpi": 11.498,
    "fpiRank": 26,
    "games": [
     {
@@ -1566,7 +1566,7 @@
    "lyW": 11,
    "lyL": 2,
    "lyAp": 11,
-   "fpi": 17.596,
+   "fpi": 17.614,
    "fpiRank": 15,
    "games": [
     {
@@ -1721,7 +1721,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -21.066,
+   "fpi": -21.36,
    "fpiRank": 132,
    "games": [
     {
@@ -1876,7 +1876,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 10.454,
+   "fpi": 10.501,
    "fpiRank": 31,
    "games": [
     {
@@ -2031,7 +2031,7 @@
    "lyW": 9,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 8.619,
+   "fpi": 8.4,
    "fpiRank": 37,
    "games": [
     {
@@ -2196,7 +2196,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -4.852,
+   "fpi": -4.916,
    "fpiRank": 88,
    "games": [
     {
@@ -2351,7 +2351,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -18.101,
+   "fpi": -18.364,
    "fpiRank": 129,
    "games": [
     {
@@ -2506,8 +2506,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -10.197,
-   "fpiRank": 105,
+   "fpi": -10.574,
+   "fpiRank": 106,
    "games": [
     {
      "date": "2026-09-03",
@@ -2671,8 +2671,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -6.84,
-   "fpiRank": 97,
+   "fpi": -6.721,
+   "fpiRank": 95,
    "games": [
     {
      "date": "2026-09-05",
@@ -2826,8 +2826,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -13.249,
-   "fpiRank": 114,
+   "fpi": -14.633,
+   "fpiRank": 117,
    "games": [
     {
      "date": "2026-09-05",
@@ -2981,8 +2981,8 @@
    "lyW": 1,
    "lyL": 11,
    "lyAp": null,
-   "fpi": -20.782,
-   "fpiRank": 130,
+   "fpi": -20.613,
+   "fpiRank": 131,
    "games": [
     {
      "date": "2026-09-05",
@@ -3136,8 +3136,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 2.364,
-   "fpiRank": 59,
+   "fpi": 2.384,
+   "fpiRank": 57,
    "games": [
     {
      "date": "2026-09-05",
@@ -3291,8 +3291,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 5.885,
-   "fpiRank": 46,
+   "fpi": 5.808,
+   "fpiRank": 48,
    "games": [
     {
      "date": "2026-09-05",
@@ -3446,8 +3446,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -14.711,
-   "fpiRank": 117,
+   "fpi": -14.407,
+   "fpiRank": 116,
    "games": [
     {
      "date": "2026-09-05",
@@ -3602,7 +3602,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 1.244,
+   "fpi": 1.272,
    "fpiRank": 61,
    "games": [
     {
@@ -3757,8 +3757,8 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -15.332,
-   "fpiRank": 123,
+   "fpi": -15.36,
+   "fpiRank": 120,
    "games": [
     {
      "date": "2026-09-05",
@@ -3912,8 +3912,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -9.227,
-   "fpiRank": 101,
+   "fpi": -10.823,
+   "fpiRank": 108,
    "games": [
     {
      "date": "2026-09-03",
@@ -4067,7 +4067,7 @@
    "lyW": 8,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 10.582,
+   "fpi": 10.606,
    "fpiRank": 30,
    "games": [
     {
@@ -4222,8 +4222,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -6.613,
-   "fpiRank": 96,
+   "fpi": -6.437,
+   "fpiRank": 93,
    "games": [
     {
      "date": "2026-09-05",
@@ -4377,7 +4377,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -17.849,
+   "fpi": -18.208,
    "fpiRank": 128,
    "games": [
     {
@@ -4532,7 +4532,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 13.188,
+   "fpi": 13.168,
    "fpiRank": 22,
    "games": [
     {
@@ -4687,8 +4687,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -6.455,
-   "fpiRank": 95,
+   "fpi": -6.532,
+   "fpiRank": 94,
    "games": [
     {
      "date": "2026-09-05",
@@ -4842,7 +4842,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -13.377,
+   "fpi": -13.925,
    "fpiRank": 115,
    "games": [
     {
@@ -4997,8 +4997,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 4.187,
-   "fpiRank": 48,
+   "fpi": 4.082,
+   "fpiRank": 50,
    "games": [
     {
      "date": "2026-08-29",
@@ -5152,7 +5152,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -0.236,
+   "fpi": -0.31,
    "fpiRank": 72,
    "games": [
     {
@@ -5307,7 +5307,7 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 6,
-   "fpi": 30.711,
+   "fpi": 30.669,
    "fpiRank": 1,
    "games": [
     {
@@ -5472,8 +5472,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 3.793,
-   "fpiRank": 50,
+   "fpi": 4.253,
+   "fpiRank": 49,
    "games": [
     {
      "date": "2026-09-05",
@@ -5638,7 +5638,7 @@
    "lyW": 1,
    "lyL": 11,
    "lyAp": null,
-   "fpi": -8.948,
+   "fpi": -8.43,
    "fpiRank": 99,
    "games": [
     {
@@ -5794,8 +5794,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -4.756,
-   "fpiRank": 87,
+   "fpi": -4.715,
+   "fpiRank": 86,
    "games": [
     {
      "date": "2026-09-03",
@@ -5949,7 +5949,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -11.576,
+   "fpi": -11.248,
    "fpiRank": 109,
    "games": [
     {
@@ -6104,7 +6104,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 22,
-   "fpi": 11.666,
+   "fpi": 11.618,
    "fpiRank": 25,
    "games": [
     {
@@ -6259,8 +6259,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 5.903,
-   "fpiRank": 45,
+   "fpi": 7.431,
+   "fpiRank": 38,
    "games": [
     {
      "date": "2026-09-03",
@@ -6414,7 +6414,7 @@
    "lyW": 13,
    "lyL": 0,
    "lyAp": 1,
-   "fpi": 20.246,
+   "fpi": 20.21,
    "fpiRank": 9,
    "games": [
     {
@@ -6579,7 +6579,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": 17,
-   "fpi": 17.507,
+   "fpi": 17.605,
    "fpiRank": 16,
    "games": [
     {
@@ -6734,8 +6734,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 3.634,
-   "fpiRank": 53,
+   "fpi": 3.694,
+   "fpiRank": 52,
    "games": [
     {
      "date": "2026-09-05",
@@ -6889,8 +6889,8 @@
    "lyW": 8,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -4.057,
-   "fpiRank": 84,
+   "fpi": -4.835,
+   "fpiRank": 87,
    "games": [
     {
      "date": "2026-08-29",
@@ -7054,8 +7054,8 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 19,
-   "fpi": 5.126,
-   "fpiRank": 47,
+   "fpi": 6.052,
+   "fpiRank": 45,
    "games": [
     {
      "date": "2026-09-05",
@@ -7210,8 +7210,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 7.059,
-   "fpiRank": 40,
+   "fpi": 6.959,
+   "fpiRank": 41,
    "games": [
     {
      "date": "2026-09-04",
@@ -7365,8 +7365,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 0.962,
-   "fpiRank": 63,
+   "fpi": 0.877,
+   "fpiRank": 65,
    "games": [
     {
      "date": "2026-09-05",
@@ -7520,8 +7520,8 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -9.763,
-   "fpiRank": 103,
+   "fpi": -10.227,
+   "fpiRank": 105,
    "games": [
     {
      "date": "2026-09-03",
@@ -7675,7 +7675,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -24.442,
+   "fpi": -24.695,
    "fpiRank": 136,
    "games": [
     {
@@ -7830,8 +7830,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 9.445,
-   "fpiRank": 34,
+   "fpi": 9.446,
+   "fpiRank": 35,
    "games": [
     {
      "date": "2026-09-05",
@@ -7985,7 +7985,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 20.443,
+   "fpi": 20.422,
    "fpiRank": 8,
    "games": [
     {
@@ -8140,8 +8140,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 3.639,
-   "fpiRank": 52,
+   "fpi": 2.63,
+   "fpiRank": 54,
    "games": [
     {
      "date": "2026-09-05",
@@ -8305,8 +8305,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -3.62,
-   "fpiRank": 83,
+   "fpi": -3.129,
+   "fpiRank": 82,
    "games": [
     {
      "date": "2026-09-05",
@@ -8461,7 +8461,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -1.527,
+   "fpi": -1.326,
    "fpiRank": 76,
    "games": [
     {
@@ -8627,7 +8627,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 15.161,
+   "fpi": 15.106,
    "fpiRank": 18,
    "games": [
     {
@@ -8782,8 +8782,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -15.132,
-   "fpiRank": 120,
+   "fpi": -13.614,
+   "fpiRank": 114,
    "games": [
     {
      "date": "2026-09-05",
@@ -8938,7 +8938,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -1.536,
+   "fpi": -1.395,
    "fpiRank": 77,
    "games": [
     {
@@ -9093,8 +9093,8 @@
    "lyW": 0,
    "lyL": 12,
    "lyAp": null,
-   "fpi": -16.281,
-   "fpiRank": 125,
+   "fpi": -16.394,
+   "fpiRank": 124,
    "games": [
     {
      "date": "2026-09-03",
@@ -9248,8 +9248,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 0.9,
-   "fpiRank": 65,
+   "fpi": 0.966,
+   "fpiRank": 64,
    "games": [
     {
      "date": "2026-08-29",
@@ -9403,7 +9403,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 2,
-   "fpi": 23.602,
+   "fpi": 23.522,
    "fpiRank": 5,
    "games": [
     {
@@ -9568,8 +9568,8 @@
    "lyW": 7,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -7.823,
-   "fpiRank": 98,
+   "fpi": -7.209,
+   "fpiRank": 97,
    "games": [
     {
      "date": "2026-09-05",
@@ -9723,8 +9723,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 21,
-   "fpi": 6.067,
-   "fpiRank": 44,
+   "fpi": 5.895,
+   "fpiRank": 46,
    "games": [
     {
      "date": "2026-09-05",
@@ -9878,8 +9878,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 0.206,
-   "fpiRank": 67,
+   "fpi": 0.291,
+   "fpiRank": 69,
    "games": [
     {
      "date": "2026-09-04",
@@ -10033,8 +10033,8 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -14.197,
-   "fpiRank": 116,
+   "fpi": -16.408,
+   "fpiRank": 125,
    "games": [
     {
      "date": "2026-09-05",
@@ -10188,8 +10188,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -0.025,
-   "fpiRank": 70,
+   "fpi": -1.115,
+   "fpiRank": 75,
    "games": [
     {
      "date": "2026-09-03",
@@ -10343,8 +10343,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 3.063,
-   "fpiRank": 55,
+   "fpi": 2.986,
+   "fpiRank": 53,
    "games": [
     {
      "date": "2026-09-05",
@@ -10498,7 +10498,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 12.357,
+   "fpi": 12.353,
    "fpiRank": 23,
    "games": [
     {
@@ -10653,7 +10653,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -16.362,
+   "fpi": -16.681,
    "fpiRank": 126,
    "games": [
     {
@@ -10808,8 +10808,8 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -0.217,
-   "fpiRank": 71,
+   "fpi": -0.112,
+   "fpiRank": 70,
    "games": [
     {
      "date": "2026-08-29",
@@ -10963,8 +10963,8 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 23,
-   "fpi": -5.192,
-   "fpiRank": 91,
+   "fpi": -5.16,
+   "fpiRank": 89,
    "games": [
     {
      "date": "2026-09-05",
@@ -11118,7 +11118,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": 13.516,
+   "fpi": 13.664,
    "fpiRank": 20,
    "games": [
     {
@@ -11273,7 +11273,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -9.108,
+   "fpi": -8.879,
    "fpiRank": 100,
    "games": [
     {
@@ -11428,8 +11428,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": 6.188,
-   "fpiRank": 43,
+   "fpi": 7.12,
+   "fpiRank": 40,
    "games": [
     {
      "date": "2026-09-05",
@@ -11593,7 +11593,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -17.164,
+   "fpi": -17.584,
    "fpiRank": 127,
    "games": [
     {
@@ -11748,8 +11748,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 8.518,
-   "fpiRank": 38,
+   "fpi": 6.796,
+   "fpiRank": 42,
    "games": [
     {
      "date": "2026-08-29",
@@ -11903,7 +11903,7 @@
    "lyW": null,
    "lyL": null,
    "lyAp": null,
-   "fpi": 0.049,
+   "fpi": 0.499,
    "fpiRank": 68,
    "games": [
     {
@@ -12068,8 +12068,8 @@
    "lyW": 11,
    "lyL": 2,
    "lyAp": 24,
-   "fpi": 0.786,
-   "fpiRank": 66,
+   "fpi": 0.706,
+   "fpiRank": 67,
    "games": [
     {
      "date": "2026-09-05",
@@ -12233,8 +12233,8 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -20.783,
-   "fpiRank": 131,
+   "fpi": -20.373,
+   "fpiRank": 130,
    "games": [
     {
      "date": "2026-09-05",
@@ -12388,7 +12388,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 12.194,
+   "fpi": 12.259,
    "fpiRank": 24,
    "games": [
     {
@@ -12543,7 +12543,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 10,
-   "fpi": 28,
+   "fpi": 27.909,
    "fpiRank": 2,
    "games": [
     {
@@ -12698,8 +12698,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -9.803,
-   "fpiRank": 104,
+   "fpi": -10.02,
+   "fpiRank": 102,
    "games": [
     {
      "date": "2026-09-05",
@@ -12853,7 +12853,7 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 5,
-   "fpi": 24.554,
+   "fpi": 24.625,
    "fpiRank": 4,
    "games": [
     {
@@ -13008,7 +13008,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 13,
-   "fpi": 14.856,
+   "fpi": 14.908,
    "fpiRank": 19,
    "games": [
     {
@@ -13163,8 +13163,8 @@
    "lyW": 1,
    "lyL": 11,
    "lyAp": null,
-   "fpi": 11.284,
-   "fpiRank": 27,
+   "fpi": 11.291,
+   "fpiRank": 28,
    "games": [
     {
      "date": "2026-09-05",
@@ -13318,8 +13318,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -15.93,
-   "fpiRank": 124,
+   "fpi": -15.565,
+   "fpiRank": 122,
    "games": [
     {
      "date": "2026-09-05",
@@ -13474,7 +13474,7 @@
    "lyW": 11,
    "lyL": 1,
    "lyAp": 3,
-   "fpi": 18.462,
+   "fpi": 18.449,
    "fpiRank": 13,
    "games": [
     {
@@ -13629,7 +13629,7 @@
    "lyW": 11,
    "lyL": 1,
    "lyAp": 4,
-   "fpi": 19.736,
+   "fpi": 19.873,
    "fpiRank": 11,
    "games": [
     {
@@ -13784,8 +13784,8 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": 3.823,
-   "fpiRank": 49,
+   "fpi": 2.51,
+   "fpiRank": 56,
    "games": [
     {
      "date": "2026-09-05",
@@ -13939,8 +13939,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 11.242,
-   "fpiRank": 28,
+   "fpi": 11.294,
+   "fpiRank": 27,
    "games": [
     {
      "date": "2026-09-05",
@@ -14094,8 +14094,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 2.423,
-   "fpiRank": 57,
+   "fpi": 1.703,
+   "fpiRank": 59,
    "games": [
     {
      "date": "2026-09-05",
@@ -14249,8 +14249,8 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -1.149,
-   "fpiRank": 75,
+   "fpi": -1.061,
+   "fpiRank": 74,
    "games": [
     {
      "date": "2026-09-04",
@@ -14404,8 +14404,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -15.256,
-   "fpiRank": 122,
+   "fpi": -15.586,
+   "fpiRank": 123,
    "games": [
     {
      "date": "2026-09-05",
@@ -14559,8 +14559,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -5.197,
-   "fpiRank": 92,
+   "fpi": -5.187,
+   "fpiRank": 90,
    "games": [
     {
      "date": "2026-09-03",
@@ -14714,7 +14714,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 7.35,
+   "fpi": 7.38,
    "fpiRank": 39,
    "games": [
     {
@@ -14869,7 +14869,7 @@
    "lyW": 0,
    "lyL": 1,
    "lyAp": null,
-   "fpi": -28.031,
+   "fpi": -28.238,
    "fpiRank": 138,
    "games": [
     {
@@ -15024,7 +15024,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -22.226,
+   "fpi": -22.68,
    "fpiRank": 133,
    "games": [
     {
@@ -15179,8 +15179,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -6.127,
-   "fpiRank": 94,
+   "fpi": -7.124,
+   "fpiRank": 96,
    "games": [
     {
      "date": "2026-09-05",
@@ -15344,7 +15344,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -12.562,
+   "fpi": -12.167,
    "fpiRank": 112,
    "games": [
     {
@@ -15509,7 +15509,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -10.979,
+   "fpi": -10.686,
    "fpiRank": 107,
    "games": [
     {
@@ -15665,7 +15665,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 9.081,
+   "fpi": 9.05,
    "fpiRank": 36,
    "games": [
     {
@@ -15820,8 +15820,8 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -5.049,
-   "fpiRank": 89,
+   "fpi": -5.229,
+   "fpiRank": 91,
    "games": [
     {
      "date": "2026-09-05",
@@ -15975,7 +15975,7 @@
    "lyW": 7,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -14.938,
+   "fpi": -14.762,
    "fpiRank": 118,
    "games": [
     {
@@ -16131,8 +16131,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -5.111,
-   "fpiRank": 90,
+   "fpi": -3.669,
+   "fpiRank": 83,
    "games": [
     {
      "date": "2026-08-29",
@@ -16286,8 +16286,8 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 0.008,
-   "fpiRank": 69,
+   "fpi": -0.174,
+   "fpiRank": 71,
    "games": [
     {
      "date": "2026-09-05",
@@ -16441,8 +16441,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": 25,
-   "fpi": 6.462,
-   "fpiRank": 42,
+   "fpi": 6.407,
+   "fpiRank": 43,
    "games": [
     {
      "date": "2026-08-29",
@@ -16596,7 +16596,7 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": -11.881,
+   "fpi": -11.9,
    "fpiRank": 111,
    "games": [
     {
@@ -16751,7 +16751,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 18.637,
+   "fpi": 18.602,
    "fpiRank": 12,
    "games": [
     {
@@ -16906,7 +16906,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 12,
-   "fpi": 24.847,
+   "fpi": 24.828,
    "fpiRank": 3,
    "games": [
     {
@@ -17071,7 +17071,7 @@
    "lyW": 11,
    "lyL": 1,
    "lyAp": 8,
-   "fpi": 10.326,
+   "fpi": 10.278,
    "fpiRank": 32,
    "games": [
     {
@@ -17226,8 +17226,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": 3.646,
-   "fpiRank": 51,
+   "fpi": 5.83,
+   "fpiRank": 47,
    "games": [
     {
      "date": "2026-09-05",
@@ -17381,7 +17381,7 @@
    "lyW": 12,
    "lyL": 1,
    "lyAp": 7,
-   "fpi": 18.285,
+   "fpi": 18.137,
    "fpiRank": 14,
    "games": [
     {
@@ -17546,8 +17546,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -3.216,
-   "fpiRank": 81,
+   "fpi": -3.713,
+   "fpiRank": 84,
    "games": [
     {
      "date": "2026-09-04",
@@ -17711,8 +17711,8 @@
    "lyW": 8,
    "lyL": 5,
    "lyAp": null,
-   "fpi": -15.187,
-   "fpiRank": 121,
+   "fpi": -15.008,
+   "fpiRank": 119,
    "games": [
     {
      "date": "2026-09-05",
@@ -17867,8 +17867,8 @@
    "lyW": 11,
    "lyL": 2,
    "lyAp": 18,
-   "fpi": -9.518,
-   "fpiRank": 102,
+   "fpi": -10.041,
+   "fpiRank": 103,
    "games": [
     {
      "date": "2026-09-05",
@@ -18022,7 +18022,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -0.618,
+   "fpi": -0.757,
    "fpiRank": 73,
    "games": [
     {
@@ -18177,7 +18177,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -11.861,
+   "fpi": -11.773,
    "fpiRank": 110,
    "games": [
     {
@@ -18332,8 +18332,8 @@
    "lyW": 5,
    "lyL": 7,
    "lyAp": null,
-   "fpi": 2.801,
-   "fpiRank": 56,
+   "fpi": 3.872,
+   "fpiRank": 51,
    "games": [
     {
      "date": "2026-09-03",
@@ -18487,7 +18487,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 10.002,
+   "fpi": 9.997,
    "fpiRank": 33,
    "games": [
     {
@@ -18652,7 +18652,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -2.161,
+   "fpi": -2.034,
    "fpiRank": 79,
    "games": [
     {
@@ -18807,7 +18807,7 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": -23.879,
+   "fpi": -23.51,
    "fpiRank": 135,
    "games": [
     {
@@ -18963,8 +18963,8 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": null,
-   "fpi": -3.244,
-   "fpiRank": 82,
+   "fpi": -1.777,
+   "fpiRank": 78,
    "games": [
     {
      "date": "2026-08-29",
@@ -19118,7 +19118,7 @@
    "lyW": 9,
    "lyL": 3,
    "lyAp": 20,
-   "fpi": 15.967,
+   "fpi": 16.078,
    "fpiRank": 17,
    "games": [
     {
@@ -19273,7 +19273,7 @@
    "lyW": 2,
    "lyL": 10,
    "lyAp": null,
-   "fpi": -26.647,
+   "fpi": -26.383,
    "fpiRank": 137,
    "games": [
     {
@@ -19428,8 +19428,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -1.621,
-   "fpiRank": 78,
+   "fpi": -2.888,
+   "fpiRank": 81,
    "games": [
     {
      "date": "2026-09-05",
@@ -19593,7 +19593,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 14,
-   "fpi": 20.006,
+   "fpi": 20.002,
    "fpiRank": 10,
    "games": [
     {
@@ -19758,7 +19758,7 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -4.486,
+   "fpi": -4.313,
    "fpiRank": 85,
    "games": [
     {
@@ -19913,7 +19913,7 @@
    "lyW": 10,
    "lyL": 2,
    "lyAp": 15,
-   "fpi": 1.513,
+   "fpi": 1.399,
    "fpiRank": 60,
    "games": [
     {
@@ -20068,8 +20068,8 @@
    "lyW": 10,
    "lyL": 3,
    "lyAp": 16,
-   "fpi": 6.565,
-   "fpiRank": 41,
+   "fpi": 6.309,
+   "fpiRank": 44,
    "games": [
     {
      "date": "2026-08-29",
@@ -20223,8 +20223,8 @@
    "lyW": 3,
    "lyL": 9,
    "lyAp": null,
-   "fpi": 0.907,
-   "fpiRank": 64,
+   "fpi": 0.972,
+   "fpiRank": 63,
    "games": [
     {
      "date": "2026-09-05",
@@ -20378,7 +20378,7 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 21.325,
+   "fpi": 21.356,
    "fpiRank": 7,
    "games": [
     {
@@ -20543,8 +20543,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": 9.316,
-   "fpiRank": 35,
+   "fpi": 9.976,
+   "fpiRank": 34,
    "games": [
     {
      "date": "2026-09-06",
@@ -20698,8 +20698,8 @@
    "lyW": 6,
    "lyL": 6,
    "lyAp": null,
-   "fpi": -5.717,
-   "fpiRank": 93,
+   "fpi": -5.767,
+   "fpiRank": 92,
    "games": [
     {
      "date": "2026-09-06",
@@ -20853,7 +20853,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 1.234,
+   "fpi": 1.22,
    "fpiRank": 62,
    "games": [
     {
@@ -21008,8 +21008,8 @@
    "lyW": 8,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -15.097,
-   "fpiRank": 119,
+   "fpi": -15.563,
+   "fpiRank": 121,
    "games": [
     {
      "date": "2026-09-05",
@@ -21163,8 +21163,8 @@
    "lyW": 9,
    "lyL": 4,
    "lyAp": null,
-   "fpi": -4.54,
-   "fpiRank": 86,
+   "fpi": -7.241,
+   "fpiRank": 98,
    "games": [
     {
      "date": "2026-09-05",
@@ -21318,7 +21318,7 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": 10.927,
+   "fpi": 10.86,
    "fpiRank": 29,
    "games": [
     {
@@ -21473,8 +21473,8 @@
    "lyW": 4,
    "lyL": 8,
    "lyAp": null,
-   "fpi": -10.955,
-   "fpiRank": 106,
+   "fpi": -10.174,
+   "fpiRank": 104,
    "games": [
     {
      "date": "2026-09-05",
@@ -34747,7 +34747,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 6.75,
+   "line": 7.0,
    "model": 8.5,
    "hp": null,
    "ap": null
@@ -34762,7 +34762,7 @@
    "venue": "Protective Stadium",
    "city": "Birmingham",
    "state": "AL",
-   "line": 15.0,
+   "line": 14.5,
    "model": 20.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-27T06:07:39.023430+00:00",
+  "updatedAt": "2026-12-27T12:07:38.943738+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
