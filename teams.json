@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-26T22:07:49.768872+00:00",
+ "updatedAt": "2026-12-27T01:07:48.261262+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34674,8 +34674,8 @@
    "state": "MA",
    "line": -11.25,
    "model": -4.3,
-   "hp": null,
-   "ap": null
+   "hp": 17,
+   "ap": 31
   },
   {
    "id": 401874419,
@@ -34687,10 +34687,10 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte",
    "state": "NC",
-   "line": 8.75,
+   "line": 9.25,
    "model": 2.9,
-   "hp": null,
-   "ap": null
+   "hp": 14,
+   "ap": 35
   },
   {
    "id": 401874420,
@@ -34717,7 +34717,7 @@
    "venue": "Mountain America Stadium",
    "city": "Tempe",
    "state": "AZ",
-   "line": 3.0,
+   "line": 3.5,
    "model": 1.1,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 3.0,
+   "line": 3.25,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-26T22:07:49.768872+00:00",
+  "updatedAt": "2026-12-27T01:07:48.261262+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
