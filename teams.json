@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-27T04:07:39.701825+00:00",
+ "updatedAt": "2026-12-27T06:07:39.023430+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34837,7 +34837,7 @@
    "venue": "State Farm Stadium",
    "city": "Glendale",
    "state": "AZ",
-   "line": -1,
+   "line": -1.25,
    "model": 2.9,
    "hp": null,
    "ap": null
@@ -34867,7 +34867,7 @@
    "venue": "Sun Bowl",
    "city": "El Paso",
    "state": "TX",
-   "line": 6.25,
+   "line": 6.5,
    "model": 4.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-27T04:07:39.701825+00:00",
+  "updatedAt": "2026-12-27T06:07:39.023430+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
