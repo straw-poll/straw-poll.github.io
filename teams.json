@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-27T01:07:48.261262+00:00",
+ "updatedAt": "2026-12-27T04:07:39.701825+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34704,8 +34704,8 @@
    "state": "AL",
    "line": -7.0,
    "model": 2.1,
-   "hp": null,
-   "ap": null
+   "hp": 24,
+   "ap": 41
   },
   {
    "id": 401874422,
@@ -34719,8 +34719,8 @@
    "state": "AZ",
    "line": 3.5,
    "model": 1.1,
-   "hp": null,
-   "ap": null
+   "hp": 24,
+   "ap": 3
   },
   {
    "id": 401874423,
@@ -34732,7 +34732,7 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": 1.5,
+   "line": 1.25,
    "model": 0.6,
    "hp": null,
    "ap": null
@@ -34747,7 +34747,7 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 6.5,
+   "line": 6.75,
    "model": 8.5,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-27T01:07:48.261262+00:00",
+  "updatedAt": "2026-12-27T04:07:39.701825+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
