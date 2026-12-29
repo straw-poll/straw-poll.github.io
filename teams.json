@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-28T12:07:41.424549+00:00",
+ "updatedAt": "2026-12-29T12:07:35.380585+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34732,10 +34732,10 @@
    "venue": "Navy-Marine Corps Memorial Stadium",
    "city": "Annapolis",
    "state": "MD",
-   "line": -3.5,
+   "line": -4.75,
    "model": 0.6,
-   "hp": null,
-   "ap": null
+   "hp": 18,
+   "ap": 34
   },
   {
    "id": 401915453,
@@ -34747,10 +34747,10 @@
    "venue": "Snapdragon Stadium",
    "city": "San Diego",
    "state": "CA",
-   "line": 10.0,
+   "line": 12.5,
    "model": 8.5,
-   "hp": null,
-   "ap": null
+   "hp": 24,
+   "ap": 14
   },
   {
    "id": 401874424,
@@ -34762,7 +34762,7 @@
    "venue": "Protective Stadium",
    "city": "Birmingham",
    "state": "AL",
-   "line": 14.25,
+   "line": 14.0,
    "model": 20.1,
    "hp": null,
    "ap": null
@@ -34777,7 +34777,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": 2.5,
+   "line": 3.0,
    "model": -3.7,
    "hp": null,
    "ap": null
@@ -34792,7 +34792,7 @@
    "venue": "Alamodome",
    "city": "San Antonio",
    "state": "TX",
-   "line": 3.5,
+   "line": 3.75,
    "model": 3.2,
    "hp": null,
    "ap": null
@@ -34807,7 +34807,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 8.25,
+   "line": 11.5,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 3.75,
+   "line": 4.75,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34867,7 +34867,7 @@
    "venue": "Sun Bowl",
    "city": "El Paso",
    "state": "TX",
-   "line": 6.75,
+   "line": 7.5,
    "model": 4.1,
    "hp": null,
    "ap": null
@@ -34882,7 +34882,7 @@
    "venue": "Allegiant Stadium",
    "city": "Las Vegas",
    "state": "NV",
-   "line": -1.25,
+   "line": 1.75,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -34942,7 +34942,7 @@
    "venue": "Rose Bowl",
    "city": "Pasadena",
    "state": "CA",
-   "line": -3.0,
+   "line": -3.5,
    "model": -0.4,
    "hp": null,
    "ap": null
@@ -34957,7 +34957,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -3.0,
+   "line": -2.75,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -34972,7 +34972,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -9.0,
+   "line": -10.25,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-28T12:07:41.424549+00:00",
+  "updatedAt": "2026-12-29T12:07:35.380585+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
