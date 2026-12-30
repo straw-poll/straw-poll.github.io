@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-30T02:07:36.081610+00:00",
+ "updatedAt": "2026-12-30T12:07:40.263834+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34779,8 +34779,8 @@
    "state": "FL",
    "line": 5.75,
    "model": -3.7,
-   "hp": null,
-   "ap": null
+   "hp": 21,
+   "ap": 44
   },
   {
    "id": 401874426,
@@ -34794,8 +34794,8 @@
    "state": "TX",
    "line": 6.5,
    "model": 3.2,
-   "hp": null,
-   "ap": null
+   "hp": 38,
+   "ap": 16
   },
   {
    "id": 401874427,
@@ -34807,7 +34807,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 14.0,
+   "line": 14.5,
    "model": 0.2,
    "hp": null,
    "ap": null
@@ -34822,7 +34822,7 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 1.25,
+   "line": 1.75,
    "model": 5.2,
    "hp": null,
    "ap": null
@@ -34882,7 +34882,7 @@
    "venue": "Allegiant Stadium",
    "city": "Las Vegas",
    "state": "NV",
-   "line": 3.25,
+   "line": 3.5,
    "model": 2.1,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-30T02:07:36.081610+00:00",
+  "updatedAt": "2026-12-30T12:07:40.263834+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
