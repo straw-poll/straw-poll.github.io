@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-30T12:07:40.263834+00:00",
+ "updatedAt": "2026-12-31T12:07:36.789613+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34807,10 +34807,10 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville",
    "state": "FL",
-   "line": 14.5,
+   "line": 14.25,
    "model": 0.2,
-   "hp": null,
-   "ap": null
+   "hp": 61,
+   "ap": 17
   },
   {
    "id": 401874428,
@@ -34822,10 +34822,10 @@
    "venue": "Nissan Stadium",
    "city": "Nashville",
    "state": "TN",
-   "line": 1.75,
+   "line": 2.5,
    "model": 5.2,
-   "hp": null,
-   "ap": null
+   "hp": 20,
+   "ap": 27
   },
   {
    "id": 401874299,
@@ -34837,10 +34837,10 @@
    "venue": "State Farm Stadium",
    "city": "Glendale",
    "state": "AZ",
-   "line": 0.25,
+   "line": -0.25,
    "model": 2.9,
-   "hp": null,
-   "ap": null
+   "hp": 35,
+   "ap": 18
   },
   {
    "id": 401874429,
@@ -34867,14 +34867,14 @@
    "venue": "Sun Bowl",
    "city": "El Paso",
    "state": "TX",
-   "line": 7.5,
+   "line": 10.25,
    "model": 4.1,
    "hp": null,
    "ap": null
   },
   {
    "id": 401874430,
-   "name": "Las Vegas Bowl",
+   "name": "Las Vegas Bowl Presented by AWM",
    "start": "2026-12-31T20:45:00.000Z",
    "home": "Ole Miss",
    "away": "USC",
@@ -34897,7 +34897,7 @@
    "venue": "NRG Stadium",
    "city": "Houston",
    "state": "TX",
-   "line": 3.0,
+   "line": 2.75,
    "model": 1.6,
    "hp": null,
    "ap": null
@@ -34912,7 +34912,7 @@
    "venue": "AT&T Stadium",
    "city": "Arlington",
    "state": "TX",
-   "line": 10.0,
+   "line": 10.25,
    "model": 5.1,
    "hp": null,
    "ap": null
@@ -34972,7 +34972,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -10.0,
+   "line": -10.5,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -35002,7 +35002,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 6.75,
+   "line": 7.0,
    "model": 15.9,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-30T12:07:40.263834+00:00",
+  "updatedAt": "2026-12-31T12:07:36.789613+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
