@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2027-01-01T04:37:25.333002+00:00",
+ "updatedAt": "2027-01-01T12:07:28.553637+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34957,7 +34957,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -2.25,
+   "line": -2.0,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -34972,7 +34972,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -10.5,
+   "line": -10.75,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2027-01-01T04:37:25.333002+00:00",
+  "updatedAt": "2027-01-01T12:07:28.553637+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
