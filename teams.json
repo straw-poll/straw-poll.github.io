@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2026-12-31T12:07:36.789613+00:00",
+ "updatedAt": "2027-01-01T04:37:25.333002+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34852,10 +34852,10 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa",
    "state": "FL",
-   "line": -2.5,
+   "line": -1.25,
    "model": -3.6,
-   "hp": null,
-   "ap": null
+   "hp": 22,
+   "ap": 18
   },
   {
    "id": 401874396,
@@ -34869,8 +34869,8 @@
    "state": "TX",
    "line": 10.25,
    "model": 4.1,
-   "hp": null,
-   "ap": null
+   "hp": 30,
+   "ap": 0
   },
   {
    "id": 401874430,
@@ -34882,10 +34882,10 @@
    "venue": "Allegiant Stadium",
    "city": "Las Vegas",
    "state": "NV",
-   "line": 3.5,
+   "line": 7.5,
    "model": 2.1,
-   "hp": null,
-   "ap": null
+   "hp": 35,
+   "ap": 24
   },
   {
    "id": 401874431,
@@ -34897,10 +34897,10 @@
    "venue": "NRG Stadium",
    "city": "Houston",
    "state": "TX",
-   "line": 2.75,
+   "line": 3.25,
    "model": 1.6,
-   "hp": null,
-   "ap": null
+   "hp": 31,
+   "ap": 28
   },
   {
    "id": 401874320,
@@ -34957,7 +34957,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -2.5,
+   "line": -2.25,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -35010,7 +35010,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2026-12-31T12:07:36.789613+00:00",
+  "updatedAt": "2027-01-01T04:37:25.333002+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
