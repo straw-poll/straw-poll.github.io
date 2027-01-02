@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2027-01-01T12:07:28.553637+00:00",
+ "updatedAt": "2027-01-02T04:37:23.977687+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34912,10 +34912,10 @@
    "venue": "AT&T Stadium",
    "city": "Arlington",
    "state": "TX",
-   "line": 10.25,
+   "line": 10.75,
    "model": 5.1,
-   "hp": null,
-   "ap": null
+   "hp": 34,
+   "ap": 21
   },
   {
    "id": 401874342,
@@ -34927,25 +34927,10 @@
    "venue": "Mercedes-Benz Stadium",
    "city": "Atlanta",
    "state": "GA",
-   "line": 17.5,
+   "line": 18.5,
    "model": 21.8,
-   "hp": null,
-   "ap": null
-  },
-  {
-   "id": 401874321,
-   "name": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
-   "start": "2027-01-02T01:00:00.000Z",
-   "home": "Wake Forest",
-   "away": "Texas",
-   "neutral": true,
-   "venue": "Rose Bowl",
-   "city": "Pasadena",
-   "state": "CA",
-   "line": -3.5,
-   "model": -0.4,
-   "hp": null,
-   "ap": null
+   "hp": 31,
+   "ap": 15
   },
   {
    "id": 401874432,
@@ -34957,7 +34942,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -2.0,
+   "line": -1.75,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -34965,15 +34950,30 @@
   {
    "id": 401874433,
    "name": "SERVPRO First Responder Bowl",
-   "start": "2027-01-02T20:30:00.000Z",
+   "start": "2027-01-02T21:00:00.000Z",
    "home": "Louisiana Tech",
    "away": "Memphis",
    "neutral": true,
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -10.75,
+   "line": -13.0,
    "model": 1.2,
+   "hp": null,
+   "ap": null
+  },
+  {
+   "id": 401874321,
+   "name": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
+   "start": "2027-01-02T21:00:00.000Z",
+   "home": "Wake Forest",
+   "away": "Texas",
+   "neutral": true,
+   "venue": "Rose Bowl",
+   "city": "Pasadena",
+   "state": "CA",
+   "line": -3.25,
+   "model": -0.4,
    "hp": null,
    "ap": null
   },
@@ -34987,7 +34987,7 @@
    "venue": "Arizona Stadium",
    "city": "Tucson",
    "state": "AZ",
-   "line": 10.0,
+   "line": 9.75,
    "model": 8.9,
    "hp": null,
    "ap": null
@@ -35002,15 +35002,30 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 7.0,
+   "line": 6.75,
    "model": 15.9,
+   "hp": null,
+   "ap": null
+  },
+  {
+   "id": 401874301,
+   "name": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+   "start": "2027-01-16T00:30:00.000Z",
+   "home": "Utah",
+   "away": "Notre Dame",
+   "neutral": true,
+   "venue": "Caesars Superdome",
+   "city": "New Orleans",
+   "state": "LA",
+   "line": -6,
+   "model": -5.6,
    "hp": null,
    "ap": null
   }
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2027-01-01T12:07:28.553637+00:00",
+  "updatedAt": "2027-01-02T04:37:23.977687+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
