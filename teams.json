@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updatedAt": "2027-01-02T04:37:23.977687+00:00",
+ "updatedAt": "2027-01-02T12:07:30.424741+00:00",
  "through": "games through Sat, Dec 12",
  "teams": {
   "Air Force": {
@@ -34942,7 +34942,7 @@
    "venue": "Camping World Stadium",
    "city": "Orlando",
    "state": "FL",
-   "line": -1.75,
+   "line": -1.5,
    "model": -2.3,
    "hp": null,
    "ap": null
@@ -34957,7 +34957,7 @@
    "venue": "Gerald J. Ford Stadium",
    "city": "University Park",
    "state": "TX",
-   "line": -13.0,
+   "line": -13.75,
    "model": 1.2,
    "hp": null,
    "ap": null
@@ -34987,7 +34987,7 @@
    "venue": "Arizona Stadium",
    "city": "Tucson",
    "state": "AZ",
-   "line": 9.75,
+   "line": 10.0,
    "model": 8.9,
    "hp": null,
    "ap": null
@@ -35002,7 +35002,7 @@
    "venue": "Simmons Bank Liberty Stadium",
    "city": "Memphis",
    "state": "TN",
-   "line": 6.75,
+   "line": 6.5,
    "model": 15.9,
    "hp": null,
    "ap": null
@@ -35017,7 +35017,7 @@
    "venue": "Caesars Superdome",
    "city": "New Orleans",
    "state": "LA",
-   "line": -6,
+   "line": -5.5,
    "model": -5.6,
    "hp": null,
    "ap": null
@@ -35025,7 +35025,7 @@
  ],
  "model": {
   "season": 2026,
-  "updatedAt": "2027-01-02T04:37:23.977687+00:00",
+  "updatedAt": "2027-01-02T12:07:30.424741+00:00",
   "teams": {
    "Air Force": {
     "powerRating": -3.4693,
